@@ -1,0 +1,14 @@
+=== Fiziki Gümüş / Madencilik (12 Adet ETF) ===
+────────────────────────────────────────
+▪️ AGMI   | Getiri: %-22.21 | themes silver miners etf
+▪️ AGQ    | Getiri: %-33.36 | proshares ultra silver
+▪️ KSLV   | Getiri: %-18.66 | kurv silver enhanced income etf
+▪️ PSLV   | Getiri: %-18.39 | sprott physical silver trust etv
+▪️ SIL    | Getiri: %-21.09 | global x silver miners etf
+▪️ SIVR   | Getiri: %-16.80 | abrdn physical silver shares etf
+▪️ SLJY   | Getiri: %-19.09 | amplify silj junior silver miners covered call etf
+▪️ SLV    | Getiri: %-16.81 | ishares silver trust
+▪️ SLVO   | Getiri: %-6.85  | etracs silver shares covered call etns due april 21, 2033
+▪️ SLVP   | Getiri: %-21.29 | ishares msci global silver miners fund
+▪️ SLVR   | Getiri: %-25.96 | sprott silver miners & physical silver etf
+▪️ ZSL    | Getiri: %30.97  | proshares ultrashort silver

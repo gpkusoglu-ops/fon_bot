@@ -1,0 +1,62 @@
+=========================================
+1. TEFAS ANALİZ (PİYASA)
+=========================================
+TEFAS Analiz (Piyasa) | Otonom Fon Tarama Radarı 📊🔍
+
+Bu grup, TEFAS'ta işlem gören tüm fonları düzenli olarak tarayan ve arkasında gelişmiş bir matematiksel momentum modeli barındıran otonom veri analiz botu tarafından yönetilmektedir.
+
+Sistem Ne Yapar?
+📈 Çoklu Zaman Dilimi (MTF) Puanlaması: Fonların 1-2-3 Haftalık ve 1 Aylık getirileri üzerinden istikrarlı para girişlerini ölçerek puanlar.
+🛡️ Filtreleme Ağı: Hacimsiz, kapalı veya riskli fonları otomatik olarak eler. (Örn: Makro trend negatife döndüğünde hisse fonları listeden çıkar).
+
+⚠️ ÇOK ÖNEMLİ BİLGİLENDİRME VE VALÖR UYARISI ⚠️
+* TEFAS Veri Gecikmesi: Sistemdeki veriler ve botun analizleri TEFAS'ın altyapısı gereği her zaman 1 gün geriden gelmektedir. Bugün açıklanan raporlar dünün piyasa kapanışını yansıtır.
+* Teyit Kuralı (2 Gün Şartı): Listeye giren bir fona hemen yatırım yapmak valör riski taşıyabilir. Bazen anlık emtia/hisse dalgalanmaları yüzünden fon ertesi gün listeden düşebilir. Bu nedenle botun önerdiği bir fonun iki gün arka arkaya radar listesinde kalmasını beklemek çok daha güvenli bir stratejidir.
+* Burada paylaşılan analizler tamamen matematiksel sonuçlardır. Kesinlikle Yatırım Tavsiyesi Değildir (YTD).
+
+
+=========================================
+2. TEFAS ANALİZ (MUTLAK GETİRİ)
+=========================================
+TEFAS Analiz (Mutlak Getiri) | AI Model Portföy Yöneticisi 🤖💼
+
+Bu grup, korunma (hedge) ve istikrarlı büyüme amacıyla kurulan "Model Portföy"ün, Büyük Dil Modelleri (LLM) tarafından otonom olarak yönetildiği Yapay Zeka destekli bir analiz odasıdır. Sadece piyasa yükselirken değil, düşerken de portföyü ne kadar koruyabildiğimize (Mutlak Getiri) odaklanılır.
+
+⚠️ ÇOK ÖNEMLİ BİLGİLENDİRME VE VALÖR UYARISI ⚠️
+* TEFAS Veri Gecikmesi: Tıpkı genel TEFAS piyasasında olduğu gibi, botun kullandığı veriler 1 iş günü geriye dönüktür.
+* Portföy Güncelleme Riski: Yapay zeka piyasa şartlarına göre pozisyon değiştirme kararı (Örn: Hisse fonundan Altın fonuna geçiş) aldığında, fonların valör/tahsilat süreleri olduğunu unutmayın. Değişen piyasa konjonktürü ve emtia şokları sebebiyle yapay zeka bir gün portföye aldığı fonu ertesi gün çıkartabilir. Bu nedenle varlık dağılımlarındaki anlık değişiklikleri valör sürelerini gözeterek kendi süzgecinizden geçirmelisiniz.
+* Burada paylaşılan portföy dağılımları ve AI analizleri deneysel amaçlıdır ve Yatırım Tavsiyesi Değildir. İşlemlerinizde tüm sorumluluk size aittir.
+
+
+=========================================
+3. BİST VARANT (HİSSE)
+=========================================
+BİST Varant (Hisse) | Otonom Varant Radarı 🦅📈
+
+Bu grup, İş Yatırım (İş Varant) tarafından ihraç edilen hisse ve endeks varantlarını piyasa koşullarına göre otonom olarak tarayan ve filtreleyen özel bir bot tarafından yönetilmektedir. 
+
+Sistem Ne Yapar?
+⏳ Vade Filtresi: Varantların en büyük düşmanı olan zaman aşınması (Teta) riskine karşı bot her zaman "Vadesine En Uzun Süre Kalan" varantları bulup listeler.
+⚖️ Kaldıraç Optimizasyonu: Sistem, dayanak varlığa olan mesafe ve risk/getiri profiline odaklanarak aşırı riskli veya hareketsiz varantları eler. Potansiyelli ve makul kaldıraça sahip varantları radarında tutar.
+
+⚠️ ÇOK ÖNEMLİ BİLGİLENDİRME VE RİSK UYARISI ⚠️
+* Varantlar yüksek kaldıraç içeren kaldıraçlı türev araçlardır. Hisse senedi veya fon gibi değillerdir; vade sonunda sıfırlanma (paranızı tamamen kaybetme) riskiniz %100'e yakındır!
+* Zaman Aşınması (Teta): Yönü doğru bilseniz bile zaman geçtikçe varantın değeri düşer. Bu araçlar uzun vade (al-yat) yatırımı DEĞİLDİR, kısa süreli trade ve hedge (korunma) amaçlıdır.
+* Burada paylaşılan bot taramaları sadece matematiksel veri süzgeçleridir. Kesinlikle Yatırım Tavsiyesi Değildir (YTD). Hatalı işlem sonucu tüm sermayenizi kaybedebilirsiniz. Açgözlülükle değil, katı risk yönetimiyle hareket ediniz.
+
+
+=========================================
+4. KRİPTO EMTİA (ALARM)
+=========================================
+Kripto Emtia (Alarm) | VIP Sinyal ve Takip Sistemi 🤖⚡
+
+Bu grup, küresel emtia (Altın, Gümüş, Petrol, Doğalgaz vb.) ve majör kripto varlıkları üzerinde saniyeler içinde özel yapay zeka & matematiksel algoritmalarla analiz yapan otonom bir trade botu tarafından yönetilmektedir.
+
+Sistem Nasıl Çalışır?
+⏱️ Tarama: 15 Dakikalık, 1 Saatlik ve 4 Saatlik periyotlarda piyasa sürekli taranır. 
+🧠 Karar Mekanizması: 9 farklı teknik indikatörün (RSI, MACD, Stoch, CCI vb.) anlık durumuna ve Geçmiş Başarı (Win Rate) oranlarına göre sistem tamamen kendi kararı ile Long 🟢 veya Short 🔴 işlemleri açar.
+🛡️ Risk Yönetimi: İşlemler, kâr/zarar durumlarına göre dinamik olarak takip edilir ve Stop-Loss veya Süren Stop (Trailing Stop) ile otomatik realize edilir. 
+
+⚠️ YASAL UYARI VE SORUMLULUK REDDİ ⚠️
+* Burada paylaşılan anlık işlemler, giriş/çıkış fiyatları ve kaldıraç oranları tamamen algoritmik botların geriye dönük (backtest) başarı oranlarına göre ürettiği matematiksel sinyallerdir. 
+* Hiçbir sinyal veya durum raporu Yatırım Tavsiyesi Değildir. Kaldıraçlı piyasalar (Forex/VİOP/Kripto) yüksek risk içerir ve saniyeler içinde paranızı sıfırlayabilir. Lütfen kendi risk yönetiminizi yapın ve işlemlere girmeden önce kasanızı/bütçenizi sağlama alın.

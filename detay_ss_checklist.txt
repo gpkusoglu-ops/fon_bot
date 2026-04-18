@@ -1,0 +1,238 @@
+======================================================================
+DETAY SS (EKRAN GÖRÜNTÜSÜ) CHECKLIST – FON SHORT-LIST VE TALİMATLAR
+======================================================================
+
+Bu rapor yalnızca Fintables yield, cashflow ve growth Excel verilerine dayanır.
+Web veya harici veri kullanılmamıştır.
+
+## 1) SHORT-LIST FONLAR (SS toplanacak fonlar)
+------------------------------------------------------------
+Kod | Şemsiye | 1ay | 3ay | 6ay | 1yıl | net akış | yatırımcı% | büyüklük | kategori | SS önceliği
+------------------------------------------------------------
+BMU | Serbest Şemsiye Fonu | %38.95 | %29.32 | %4.54 | eksik | 4,990,327 | %-8.33 | 866,258,889 | Aday | Yüksek
+PHE | Hisse Senedi Şemsiye Fonu | %29.46 | %60.09 | %69.11 | %95.47 | 2,312,238,084 | %1172.40 | 2,521,439,656 | Aday | Yüksek
+DKR | Serbest Şemsiye Fonu | %24.95 | %23.94 | %-6.05 | %1.13 | -23,936,782 | %-3.36 | 119,201,793 | Riskli | Orta
+PBR | Değişken Şemsiye Fonu | %19.25 | %40.08 | %55.68 | %86.02 | 398,441,318 | %306.14 | 441,950,346 | Aday | Yüksek
+HRZ | Hisse Senedi Şemsiye Fonu | %18.36 | %28.02 | %30.74 | %71.65 | 55,996,284 | %121.11 | 99,646,072 | Aday | Yüksek
+BHA | Hisse Senedi Şemsiye Fonu | %18.30 | %38.08 | %29.97 | eksik | 228,278,472 | %67.77 | 300,982,056 | Aday | Yüksek
+SBH | Serbest Şemsiye Fonu | %17.73 | %25.33 | %38.43 | eksik | -67,470,149 | %-16.85 | 206,019,411 | Riskli | Orta
+PIR | Kıymetli Madenler Şemsiye | %17.01 | %31.46 | %73.86 | eksik | 4,642,886 | %-9.10 | 137,917,268 | Aday | Yüksek
+PTN | Kıymetli Madenler Şemsiye | %16.42 | %27.71 | %69.46 | eksik | -744,821,562 | %65.58 | 439,527,076 | Riskli | Orta
+HGM | Hisse Senedi Şemsiye Fonu | %16.31 | %24.58 | %21.14 | %47.80 | 56,897,792 | %-4.38 | 110,694,698 | Aday | Yüksek
+ROF | Serbest Şemsiye Fonu | %16.26 | %58.67 | %82.20 | %102.56 | 1,624,249,879 | %111.52 | 3,066,434,211 | Aday | Yüksek
+ITC | Hisse Senedi Şemsiye Fonu | %16.21 | eksik | eksik | eksik | 14,348,387 | %900.00 | 18,126,849 | Aday | Yüksek
+GZL | Değişken Şemsiye Fonu | %16.05 | %28.50 | %29.15 | %49.45 | 85,400,491 | %11.04 | 286,844,409 | Aday | Yüksek
+TRO | Kıymetli Madenler Şemsiye | %15.92 | %35.73 | %62.71 | %99.55 | 19,824,346 | %13.18 | 53,354,954 | Aday | Yüksek
+KHJ | Hisse Senedi Şemsiye Fonu | %15.76 | %19.77 | %15.13 | %30.12 | 1,578,910 | %23.80 | 20,281,782 | Aday | Yüksek
+GSP | Hisse Senedi Şemsiye Fonu | %15.67 | %27.32 | %28.83 | %37.70 | 26,006,106 | %1.21 | 2,102,654,715 | Aday | Yüksek
+YHK | Hisse Senedi Şemsiye Fonu | %15.62 | %32.64 | %35.77 | %64.36 | 631,076,440 | %204.25 | 747,409,781 | Aday | Yüksek
+SKO | Hisse Senedi Şemsiye Fonu | %15.57 | %35.02 | %47.04 | eksik | 246,581,959 | %398.94 | 332,412,007 | Aday | Yüksek
+
+## 2) SS TALİMATLARI – Her fon için alınacak ekran görüntüleri
+------------------------------------------------------------
+Aşağıdaki 8 maddeyi her short-list fonu için Fintables detay sayfasından işaretleyerek al.
+
+  [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+  [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+  [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+  [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+  [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+  [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+  [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+  [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+Not: Para piyasası veya sadece altın/emtia fonlarında bazı maddeler (örn. ilk 10 hisse) uygulanmayabilir; o satırı 'uygulanmıyor' işaretle.
+
+## 2b) Fon bazlı SS checklist (özet)
+------------------------------------------------------------
+  [BMU] BULLS PORTFÖY MUTLAK GETİRİ HEDEFLİ HİSS
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [PHE] PUSULA PORTFÖY HİSSE SENEDİ FONU (HİSSE 
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [DKR] DENİZ PORTFÖY ONDÖRDÜNCÜ SERBEST FON
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [PBR] PUSULA PORTFÖY BİRİNCİ DEĞİŞKEN FON
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [HRZ] AKTİF PORTFÖY BIST HALKA ARZ ŞİRKETLERİ 
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [BHA] BULLS PORTFÖY HİSSE SENEDİ (TL) FONU (Hİ
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [SBH] SPARTA PORTFÖY BİRİNCİ HİSSE SENEDİ SERB
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [PIR] PİRAMİT PORTFÖY ALTIN FONU
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [PTN] PHİLLİP PORTFÖY ALTIN FONU
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [HGM] HEDEF PORTFÖY İKİNCİ HİSSE SENEDİ (TL) F
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [ROF] ROTA PORTFÖY ONUNCU SERBEST FON
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [ITC] INVEO PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER H
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [GZL] GARANTİ PORTFÖY TARIM VE GIDA SEKTÖRÜ DE
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [TRO] TRIVE PORTFÖY ALTIN FONU
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [KHJ] ATLAS PORTFÖY KATILIM HİSSE SENEDİ FONU(
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [GSP] AZİMUT PORTFÖY  KAR PAYI ÖDEYEN HİSSE SE
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [YHK] YAPI KREDİ PORTFÖY KATILIM HİSSE SENEDİ 
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+  [SKO] STRATEJİ PORTFÖY KAR PAYI ÖDEYEN HİSSE S
+      [ ] 1) Fon özet sayfası (isim, kod, şemsiye, risk seviyesi varsa)
+      [ ] 2) Günlük fiyat / birim pay grafiği (1 yıl görünüm)
+      [ ] 3) Fon toplam değeri (AUM) grafiği (varsa 1 yıl)
+      [ ] 4) Portföy dağılımı (varlık sınıfı %: hisse/borçlanma/altın/döviz vb.)
+      [ ] 5) İlk 10 varlık / ilk 10 hisse tablosu (varsa)
+      [ ] 6) Risk metrikleri (volatilite, max drawdown, sharpe/beta varsa)
+      [ ] 7) Ücret/komisyon + yönetim gideri (varsa)
+      [ ] 8) Benchmark / karşılaştırma bilgisi (varsa)
+
+
+## 3) SS'LERDEN SONRA NE YAPACAĞIZ?
+------------------------------------------------------------
+SS verileriyle final karar skoru şu bileşenlerle güncellenebilir:
+  • Momentum: Getiri grafiği (1 yıl) ile trend teyidi; düzeltme/dip yapısı.
+  • Akış: AUM grafiği ile nakit girişi/çıkışı görsel kontrol.
+  • Konsantrasyon: İlk 10 varlık/hisse ile portföy yoğunlaşma riski.
+  • Drawdown/volatilite: Risk metrikleri ile aynı getiriyi daha az riskle veren fon tercihi.
+  • Benchmark: Endeks/faiz karşılaştırması ile performansın kaynağı.
+  • Ücret: Yönetim gideri aynı getiriye sahip fonlar arasında seçimde kullanılır.
+Bu güncellemeden sonra short-list 3–8 fona indirilerek nihai portföy seçimi yapılır.

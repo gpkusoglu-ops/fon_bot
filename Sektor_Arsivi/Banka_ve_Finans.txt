@@ -1,0 +1,94 @@
+=== Banka ve Finans (92 Adet ETF) ===
+────────────────────────────────────────
+▪️ AAPR   | Getiri: %0.56   | innovator equity defined protection etf - 2 yr to april 2028
+▪️ AJAN   | Getiri: %-1.14  | innovator equity defined protection etf - 2 yr to january 2028
+▪️ AJUL   | Getiri: %-0.97  | innovator equity defined protection etf - 2 yr to july 2026
+▪️ AOCT   | Getiri: %-0.90  | innovator equity defined protection etf - 2 yr to october 2026
+▪️ APOC   | Getiri: %-2.10  | innovator equity defined protection etf - 6mo apr/oct
+▪️ BALT   | Getiri: %-0.81  | innovator defined wealth shield etf
+▪️ BCFN   | Getiri: %-5.70  | baron financials etf
+▪️ BHYB   | Getiri: %-0.97  | xtrackers usd high yield bb-b ex financials etf
+▪️ BNKD   | Getiri: %3.32   | microsectors u.s. big banks -3 inverse leveraged etns due february 17, 2045
+▪️ BNKU   | Getiri: %-3.29  | microsectors u.s. big banks 3 leveraged etns due february 17, 2045
+▪️ CMBO   | Getiri: %0.31   | wayfinder dynamic u.s. interest rate etf
+▪️ DAT    | Getiri: %-7.70  | proshares big data refiners etf
+▪️ DDV    | Getiri: %-1.90  | defined duration 5 etf
+▪️ DDX    | Getiri: %-2.37  | defined duration 10 etf
+▪️ DDXX   | Getiri: %-6.10  | defined duration 20 etf
+▪️ DFNL   | Getiri: %-3.97  | davis select financial etf
+▪️ DPST   | Getiri: %-7.01  | direxion daily regional banks bull 3x etf
+▪️ DRSK   | Getiri: %-2.58  | aptus defined risk etf
+▪️ DVIN   | Getiri: %-14.84 | webs industrials xli defined volatility etf
+▪️ DVQQ   | Getiri: %-6.45  | webs qqq defined volatility etf
+▪️ DVRE   | Getiri: %-13.12 | webs real estate xlre defined volatility etf
+▪️ DVSP   | Getiri: %-9.05  | webs spy defined volatility etf
+▪️ DVUT   | Getiri: %-7.40  | webs utilities xlu defined volatility etf
+▪️ DVXB   | Getiri: %-10.20 | webs materials xlb defined volatility etf
+▪️ DVXC   | Getiri: %-11.72 | webs communication services xlc defined volatility etf
+▪️ DVXF   | Getiri: %-5.29  | webs financial xlf defined volatility etf
+▪️ DVXP   | Getiri: %-9.80  | webs consumer staples xlp defined volatility etf
+▪️ DVXY   | Getiri: %-8.61  | webs consumer discretionary xly defined volatility etf
+▪️ EFNL   | Getiri: %-1.97  | ishares msci finland etf
+▪️ EUFN   | Getiri: %-3.35  | ishares msci europe financials etf
+▪️ FAS    | Getiri: %-10.06 | direxion financial bull 3x etf
+▪️ FAZ    | Getiri: %9.57   | direxion financial bear 3x etf
+▪️ FBDC   | Getiri: %0.37   | ft confluence bdc & specialty finance income etf
+▪️ FDFF   | Getiri: %-5.15  | fidelity disruptive finance etf
+▪️ FDIQ   | Getiri: %-5.94  | invesco bloomberg financial data providers etf
+▪️ FNCL   | Getiri: %-3.24  | fidelity msci financials index etf
+▪️ FTXO   | Getiri: %-1.93  | first trust nasdaq bank etf
+▪️ FXO    | Getiri: %-4.38  | first trust financials alphadex
+▪️ GABF   | Getiri: %-4.17  | gabelli etfs trust gabelli financial services opportunities etf
+▪️ GSIB   | Getiri: %-3.45  | themes global systemically important banks etf
+▪️ IAT    | Getiri: %-3.23  | ishares u.s. regional banks etf
+▪️ IVSI   | Getiri: %-5.62  | applied finance ivs international large etf
+▪️ IVSS   | Getiri: %-4.46  | applied finance ivs us smid etf
+▪️ IXG    | Getiri: %-2.69  | ishares global financial etf
+▪️ IYF    | Getiri: %-2.78  | ishares u.s. financial etf
+▪️ IYG    | Getiri: %-2.66  | ishares u.s. financial services etf
+▪️ JAJL   | Getiri: %-0.51  | innovator equity defined protection etf - 6mo jan/jul
+▪️ KBE    | Getiri: %-1.94  | state street spdr s&p bank etf
+▪️ KBUF   | Getiri: %-3.58  | kraneshares 90% kweb defined outcome january 2027 etf
+▪️ KBWB   | Getiri: %-1.65  | invesco kbw bank etf
+▪️ KBWD   | Getiri: %-4.46  | invesco kbw high dividend yield financial etf
+▪️ KPRO   | Getiri: %-2.05  | kraneshares 100% kweb defined outcome january 2027 etf
+▪️ KRE    | Getiri: %-2.01  | state street spdr s&p regional banking etf
+▪️ PBEU   | Getiri: %-4.25  | portfolio building block european banks index etf
+▪️ PFDE   | Getiri: %-5.16  | pathfinder disciplined us equity etf
+▪️ PFI    | Getiri: %-3.71  | invesco dorsey wright financial momentum etf
+▪️ PFOE   | Getiri: %-7.63  | pathfinder focused opportunities etf
+▪️ PFXF   | Getiri: %-3.94  | vaneck preferred securities ex financials etf
+▪️ PGF    | Getiri: %-3.63  | invesco financial preferred etf
+▪️ PSCF   | Getiri: %-3.65  | invesco s&p smallcap financials etf
+▪️ QABA   | Getiri: %-0.99  | first trust nasdaq aba community bank index fund
+▪️ QGRD   | Getiri: %-3.96  | horizon nasdaq-100 defined risk etf
+▪️ ROKT   | Getiri: %-4.89  | state street spdr s&p kensho final frontiers etf
+▪️ RSPF   | Getiri: %-4.34  | invesco s&p 500 equal weight financial etf
+▪️ SEF    | Getiri: %3.34   | proshares short financials
+▪️ SKF    | Getiri: %6.32   | proshares ultrashort financials
+▪️ SKRE   | Getiri: %3.55   | tuttle capital daily 2x inverse regional banks etf
+▪️ SPXN   | Getiri: %-5.37  | proshares s&p 500 ex-financials etf
+▪️ TAPR   | Getiri: %-0.99  | innovator equity defined protection etf - 2 yr to april 2027
+▪️ TFNS   | Getiri: %-3.53  | t. rowe price financials etf
+▪️ TJAN   | Getiri: %-1.25  | innovator equity defined protection etf - 2 yr to january 2027
+▪️ TJUL   | Getiri: %-1.08  | innovator equity defined protection etf - 2 yr to july 2027
+▪️ TOCT   | Getiri: %-1.28  | innovator equity defined protection etf - 2 yr to october 2027
+▪️ UYG    | Getiri: %-7.94  | proshares ultra financials
+▪️ VFH    | Getiri: %-3.29  | vanguard financials etf
+▪️ VSLU   | Getiri: %-4.98  | applied finance valuation large cap etf
+▪️ WLDR   | Getiri: %-4.78  | affinity world leaders equity etf
+▪️ XHYF   | Getiri: %-1.27  | bondbloxx usd high yield bond financial & reit sector etf
+▪️ XLF    | Getiri: %-2.96  | state street financial select sector spdr etf
+▪️ XLFI   | Getiri: %-4.36  | state street financial select sector spdr premium income etf
+▪️ ZAPR   | Getiri: %0.52   | innovator equity defined protection etf - 1 yr april
+▪️ ZAUG   | Getiri: %-0.93  | innovator equity defined protection etf - 1 yr august
+▪️ ZDEK   | Getiri: %-0.83  | innovator equity defined protection etf - 1 yr december
+▪️ ZFEB   | Getiri: %-0.59  | innovator equity defined protection etf - 1 yr february
+▪️ ZJAN   | Getiri: %-0.59  | innovator equity defined protection etf - 1 yr january
+▪️ ZJUL   | Getiri: %-0.67  | innovator equity defined protection etf - 1 yr july
+▪️ ZJUN   | Getiri: %-0.37  | innovator equity defined protection etf - 1 yr june
+▪️ ZMAR   | Getiri: %-0.70  | innovator equity defined protection etf - 1 yr march
+▪️ ZMAY   | Getiri: %0.15   | innovator equity defined protection etf - 1 yr may
+▪️ ZNOV   | Getiri: %-0.93  | innovator equity defined protection etf - 1 yr november
+▪️ ZOCT   | Getiri: %-0.82  | innovator equity defined protection etf - 1 yr october
+▪️ ZSEP   | Getiri: %-0.63  | innovator equity defined protection etf - 1 yr september

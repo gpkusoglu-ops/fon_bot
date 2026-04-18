@@ -1,0 +1,71 @@
+=== Ağır Enerji / Doğalgaz (69 Adet ETF) ===
+────────────────────────────────────────
+▪️ ACES   | Getiri: %3.68   | alps clean energy etf
+▪️ BESF   | Getiri: %2.54   | bastion energy etf
+▪️ BOIL   | Getiri: %-13.16 | proshares ultra bloomberg natural gas
+▪️ DBE    | Getiri: %28.93  | invesco db energy fund
+▪️ DIG    | Getiri: %7.15   | proshares ultra energy
+▪️ DRLL   | Getiri: %6.35   | strive u.s. energy etf
+▪️ DUG    | Getiri: %-8.32  | proshares ultrashort energy
+▪️ DVXE   | Getiri: %10.99  | webs energy xle defined volatility etf
+▪️ EINC   | Getiri: %0.87   | vaneck energy income etf
+▪️ EIPI   | Getiri: %0.05   | ft energy income partners enhanced income etf
+▪️ EIPX   | Getiri: %0.74   | ft energy income partners strategy etf
+▪️ EMLP   | Getiri: %-0.88  | first trust north american energy infrastructure fund
+▪️ ENFR   | Getiri: %-0.45  | alerian energy infrastructure etf
+▪️ ERX    | Getiri: %7.41   | direxion energy bull 2x etf
+▪️ ERY    | Getiri: %-8.02  | direxion daily energy bear 2x etf
+▪️ FAN    | Getiri: %1.14   | first trust global wind energy etf
+▪️ FCG    | Getiri: %6.89   | first trust natural gas etf
+▪️ FENY   | Getiri: %4.18   | fidelity msci energy index etf
+▪️ FRNW   | Getiri: %0.78   | fidelity clean energy etf
+▪️ FXN    | Getiri: %5.59   | first trust energy alphadex fund
+▪️ GXPE   | Getiri: %6.52   | global x purecap msci energy etf
+▪️ IBAT   | Getiri: %-4.39  | ishares energy storage & materials etf
+▪️ ICLN   | Getiri: %-0.03  | ishares global clean energy etf
+▪️ IXC    | Getiri: %5.52   | ishares global energy etf
+▪️ IYE    | Getiri: %4.01   | ishares u.s. energy etf
+▪️ KNRG   | Getiri: %-1.88  | simplify kayne anderson energy and infrastructure credit etf
+▪️ KOLD   | Getiri: %5.48   | proshares ultrashort bloomberg natural gas
+▪️ LNGX   | Getiri: %4.37   | global x u.s. natural gas etf
+▪️ MLPD   | Getiri: %-0.60  | global x mlp & energy infrastructure covered call etf
+▪️ MLPI   | Getiri: %-1.27  | neos mlp & energy infrastructure high income etf
+▪️ MLPX   | Getiri: %-0.84  | global x mlp & energy infrastructure etf
+▪️ NBET   | Getiri: %2.09   | neuberger energy transition & infrastructure etf
+▪️ NDIV   | Getiri: %5.97   | amplify energy & natural resources covered call etf
+▪️ NVIR   | Getiri: %0.19   | horizon kinetics energy and remediation etf
+▪️ PBD    | Getiri: %-2.14  | invesco global clean energy etf
+▪️ PBW    | Getiri: %-3.93  | invesco wilderhill clean energy etf
+▪️ PIPE   | Getiri: %2.09   | invesco steelpath mlp & energy infrastructure etf
+▪️ PSCE   | Getiri: %4.20   | invesco s&p smallcap energy etf
+▪️ PWER   | Getiri: %-2.99  | nomura energy transition etf
+▪️ PXE    | Getiri: %8.72   | invesco energy exploration & production etf
+▪️ PXI    | Getiri: %4.46   | invesco dorsey wright energy momentum etf
+▪️ QCLN   | Getiri: %-3.91  | first trust nasdaq clean edge green energy index fund
+▪️ RNRG   | Getiri: %-0.36  | global x renewable energy producers etf
+▪️ RNWZ   | Getiri: %0.19   | trueshares eagle global renewable energy income etf
+▪️ RSPG   | Getiri: %3.69   | invesco s&p 500 equal weight energy etf
+▪️ SAGP   | Getiri: %-6.13  | strategas global policy opportunities etf
+▪️ SAMM   | Getiri: %-3.64  | strategas macro momentum etf
+▪️ SAMT   | Getiri: %-1.05  | strategas macro thematic opportunities etf
+▪️ SMOG   | Getiri: %-1.43  | vaneck low carbon energy etf
+▪️ SOLR   | Getiri: %-8.26  | guinness atkinson sustainable energy etf
+▪️ SPXE   | Getiri: %-5.57  | proshares s&p 500 ex-energy etf
+▪️ TEXU   | Getiri: %9.20   | direxion daily energy top 5 bull 2x etf
+▪️ TNGY   | Getiri: %1.70   | tortoise energy etf
+▪️ TSES   | Getiri: %1.41   | truth social american energy security etf
+▪️ UGA    | Getiri: %31.92  | united states gasoline fund lp
+▪️ UMI    | Getiri: %-1.61  | uscf midstream energy income fund etf
+▪️ UNG    | Getiri: %-4.44  | united states natural gas fund lp
+▪️ UNL    | Getiri: %-4.50  | united states 12 month natural gas fund
+▪️ USAI   | Getiri: %-1.04  | pacer american energy infrastructure etf
+▪️ USE    | Getiri: %25.97  | uscf energy commodity strategy absolute return fund
+▪️ USNG   | Getiri: %-0.87  | amplify samsung u.s. natural gas infrastructure etf
+▪️ VCLN   | Getiri: %4.01   | virtus duff & phelps clean energy etf
+▪️ VDE    | Getiri: %4.31   | vanguard energy etf
+▪️ WEEI   | Getiri: %1.76   | westwood salient enhanced energy income etf
+▪️ WTID   | Getiri: %-20.32 | microsectors energy 3x inverse leveraged etns
+▪️ WTIU   | Getiri: %17.64  | microsectors energy 3x leveraged etns
+▪️ XHYE   | Getiri: %-0.61  | bondbloxx usd high yield bond energy sector etf
+▪️ XLE    | Getiri: %3.74   | state street energy select sector spdr etf
+▪️ XLEI   | Getiri: %1.86   | state street energy select sector spdr premium income etf

@@ -1,0 +1,96 @@
+=== Fiziki Altın / Madencilik (94 Adet ETF) ===
+────────────────────────────────────────
+▪️ AAAU   | Getiri: %-11.10 | goldman sachs physical gold etf shares
+▪️ AUAU   | Getiri: %-18.34 | global x gold miners etf
+▪️ AUMI   | Getiri: %-18.38 | themes gold miners etf
+▪️ BGLD   | Getiri: %-6.14  | ft vest gold strategy quarterly buffer etf
+▪️ BTGD   | Getiri: %-14.21 | stkd 100% bitcoin & 100% gold etf
+▪️ CEF    | Getiri: %-14.30 | sprott physical gold and silver trust units
+▪️ DULL   | Getiri: %38.50  | microsectors gold -3x inverse leveraged etns due january 29, 2043
+▪️ DUST   | Getiri: %36.82  | direxion daily gold miners index bear 2x etf
+▪️ ESBG   | Getiri: %-13.32 | first trust enhanced stocks, bonds & gold etf
+▪️ FGDL   | Getiri: %-11.27 | franklin responsibly sourced gold etf
+▪️ GBIL   | Getiri: %-0.03  | goldman sachs access treasury 0-1 year etf
+▪️ GBND   | Getiri: %-1.41  | goldman sachs core bond etf
+▪️ GBUG   | Getiri: %-19.60 | sprott active gold & silver miners etf
+▪️ GCAL   | Getiri: %-1.51  | goldman sachs dynamic california municipal income etf
+▪️ GCOR   | Getiri: %-1.66  | goldman sachs access u.s. aggregate bond etf
+▪️ GDE    | Getiri: %-13.76 | wisdomtree efficient gold plus equity strategy fund
+▪️ GDMN   | Getiri: %-25.97 | wisdomtree efficient gold plus gold miners strategy fund
+▪️ GDOC   | Getiri: %-4.64  | goldman sachs future health care equity etf
+▪️ GDX    | Getiri: %-18.46 | vaneck gold miners etf
+▪️ GDXD   | Getiri: %53.74  | microsectors gold miners -3x inverse leveraged etns
+▪️ GDXJ   | Getiri: %-20.76 | vaneck junior gold miners etf
+▪️ GDXU   | Getiri: %-54.08 | microsectors gold miners 3x leveraged etn
+▪️ GDXW   | Getiri: %-22.47 | roundhill gold miners weeklypay etf
+▪️ GDXY   | Getiri: %-17.53 | yieldmax gold miners option income strategy etf
+▪️ GEM    | Getiri: %-6.91  | goldman sachs activebeta emerging markets equity etf
+▪️ GEMD   | Getiri: %-3.11  | goldman sachs access emerging markets usd bond etf
+▪️ GGUS   | Getiri: %-4.54  | goldman sachs marketbeta russell 1000 growth equity etf
+▪️ GHYB   | Getiri: %-1.66  | goldman sachs access high yield corporate bond etf
+▪️ GIGB   | Getiri: %-1.88  | goldman sachs access investment grade corporate bond etf
+▪️ GIGL   | Getiri: %-1.86  | goldman sachs corporate bond etf
+▪️ GIND   | Getiri: %-9.41  | goldman sachs india equity etf
+▪️ GINN   | Getiri: %-5.88  | goldman sachs innovate equity etf
+▪️ GLD    | Getiri: %-11.09 | spdr gold shares
+▪️ GLDI   | Getiri: %-6.05  | etracs gold shares covered call etns due february 2, 2033
+▪️ GLDM   | Getiri: %-11.07 | spdr gold minishares trust
+▪️ GLDW   | Getiri: %-14.06 | roundhill gold weeklypay etf
+▪️ GLDY   | Getiri: %-7.36  | defiance gold enhanced options income etf
+▪️ GLL    | Getiri: %22.86  | proshares ultrashort gold
+▪️ GMNY   | Getiri: %-1.50  | goldman sachs dynamic new york municipal income etf
+▪️ GMUB   | Getiri: %-1.72  | goldman sachs municipal income etf
+▪️ GMUN   | Getiri: %-2.14  | goldman sachs access municipal bond etf
+▪️ GOAU   | Getiri: %-19.20 | us global go gold and precious metal miners etf
+▪️ GOEX   | Getiri: %-20.25 | global x gold explorers etf
+▪️ GOLY   | Getiri: %-24.19 | strategy shares gold enhanced yield etf
+▪️ GPIQ   | Getiri: %-4.04  | goldman sachs nasdaq-100 premium income etf
+▪️ GPIX   | Getiri: %-4.60  | goldman sachs s&p 500 premium income etf
+▪️ GPRF   | Getiri: %-2.14  | goldman sachs access u.s. preferred stock and hybrid securities etf
+▪️ GSC    | Getiri: %-5.08  | goldman sachs small cap equity etf
+▪️ GSEE   | Getiri: %-6.94  | goldman sachs marketbeta emerging markets equity etf
+▪️ GSEU   | Getiri: %-4.81  | goldman sachs activebeta europe equity etf
+▪️ GSEW   | Getiri: %-5.05  | goldman sachs equal weight u.s. large cap equity etf
+▪️ GSGO   | Getiri: %-4.46  | goldman sachs growth opportunities etf
+▪️ GSID   | Getiri: %-5.98  | goldman sachs marketbeta international equity etf
+▪️ GSIE   | Getiri: %-4.26  | goldman sachs activebeta international equity etf
+▪️ GSIG   | Getiri: %-0.66  | goldman sachs access investment grade corporate 1-5 year bond etf
+▪️ GSJY   | Getiri: %-3.77  | goldman sachs activebeta japan equity etf
+▪️ GSLC   | Getiri: %-4.57  | goldman sachs activebeta u.s. large cap equity etf
+▪️ GSST   | Getiri: %-0.27  | goldman sachs ultra short bond etf
+▪️ GSUS   | Getiri: %-4.47  | goldman sachs marketbeta u.s. equity etf
+▪️ GSWO   | Getiri: %-4.42  | goldman sachs activebeta world equity etf
+▪️ GTEK   | Getiri: %-4.43  | goldman sachs future tech leaders equity etf
+▪️ GTIP   | Getiri: %-1.31  | goldman sachs access inflation protected usd bond etf
+▪️ GTOP   | Getiri: %-3.46  | goldman sachs technology opportunities etf
+▪️ GTPE   | Getiri: %-5.07  | goldman sachs msci world private equity return tracker etf
+▪️ GUMI   | Getiri: %-0.08  | goldman sachs ultra short municipal income etf
+▪️ GUSA   | Getiri: %-5.33  | goldman sachs marketbeta u.s. 1000 equity etf
+▪️ GUSE   | Getiri: %-4.92  | goldman sachs enhanced u.s. equity etf
+▪️ GVIP   | Getiri: %-5.28  | goldman sachs hedge industry vip etf
+▪️ GVLE   | Getiri: %-5.20  | goldman sachs value opportunities etf
+▪️ GVUS   | Getiri: %-4.75  | goldman sachs marketbeta russell 1000 value equity etf
+▪️ GXUS   | Getiri: %-6.60  | goldman sachs marketbeta total international equity etf
+▪️ HYP    | Getiri: %-10.92 | golden eagle dynamic hypergrowth etf
+▪️ IAU    | Getiri: %-11.07 | ishares gold trust shares
+▪️ IAUI   | Getiri: %-9.96  | neos gold high income etf
+▪️ IAUM   | Getiri: %-11.06 | ishares gold trust micro shares
+▪️ IGLD   | Getiri: %-12.37 | ft vest gold strategy target income etf
+▪️ JDST   | Getiri: %41.04  | direxion daily junior gold miners index bear 2x etf
+▪️ JNUG   | Getiri: %-40.01 | direxion daily junior gold miners index bull 2x etf
+▪️ JUST   | Getiri: %-4.75  | goldman sachs just u.s. large cap equity etf
+▪️ KGLD   | Getiri: %-12.17 | kurv gold enhanced income etf
+▪️ NUGT   | Getiri: %-35.78 | direxion daily gold miners index bull 2x etf
+▪️ NUGY   | Getiri: %-13.16 | graniteshares yieldboost gold miners etf
+▪️ OUNZ   | Getiri: %-11.12 | vaneck merk gold etf
+▪️ PGJ    | Getiri: %-5.81  | invesco golden dragon china etf
+▪️ PHYS   | Getiri: %-11.71 | sprott physical gold trust etv
+▪️ RING   | Getiri: %-17.73 | ishares msci global gold miners etf
+▪️ RSSX   | Getiri: %-12.53 | return stacked u.s. stocks & gold/bitcoin etf
+▪️ SGDJ   | Getiri: %-22.42 | sprott junior gold miners etf
+▪️ SGDM   | Getiri: %-18.44 | sprott gold miners etf
+▪️ SGOL   | Getiri: %-11.04 | abrdn physical gold shares etf
+▪️ SHNY   | Getiri: %-33.50 | microsectors gold 3x leveraged etns due january 29, 2043
+▪️ UGL    | Getiri: %-22.29 | proshares ultra gold
+▪️ USG    | Getiri: %-12.17 | uscf gold strategy plus income fund
+▪️ YGLD   | Getiri: %-22.33 | simplify gold strategy plus income etf

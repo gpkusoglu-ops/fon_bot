@@ -1,0 +1,35 @@
+Paramı Nereye Taşıyayım? – Haftalık Öneri
+==================================================
+
+Mevcut portföyünüz (mevcut_portfoy.json):
+  PHE 0 TL  PBR 0 TL
+  Toplam: 0 TL
+
+Kenarda duran yatırım paranızı hangi fona taşıyabileceğinize dair haftalık öneri. Bu analiz her hafta güncellenir. Son 1 ay getirisine göre sıralanmış fonlar içinde ilk tercihler:
+
+  1. TLY (Kod: TLY)
+     1 hafta: %0.02  |  1 ay: %14.80  |  3 ay: %47.92  |  6 ay: %120.83  |  1 yıl: %1222.25  |  Tür: Serbest  |  AUM: 118.80 milyar TL  |  Z-Skor: 1.69
+     |  Growth: Portföy (%): %0.54
+     Büyüme etiket: normal
+
+  2. PHE (Kod: PHE)
+     1 hafta: %0.02  |  1 ay: %15.38  |  3 ay: %70.36  |  6 ay: %127.43  |  1 yıl: %170.56  |  Tür: Hisse Senedi  |  AUM: 34.05 milyar TL  |  Z-Skor: 1.56
+     |  Growth: Portföy (%): %1.04
+     Büyüme etiket: güçlü büyüme
+
+  3. PBR (Kod: PBR)
+     1 hafta: %0.01  |  1 ay: %9.23  |  3 ay: %42.50  |  6 ay: %73.66  |  1 yıl: %102.70  |  Tür: Değişken  |  AUM: 12.39 milyar TL  |  Z-Skor: 1.42
+     |  Growth: Portföy (%): %0.48
+     Büyüme etiket: normal
+
+  4. DFI (Kod: DFI)
+     1 hafta: %0.01  |  1 ay: %9.15  |  3 ay: %25.12  |  6 ay: %136.41  |  1 yıl: %740.68  |  Tür: Serbest  |  AUM: 17.64 milyar TL  |  Z-Skor: 1.74
+     |  Growth: Portföy (%): %0.32
+     Büyüme etiket: normal
+
+  5. HGM (Kod: HGM)
+     1 hafta: %0.02  |  1 ay: %8.40  |  3 ay: %29.02  |  6 ay: %44.88  |  1 yıl: %77.25  |  Tür: Hisse Senedi  |  AUM: 145.8 milyon TL  |  Z-Skor: 1.46  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %0.30
+     Büyüme etiket: normal
+
+Bu liste geçmiş getiriye dayalıdır; yatırım tavsiyesi değildir. Analiz her hafta yenilenir.

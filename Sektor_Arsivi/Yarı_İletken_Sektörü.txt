@@ -1,0 +1,27 @@
+=== Yarı İletken Sektörü (25 Adet ETF) ===
+────────────────────────────────────────
+▪️ BBLU   | Getiri: %-3.05  | ea bridgeway blue chip etf
+▪️ BCHP   | Getiri: %-5.40  | principal focused blue chip etf
+▪️ CHPS   | Getiri: %-5.72  | xtrackers semiconductor select equity etf
+▪️ CHPX   | Getiri: %-3.20  | global x ai semiconductor & quantum etf
+▪️ CHPY   | Getiri: %-2.38  | yieldmax semiconductor portfolio option income etf
+▪️ FBCG   | Getiri: %-4.32  | fidelity blue chip growth etf
+▪️ FBCV   | Getiri: %-4.02  | fidelity blue chip value etf
+▪️ FTXL   | Getiri: %-2.68  | first trust nasdaq semiconductor etf
+▪️ MBCC   | Getiri: %-6.59  | monarch blue chips core index etf
+▪️ PSI    | Getiri: %-3.35  | invesco semiconductors etf
+▪️ SEMY   | Getiri: %-1.49  | graniteshares yieldboost semiconductor etf
+▪️ SHOC   | Getiri: %-3.37  | strive u.s. semiconductor etf
+▪️ SMH    | Getiri: %-3.23  | vaneck semiconductor etf
+▪️ SMHX   | Getiri: %-2.34  | vaneck fabless semiconductor etf
+▪️ SOXL   | Getiri: %-16.22 | direxion daily semiconductor bull 3x etf
+▪️ SOXQ   | Getiri: %-3.77  | invesco phlx semiconductor etf
+▪️ SOXS   | Getiri: %1.36   | direxion daily semiconductor bear 3x etf
+▪️ SOXX   | Getiri: %-3.65  | ishares phlx sox semiconductor sector index fund
+▪️ SOXY   | Getiri: %-2.31  | yieldmax target 12 semiconductor option income etf
+▪️ SSG    | Getiri: %3.31   | proshares ultrashort semiconductors
+▪️ TCHP   | Getiri: %-5.01  | t. rowe price blue chip growth etf
+▪️ TSXD   | Getiri: %10.58  | direxion daily semiconductors top 5 bear 2x etf
+▪️ TSXU   | Getiri: %-12.50 | direxion daily semiconductors top 5 bull 2x etf
+▪️ USD    | Getiri: %-7.81  | proshares ultra semiconductors
+▪️ XSD    | Getiri: %-5.73  | state street spdr s&p semiconductor etf

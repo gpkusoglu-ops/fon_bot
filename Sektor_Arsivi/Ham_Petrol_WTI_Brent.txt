@@ -1,0 +1,28 @@
+=== Ham Petrol (WTI/Brent) (26 Adet ETF) ===
+────────────────────────────────────────
+▪️ BNO    | Getiri: %35.24  | united states brent oil fund, lp etv
+▪️ CRAK   | Getiri: %4.97   | vaneck oil refiners etf
+▪️ DBO    | Getiri: %23.25  | invesco db oil fund
+▪️ DRIP   | Getiri: %-18.04 | direxion daily s&p oil & gas exp. & prod. bear 2x etf
+▪️ FTXN   | Getiri: %6.06   | first trust nasdaq oil & gas etf
+▪️ GUSH   | Getiri: %18.47  | direxion daily s&p oil & gas exp. & prod. bull 2x etf
+▪️ IEO    | Getiri: %7.39   | ishares u.s. oil & gas exploration & production etf
+▪️ IEZ    | Getiri: %-2.27  | ishares u.s. oil equipment & services etf
+▪️ NRGD   | Getiri: %-24.29 | microsectors u.s. big oil -3 inverse leveraged etns due february 17, 2045
+▪️ NRGU   | Getiri: %22.29  | microsectors u.s. big oil 3 leveraged etns due february 17, 2045
+▪️ OIH    | Getiri: %-0.34  | vaneck oil services etf
+▪️ OILD   | Getiri: %-14.74 | microsectors oil & gas exp. & prod. -3x inverse leveraged etn
+▪️ OILK   | Getiri: %15.13  | proshares k-1 free crude oil etf
+▪️ OILT   | Getiri: %10.20  | texas capital texas oil index etf
+▪️ OILU   | Getiri: %11.56  | microsectors oil & gas exp. & prod. 3x leveraged etn
+▪️ PBOG   | Getiri: %7.69   | portfolio building block integrated oil and gas and exploration and production index etf
+▪️ PXJ    | Getiri: %-3.29  | invesco oil & gas services etf
+▪️ SCO    | Getiri: %-31.76 | proshares ultrashort bloomberg crude oil
+▪️ UCO    | Getiri: %33.69  | proshares ultra bloomberg crude oil
+▪️ USL    | Getiri: %17.50  | united states 12 month oil
+▪️ USO    | Getiri: %41.44  | united states oil fund
+▪️ USOI   | Getiri: %9.77   | etracs crude oil shares covered call etns due april 24, 2037
+▪️ USOY   | Getiri: %29.47  | defiance oil enhanced options income etf
+▪️ WTIB   | Getiri: %41.97  | uscf oil plus bitcoin strategy fund
+▪️ XES    | Getiri: %1.21   | state street spdr s&p oil & gas equipment & services etf
+▪️ XOP    | Getiri: %9.60   | state street spdr s&p oil & gas exploration & production etf

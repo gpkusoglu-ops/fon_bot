@@ -1,0 +1,19 @@
+
+[2026-03-11 17:40:42] Fon Seçici Motoru Başlatıldı...
+✅ MAKRO TREND FİLTRESİ AKTİF: Piyasada GC=F, DBA, DBC, XBLSM.IS yönünde güç var. Bütçe bu varlık sınıflarına yönlendiriliyor.
+Veri Yükleniyor: Fintables_Analiz_Raporu_2026-03-11.xlsx
+🔒 ÖZEL FİLTRE: Ziyaretçi 'altınfonları.xlsx' yüklü. 38 adet onaylı Altın fonuna izin verildi.
+🔒 ÖZEL FİLTRE: Ziyaretçi 'gümüşfonları.xlsx' yüklü. 12 adet onaylı Gümüş fonuna izin verildi.
+🔒 ÖZEL FİLTRE: Ziyaretçi 'emtiafonları.xlsx' yüklü. 2 adet onaylı Emtia fonuna izin verildi.
+🛡 MUTLAK GETİRİ İSTİSNASI: 3 adet Serbest/Hedge fon (AES dahil) Makro Filtreden muaf tutuldu.
+
+====== HEIKIN ASHI ONAYLI SEÇİLMİŞ FONLAR ======
+1. FPG (Serbest) - İzah: [KIYMETLİ MADEN & EMTİA Sınıfı Üyesi] (Serbest) Onaylı Taktik Seçim | Z-Skor: 1.8 | 1_Ay: 0.1%
+2. TLY (Serbest) - İzah: [BORSA Sınıfı Üyesi] (Serbest) Onaylı Taktik Seçim | Z-Skor: 1.5 | 1_Ay: 0.2%
+3. PBR (Değişken) - İzah: [BORSA Sınıfı Üyesi] (Değişken) Onaylı Taktik Seçim | Z-Skor: 1.5 | 1_Ay: 0.1%
+4. YHZ (Hisse Senedi) - İzah: [BORSA - Teknoloji Sınıfı Üyesi] (Hisse Senedi) Onaylı Taktik Seçim | Z-Skor: 1.9 | 1_Ay: 0.1%
+================================================
+
+Sonuçlar /Users/alimacpc/fon/secilen_fonlar.json dosyasına yazdırıldı.
+Telegram'a mesaj başarıyla gönderildi.
+Telegram'a mesaj başarıyla gönderildi.

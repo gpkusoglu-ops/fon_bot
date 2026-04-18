@@ -1,0 +1,641 @@
+🎯 ABD ETF ANALİZ (PİYASA GÖRECE)
+🕒 Analiz: 2026-04-18
+
+📊 Güncel Makro Durum (ABD Piyasası):
+▪️ 🟩 (🟩🟩): AL 🟢 | S&P 500 (1H:🟢%4.5 | 1G:🟢%1.2)
+▪️ 🟩 (🟩🟩): AL 🟢 | Nasdaq 100 (1H:🟢%6.2 | 1G:🟢%1.3)
+▪️ 🟩 (🟩🟩): AL 🟢 | Dow Jones (1H:🟢%3.1 | 1G:🟢%1.8)
+▪️ 🟩 (🟩🟩): AL 🟢 | Russell 2000 (1H:🟢%5.5 | 1G:🟢%2.2)
+▪️ 🟩 (🟩🟩): AL 🟢 | Teknoloji (1H:🟢%8.2 | 1G:🟢%1.5)
+▪️ 🟩 (🟩🟩): AL 🟢 | Yarı İletken (1H:🟢%6.2 | 1G:🟢%2.1)
+▪️ 🟩 (🟩🟩): AL 🟢 | Biyoteknoloji (1H:🟢%7.1 | 1G:🟢%2.4)
+▪️ 🟩 (🟩🟩): AL 🟢 | Banka/Finans (1H:🟢%3.3 | 1G:🟢%0.8)
+▪️ 🟩 (🟥🟩): BEKLE 🟡 | Sağlık (1H:🟢%1.0 | 1G:🟢%1.5)
+▪️ 🟥 (🟥🟥): SAT 🔴 | Enerji (1H:🔴%3.4 | 1G:🔴%2.8)
+▪️ 🟩 (🟩🟩): AL 🟢 | Endüstri (1H:🟢%1.2 | 1G:🟢%1.9)
+▪️ 🟩 (🟩🟩): AL 🟢 | Gayrimenkul (1H:🟢%4.0 | 1G:🟢%1.6)
+▪️ 🟩 (🟩🟩): AL 🟢 | Tüketim (1H:🟢%6.7 | 1G:🟢%2.4)
+▪️ 🟩 (🟩🟩): AL 🟢 | Savunma (1H:🟢%1.0 | 1G:🟢%1.3)
+▪️ 🟥 (🟩🟥): BEKLE 🟡 | Emtia Geniş (1H:🔴%0.7 | 1G:🔴%2.8)
+▪️ 🟥 (🟩🟥): BEKLE 🟡 | Tarım (1H:🟢%0.1 | 1G:🔴%0.7)
+▪️ 🟥 (🟩🟥): BEKLE 🟡 | Petrol WTI (1H:🔴%7.0 | 1G:🔴%7.8)
+▪️ 🟥 (🟥🟥): SAT 🔴 | Petrol Brent (1H:🔴%3.8 | 1G:🔴%7.4)
+▪️ 🟩 (🟩🟩): AL 🟢 | Altın (1H:🟢%2.0 | 1G:🟢%1.3)
+▪️ 🟩 (🟩🟩): AL 🟢 | Gümüş (1H:🟢%6.6 | 1G:🟢%3.4)
+▪️ 🟩 (🟩🟩): AL 🟢 | Kripto Bitcoin (1H:🟢%5.7 | 1G:🟢%2.8)
+▪️ 🟥 (🟥🟥): GÜVENLİ 🟢 | VIX Korku (1H:🔴%6.1 | 1G:🔴%1.3)
+▪️ 🟩 (🟩🟩): AL 🟢 | Temettü/Değer (1H:🟢%1.6 | 1G:🟢%0.8)
+▪️ 🟩 (🟥🟩): BEKLE 🟡 | Hazine/Tahvil (1H:🟢%0.7 | 1G:🟢%0.9)
+▪️ 🟩 (🟩🟩): AL 🟢 | Gelişen Piyasalar (1H:🟢%4.3 | 1G:🟢%1.7)
+▪️ 🟩 (🟩🟩): AL 🟢 | Dış Piyasalar (1H:🟢%2.8 | 1G:🟢%1.5)
+
+📌 İZLEME LİSTESİ (Pusu / Takip - Tematik Evren):
+▪️ Sağlık: SOCL (1H:🟢%9.8) / HEAL (1H:🟢%9.6) / EKG (1H:🟢%8.7)
+▪️ Enerji: URNJ (1H:🟢%10.6) / URA (1H:🟢%9.6) / PBW (1H:🟢%8.8)
+▪️ Emtia Geniş: MNRS (1H:🟢%18.5) / LITP (1H:🟢%13.9) / ILIT (1H:🟢%13.7)
+▪️ Tarım: WEAT (1H:🟢%3.1) / CORN (1H:🟢%1.1) / TAGS (1H:🟢%0.6)
+▪️ Petrol WTI: BDRY (1H:🟢%6.9) / BOAT (1H:🟢%1.0) / OILK (1H:🔴%3.2)
+▪️ Petrol Brent: BDIV (1H:🟢%0.9)
+▪️ Hazine/Tahvil: SPLS (1H:🟢%4.7) / RSSB (1H:🟢%4.4) / ICVT (1H:🟢%4.1)
+
+───────────────
+👑 GÜNLÜK İZOLE AKIŞ LİDERLERİ (1G-5G) TOP 10
+Yakın Çekim İvmesi Yüksek Olanlar (Her günün kendi izole performans sırasına göre)
+───────────────
+
+1. LMNX (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+66.7 | 1A: 🟢%+13.7 | Karma Puan: 4235 (Günlük: #1 + Haftalık: #4234)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#1053)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#13)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+2. IONL (graniteshares 2x long ion) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+140.4 | 1A: 🟢%+87.6 | Karma Puan: 2400 (Günlük: #2 + Haftalık: #2398)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#700)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#2)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#2)
+
+3. IONX (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+138.7 | 1A: 🟢%+85.2 | Karma Puan: 2397 (Günlük: #3 + Haftalık: #2394)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#699)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#3)
+   ㄴ 3️⃣ Klon Ayıklama: ❌ (Yerine IONL seçildi)
+
+4. OKLL (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+72.6 | 1A: 🟢%+37.6 | Karma Puan: 2700 (Günlük: #4 + Haftalık: #2696)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#826)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#11)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#7)
+
+5. AFRU (t-rex 2x long afrm daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+73.6 | 1A: 🟢%+107.2 | Karma Puan: 86 (Günlük: #5 + Haftalık: #81)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#1)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#7)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#4)
+
+6. MSTP (graniteshares 2x long mst) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+64.7 | 1A: 🟢%+38.3 | Karma Puan: 2483 (Günlük: #6 + Haftalık: #2477)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#744)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#4)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#3)
+
+7. MSTU (t-rex 2x long mstr daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+64.3 | 1A: 🟢%+37.2 | Karma Puan: 2495 (Günlük: #7 + Haftalık: #2488)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#750)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#6)
+   ㄴ 3️⃣ Klon Ayıklama: ❌ (Yerine MSTP seçildi)
+
+8. MSTX (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+64.3 | 1A: 🟢%+37.2 | Karma Puan: 2497 (Günlük: #7 + Haftalık: #2490)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#753)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#5)
+   ㄴ 3️⃣ Klon Ayıklama: ❌ (Yerine MSTP seçildi)
+
+9. CONX (direxion daily coin bull) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+50.0 | 1A: 🔴%-1.5 | Karma Puan: 2454 (Günlük: #9 + Haftalık: #2445)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#722)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#22)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+10. CONL (graniteshares 2x long coi) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+49.6 | 1A: 🔴%-1.7 | Karma Puan: 2464 (Günlük: #10 + Haftalık: #2454)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#734)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#23)
+   ㄴ 3️⃣ Klon Ayıklama: ❌ (Yerine CONX seçildi)
+
+
+───────────────
+🏆 HAFTALIK İZOLE AKIŞ LİDERLERİ (1.H-4.H) TOP 10
+Orta Vade İvmesi Yüksek Olanlar (Her haftanın kendi izole sırasına göre)
+───────────────
+
+1. MVLL (graniteshares 2x long mrv) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+17.5 | 1A: 🟢%+130.3 | Karma Puan: 503 (Günlük: #502 + Haftalık: #1)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Evvelsi Gün/2G Eksi Kapanış: %-1.6))
+
+2. FLYT (tradr 2x long fly daily e) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+31.4 | 1A: 🟢%+221.1 | Karma Puan: 1626 (Günlük: #1624 + Haftalık: #2)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Dün/1G Eksi Kapanış: %-1.2))
+
+3. CVNX (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+30.4 | 1A: 🟢%+65.0 | Karma Puan: 1587 (Günlük: #1584 + Haftalık: #3)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Evvelsi Gün/2G Eksi Kapanış: %-4.2))
+
+4. VALG (leverage shares 2x long v) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+9.6 | 1A: 🟢%+44.8 | Karma Puan: 1678 (Günlük: #1674 + Haftalık: #4)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Evvelsi Gün/2G Eksi Kapanış: %-2.1))
+
+5. STHH (stmicroelectronics nv adr) | S&P 500
+📈 1H: 🟢%+11.5 | 1A: 🟢%+34.3 | Karma Puan: 628 (Günlük: #623 + Haftalık: #5)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#112)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#186)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+6. JNUG (direxion daily junior gol) ☢️ (Toksik / Kaldıraçlı) | Altın
+📈 1H: 🟢%+6.5 | 1A: 🟢%+44.2 | Karma Puan: 2005 (Günlük: #1999 + Haftalık: #6)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Emtia Benchmark)
+
+7. DPST (direxion daily regional b) ☢️ (Toksik / Kaldıraçlı) | Banka/Finans
+📈 1H: 🟢%+5.8 | 1A: 🟢%+38.3 | Karma Puan: 2997 (Günlük: #2990 + Haftalık: #7)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Evvelsi Gün/2G Eksi Kapanış: %-1.8))
+
+8. AMDY (yieldmax amd option incom) ☢️ (Toksik / Kaldıraçlı) | Temettü / Değer
+📈 1H: 🟢%+11.4 | 1A: 🟢%+29.9 | Karma Puan: 956 (Günlük: #948 + Haftalık: #8)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Dün/1G Eksi Kapanış: %-0.3))
+
+9. LITP (sprott lithium miners etf) | Emtia (Geniş)
+📈 1H: 🟢%+13.9 | 1A: 🟢%+40.9 | Karma Puan: 1363 (Günlük: #1354 + Haftalık: #9)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Emtia Benchmark)
+
+10. XTN (state street spdr s&p tra) | Endüstri
+📈 1H: 🟢%+11.2 | 1A: 🟢%+27.1 | Karma Puan: 454 (Günlük: #444 + Haftalık: #10)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#71)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#429)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+
+───────────────
+🏆 GÜNLÜK MASTER + HAFTALIK MASTER KARMA SIRALAMASI (PİYASA GÖRECE)
+Puan = Tüm Günlüklerin Sırası + Tüm Haftalıkların Sırasının Toplamı (%50/%50 Ağırlık)
+───────────────
+
+1. AFRU (t-rex 2x long afrm daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+73.6 | 1A: 🟢%+107.2 | Karma Puan: 86 (Günlük: #5 + Haftalık: #81)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#1)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#7)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#4)
+
+2. TECL (direxion daily technology) ☢️ (Toksik / Kaldıraçlı) | Teknoloji
+📈 1H: 🟢%+26.0 | 1A: 🟢%+34.9 | Karma Puan: 138 (Günlük: #24 + Haftalık: #114)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#2)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#51)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+3. FUTG (leverage shares 2x long f) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+19.5 | 1A: 🟢%+42.9 | Karma Puan: 151 (Günlük: #48 + Haftalık: #103)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#3)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#97)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+4. XSD (state street spdr s&p sem) | Yarı İletken
+📈 1H: 🟢%+11.8 | 1A: 🟢%+25.2 | Karma Puan: 154 (Günlük: #79 + Haftalık: #75)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#4)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#135)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+5. SOXL (direxion daily semiconduc) ☢️ (Toksik / Kaldıraçlı) | Yarı İletken
+📈 1H: 🟢%+23.9 | 1A: 🟢%+72.6 | Karma Puan: 155 (Günlük: #53 + Haftalık: #102)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#5)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#43)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+6. TQQQ (proshares ultrapro qqq) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+19.2 | 1A: 🟢%+28.4 | Karma Puan: 169 (Günlük: #37 + Haftalık: #132)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#6)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#85)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+7. SPYU (max s&p 500 4x leveraged) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+18.4 | 1A: 🟢%+30.5 | Karma Puan: 172 (Günlük: #45 + Haftalık: #127)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#7)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#78)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+8. HIBL (direxion daily s&p 500 hi) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+24.7 | 1A: 🟢%+33.4 | Karma Puan: 172 (Günlük: #27 + Haftalık: #145)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#8)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#47)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+9. XYZG (leverage shares 2x long x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+30.6 | 1A: 🟢%+41.9 | Karma Puan: 175 (Günlük: #23 + Haftalık: #152)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#9)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#35)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+10. SMHX (vaneck fabless semiconduc) | Yarı İletken
+📈 1H: 🟢%+10.6 | 1A: 🟢%+23.0 | Karma Puan: 177 (Günlük: #85 + Haftalık: #92)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#10)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#152)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+
+───────────────
+🐳 HACİM ŞİDDETİ LİDERLERİ TOP 10 (DEV PARA GİRİŞ/ÇIKIŞLARI)
+Son 1 Haftada Olağandışı Hacim Şiddeti (Volüm X) Görülen Fonlar
+───────────────
+
+1. XYZG (leverage shares 2x long x) ☢️ (Toksik / Kaldıraçlı) | S&P 500 | Hacim: 2.2x
+📈 1H: 🟢%+30.6 | 1A: 🟢%+41.9 | Karma Puan: 175 (Günlük: #23 + Haftalık: #152)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#9)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#35)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+2. AIBU (direxion daily ai and big) ☢️ (Toksik / Kaldıraçlı) | S&P 500 | Hacim: 3.5x
+📈 1H: 🟢%+22.2 | 1A: 🟢%+29.8 | Karma Puan: 208 (Günlük: #50 + Haftalık: #158)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#18)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#82)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+3. QQXL (proshares ultra qqq top 3) ☢️ (Toksik / Kaldıraçlı) | S&P 500 | Hacim: 2.3x
+📈 1H: 🟢%+12.5 | 1A: 🟢%+21.6 | Karma Puan: 274 (Günlük: #82 + Haftalık: #192)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#27)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#159)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+4. MEME (roundhill meme stock etf) | S&P 500 | Hacim: 4.9x
+📈 1H: 🟢%+19.4 | 1A: 🟢%+27.0 | Karma Puan: 277 (Günlük: #62 + Haftalık: #215)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#28)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#94)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+5. RGTX (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500 | Hacim: 1.8x
+📈 1H: 🟢%+76.2 | 1A: 🟢%+50.0 | Karma Puan: 290 (Günlük: #17 + Haftalık: #273)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#30)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#16)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+6. RGTU (tradr 2x long rgti daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500 | Hacim: 1.9x
+📈 1H: 🟢%+77.3 | 1A: 🟢%+53.1 | Karma Puan: 292 (Günlük: #25 + Haftalık: #267)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#31)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#17)
+   ㄴ 3️⃣ Klon Ayıklama: ❌ (Yerine RGTX seçildi)
+
+7. MAGX (roundhill daily 2x long m) ☢️ (Toksik / Kaldıraçlı) | S&P 500 | Hacim: 2.0x
+📈 1H: 🟢%+17.4 | 1A: 🟢%+22.5 | Karma Puan: 304 (Günlük: #120 + Haftalık: #184)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#32)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#109)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+8. URAA (direxion daily uranium in) ☢️ (Toksik / Kaldıraçlı) | Endüstri | Hacim: 1.6x
+📈 1H: 🟢%+16.8 | 1A: 🟢%+25.0 | Karma Puan: 306 (Günlük: #109 + Haftalık: #197)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Emtia/Enerji (İsim))
+
+9. WQTM (wisdomtree quantum comput) | S&P 500 | Hacim: 3.7x
+📈 1H: 🟢%+16.7 | 1A: 🟢%+22.5 | Karma Puan: 307 (Günlük: #55 + Haftalık: #252)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#33)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#121)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+10. MQQQ (tradr 2x long innovation) ☢️ (Toksik / Kaldıraçlı) | S&P 500 | Hacim: 1.5x
+📈 1H: 🟢%+11.6 | 1A: 🟢%+17.6 | Karma Puan: 311 (Günlük: #80 + Haftalık: #231)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#36)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#164)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+
+───────────────
+🚀 AGRESİF GETİRİ LİDERLERİ (SAF MOMENTUM) TOP 10
+───────────────
+
+1. FLYT (tradr 2x long fly daily e) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+31.4 | 1A: 🟢%+221.1 | Karma Puan: 1626 (Günlük: #1624 + Haftalık: #2)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Dün/1G Eksi Kapanış: %-1.2))
+
+2. IONL (graniteshares 2x long ion) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+140.4 | 1A: 🟢%+87.6 | Karma Puan: 2400 (Günlük: #2 + Haftalık: #2398)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#700)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#2)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#2)
+
+3. IONX (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+138.7 | 1A: 🟢%+85.2 | Karma Puan: 2397 (Günlük: #3 + Haftalık: #2394)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#699)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#3)
+   ㄴ 3️⃣ Klon Ayıklama: ❌ (Yerine IONL seçildi)
+
+4. AFRU (t-rex 2x long afrm daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+73.6 | 1A: 🟢%+107.2 | Karma Puan: 86 (Günlük: #5 + Haftalık: #81)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#1)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#7)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#4)
+
+5. CRDU (tradr 2x long crdo daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+72.1 | 1A: 🟢%+104.7 | Karma Puan: 477 (Günlük: #374 + Haftalık: #103)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Evvelsi Gün/2G Eksi Kapanış: %-11.7))
+
+6. QBTX (tradr 2x long qbts daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+115.9 | 1A: 🟢%+60.5 | Karma Puan: 3346 (Günlük: #113 + Haftalık: #3233)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#976)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#8)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#5)
+
+7. CRMX (tradr 2x long crml daily) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+85.2 | 1A: 🟢%+90.0 | Karma Puan: 536 (Günlük: #410 + Haftalık: #126)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#93)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#60)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: ❌ (Hacim Dışı)
+
+8. QPUX (defiance 2x daily long pu) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+100.5 | 1A: 🟢%+65.6 | Karma Puan: 1509 (Günlük: #15 + Haftalık: #1494)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#370)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#10)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#6)
+
+9. MVLL (graniteshares 2x long mrv) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+17.5 | 1A: 🟢%+130.3 | Karma Puan: 503 (Günlük: #502 + Haftalık: #1)
+   ㄴ 1️⃣ TEFAS Barajı: ❌ (Ölü Kedi Filtresi (Evvelsi Gün/2G Eksi Kapanış: %-1.6))
+
+10. HIMZ (defiance daily target 2x) ☢️ (Toksik / Kaldıraçlı) | S&P 500
+📈 1H: 🟢%+111.1 | 1A: 🟢%+29.2 | Karma Puan: 3662 (Günlük: #22 + Haftalık: #3640)
+   ㄴ 1️⃣ TEFAS Barajı: ✅ (#1024)
+   ㄴ 2️⃣ 1/N Kelly Gladyatör: ✅ (#1)
+   ㄴ 5️⃣ Top10 ve %10 Kuralı: 👑 SEÇİLDİ (#1)
+
+
+───────────────
+🔬 MODEL PORTFÖY (TOP 10 SEPETİ) DETAYLI ANALİZİ
+───────────────
+
+🔹 1. HIMZ — ⭐ Kelly: %19.6 | 🤝 Elinde Tut
+   ㄴ 🎯 Dayanak: HIMS ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 3662 (Günlük S: #22 + Haftalık S: #3640)
+   ㄴ 📅 Günlük Akış (Master Sıra: #22 | Raw Puan: 741)
+      1G:🟢%13.2 (19)
+      2G:🟢%21.1 (7)
+      3G:🟢%28.5 (7)
+      4G:🟢%1.8 (693)
+      5G:🟢%17.6 (15)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #3640 | Raw Puan: 12094)
+      1.H:🟢%111.1 (4)
+      2.H:🟢%2.0 (2592)
+      3.H:🔴%4.2 (4670)
+      4.H:🔴%37.3 (4828)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #1 | T-1: #3 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): Enerji (%61) | VIX Korku (%50)
+   ㄴ 🔗 Korelasyon (1A): Teknoloji (%59) | Nasdaq 100 (%55)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %111.1 | 1A: %29.2): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: 0.26) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 4.05) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-31.5) (Çöküş) 🛡️ Stabil
+      1.30 (1A: 2.91) (Z-Skor) 🟢 İvmeli
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 2. IONL — ⭐ Kelly: %17.8 | 🤝 Elinde Tut
+   ㄴ 🎯 Dayanak: IONQ ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 2400 (Günlük S: #2 + Haftalık S: #2398)
+   ㄴ 📅 Günlük Akış (Master Sıra: #2 | Raw Puan: 255)
+      1G:🟢%6.1 (86)
+      2G:🟢%6.4 (60)
+      3G:🟢%42.1 (2)
+      4G:🟢%40.0 (5)
+      5G:🟢%7.1 (102)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #2398 | Raw Puan: 9545)
+      1.H:🟢%140.4 (1)
+      2.H:🔴%4.5 (4637)
+      3.H:🟢%11.5 (113)
+      4.H:🔴%26.7 (4794)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #2 | T-1: #1 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): Tarım (%73) | Nasdaq 100 (%73)
+   ㄴ 🔗 Korelasyon (1A): Nasdaq 100 (%58) | Teknoloji (%57)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %140.4 | 1A: %87.6): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: 0.94) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 4.70) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-35.9) (Çöküş) 🛡️ Stabil
+      0.94 (1A: 2.46) (Z-Skor) 🟡 Stabil
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 3. MSTP — ⭐ Kelly: %14.0 | 🤝 Elinde Tut
+   ㄴ 🎯 Dayanak: MSTR ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 2483 (Günlük S: #6 + Haftalık S: #2477)
+   ㄴ 📅 Günlük Akış (Master Sıra: #6 | Raw Puan: 360)
+      1G:🟢%23.6 (3)
+      2G:🟢%7.6 (46)
+      3G:🟢%8.3 (80)
+      4G:🟢%8.5 (77)
+      5G:🟢%5.5 (154)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #2477 | Raw Puan: 9651)
+      1.H:🟢%64.7 (23)
+      2.H:🟢%14.1 (113)
+      3.H:🔴%10.8 (4799)
+      4.H:🔴%17.5 (4716)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #4 | T-1: #4 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): Kripto Bitcoin (%95) | Dow Jones (%84)
+   ㄴ 🔗 Korelasyon (1A): Kripto Bitcoin (%77) | Tüketim (%72)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %64.7 | 1A: %38.3): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: -1.24) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 2.40) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-26.4) (Çöküş) 🛡️ Stabil
+      1.59 (1A: 3.10) (Z-Skor) 🟢 İvmeli
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 4. AFRU — ⭐ Kelly: %13.2 | 🤝 Elinde Tut
+   ㄴ 🎯 Dayanak: AFRM ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 86 (Günlük S: #5 + Haftalık S: #81)
+   ㄴ 📅 Günlük Akış (Master Sıra: #5 | Raw Puan: 348)
+      1G:🟢%14.3 (13)
+      2G:🟢%2.3 (229)
+      3G:🟢%13.5 (42)
+      4G:🟢%14.9 (31)
+      5G:🟢%13.9 (33)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #81 | Raw Puan: 4678)
+      1.H:🟢%73.6 (14)
+      2.H:🟢%10.2 (199)
+      3.H:🟢%17.0 (46)
+      4.H:🔴%7.4 (4419)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #7 | T-1: #9 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): S&P 500 (%93) | Tüketim (%89)
+   ㄴ 🔗 Korelasyon (1A): Tüketim (%77) | Nasdaq 100 (%75)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %73.6 | 1A: %107.2): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: -0.82) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 2.60) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-14.7) (Çöküş) 🛡️ Stabil
+      1.32 (1A: 2.60) (Z-Skor) 🟢 İvmeli
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 5. QBTX — ⭐ Kelly: %12.8 | 🤝 Elinde Tut
+   ㄴ 🎯 Dayanak: QBTS ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 3346 (Günlük S: #113 + Haftalık S: #3233)
+   ㄴ 📅 Günlük Akış (Master Sıra: #113 | Raw Puan: 2851)
+      1G:🟢%0.7 (2618)
+      2G:🟢%6.8 (53)
+      3G:🟢%44.9 (1)
+      4G:🟢%32.0 (7)
+      5G:🟢%5.0 (172)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #3233 | Raw Puan: 11100)
+      1.H:🟢%115.9 (3)
+      2.H:🔴%1.4 (4504)
+      3.H:🟢%3.1 (1798)
+      4.H:🔴%26.8 (4795)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #8 | T-1: #5 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): Tarım (%68) | Nasdaq 100 (%58)
+   ㄴ 🔗 Korelasyon (1A): Nasdaq 100 (%65) | Teknoloji (%65)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %115.9 | 1A: %60.5): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: 1.34) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 3.07) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-38.0) (Çöküş) 🛡️ Stabil
+      0.81 (1A: 2.26) (Z-Skor) 🟡 Stabil
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 6. QPUX — ⭐ Kelly: %11.7 | 🤝 Elinde Tut
+   ㄴ 🎯 Dayanak: Yapay Zeka / Teknoloji ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 1509 (Günlük S: #15 + Haftalık S: #1494)
+   ㄴ 📅 Günlük Akış (Master Sıra: #15 | Raw Puan: 564)
+      1G:🟢%3.0 (292)
+      2G:🟢%4.2 (119)
+      3G:🟢%37.5 (4)
+      4G:🟢%28.4 (8)
+      5G:🟢%5.9 (141)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #1494 | Raw Puan: 7978)
+      1.H:🟢%100.5 (5)
+      2.H:🟢%1.2 (2989)
+      3.H:🟢%8.7 (211)
+      4.H:🔴%24.9 (4773)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #10 | T-1: #6 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): Tarım (%69) | Nasdaq 100 (%66)
+   ㄴ 🔗 Korelasyon (1A): Nasdaq 100 (%66) | Teknoloji (%64)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %100.5 | 1A: %65.6): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: 0.42) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 3.11) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-34.4) (Çöküş) 🛡️ Stabil
+      0.86 (1A: 2.33) (Z-Skor) 🟡 Stabil
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 7. OKLL — ⭐ Kelly: %10.8 | 🤝 Elinde Tut
+   ㄴ 🎯 Dayanak: OKLO ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 2700 (Günlük S: #4 + Haftalık S: #2696)
+   ㄴ 📅 Günlük Akış (Master Sıra: #4 | Raw Puan: 342)
+      1G:🟢%7.8 (57)
+      2G:🟢%2.6 (205)
+      3G:🟢%16.5 (24)
+      4G:🟢%16.9 (25)
+      5G:🟢%14.5 (31)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #2696 | Raw Puan: 9964)
+      1.H:🟢%72.6 (15)
+      2.H:🟢%7.1 (452)
+      3.H:🔴%10.3 (4790)
+      4.H:🔴%17.0 (4707)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #11 | T-1: #10 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): Nasdaq 100 (%79) | Tarım (%74)
+   ㄴ 🔗 Korelasyon (1A): Teknoloji (%77) | Nasdaq 100 (%74)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %72.6 | 1A: %37.6): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: 0.45) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 3.10) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-35.7) (Çöküş) 🛡️ Stabil
+      1.09 (1A: 2.25) (Z-Skor) 🟢 İvmeli
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 8. BULG — ❌ ELENDİ (%10 Eşiği Altı | Orijinal: %8.1)
+   ㄴ 🎯 Dayanak: BULL ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 3087 (Günlük S: #33 + Haftalık S: #3054)
+   ㄴ 📅 Günlük Akış (Master Sıra: #33 | Raw Puan: 1119)
+      1G:🟢%6.8 (67)
+      2G:🟢%0.5 (979)
+      3G:🟢%23.0 (15)
+      4G:🟢%19.4 (21)
+      5G:🟢%13.8 (37)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #3054 | Raw Puan: 10679)
+      1.H:🟢%79.4 (10)
+      2.H:🟢%3.8 (1360)
+      3.H:🔴%2.8 (4619)
+      4.H:🔴%15.6 (4690)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #12 | T-1: #25 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): S&P 500 (Veri Yetersiz)
+   ㄴ 🔗 Korelasyon (1A): S&P 500 (Veri Yetersiz)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %79.4 | 1A: %52.7): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: -1.95) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 2.43) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-23.3) (Çöküş) 🛡️ Stabil
+      0.98 (1A: 2.44) (Z-Skor) 🟡 Stabil
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+🔹 9. LMNX — ❌ ELENDİ (%10 Eşiği Altı | Orijinal: %8.0)
+   ㄴ 🎯 Dayanak: LMND ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 4235 (Günlük S: #1 + Haftalık S: #4234)
+   ㄴ 📅 Günlük Akış (Master Sıra: #1 | Raw Puan: 240)
+      1G:🟢%6.1 (85)
+      2G:🟢%8.3 (37)
+      3G:🟢%10.5 (59)
+      4G:🟢%13.7 (36)
+      5G:🟢%15.4 (23)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #4234 | Raw Puan: 13063)
+      1.H:🟢%66.7 (22)
+      2.H:🔴%22.6 (4825)
+      3.H:🟢%1.1 (3576)
+      4.H:🔴%12.9 (4640)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #13 | T-1: #12 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): Tarım (%82) | Teknoloji (%73)
+   ㄴ 🔗 Korelasyon (1A): Biyoteknoloji (%66) | Teknoloji (%63)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %66.7 | 1A: %13.7): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: 1.15) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 3.15) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-36.5) (Çöküş) 🛡️ Stabil
+      1.16 (1A: 1.70) (Z-Skor) 🟢 İvmeli
+   ㄴ 📝 Aksiyon: Temkinli/Kademeli alım denenebilir. (Kâr beyana tabi)
+
+
+🔹 10. USGG — ❌ ELENDİ (%10 Eşiği Altı | Orijinal: %7.7)
+   ㄴ 🎯 Dayanak: USAR ☢️ (Toksik / Kaldıraçlı) | Tematik ABD Endeksi | S&P 500
+   ㄴ 🧮 Karma Puan: 2369 (Günlük S: #72 + Haftalık S: #2297)
+   ㄴ 📅 Günlük Akış (Master Sıra: #72 | Raw Puan: 2091)
+      1G:🟢%17.0 (11)
+      2G:🟢%0.4 (1390)
+      3G:🟢%16.5 (25)
+      4G:🟢%2.0 (578)
+      5G:🟢%7.7 (87)
+   ㄴ 🏆 İzole Sıra (Master Sıra: #2297 | Raw Puan: 9364)
+      1.H:🟢%50.3 (36)
+      2.H:🟢%0.4 (3564)
+      3.H:🟢%4.0 (976)
+      4.H:🔴%26.3 (4788)
+   ㄴ 🕰️ Kelly Sırası: Bugün: #14 | T-1: #16 | T-2: - | T-3: -
+   ㄴ 🔗 Korelasyon (1H): S&P 500 (Veri Yetersiz)
+   ㄴ 🔗 Korelasyon (1A): S&P 500 (Veri Yetersiz)
+   ㄴ 🔥 TEFAS Bükücü (Fon 1H: %50.3 | 1A: %15.6): Liderlerin tamamı (TLY) aşıldı!
+   ㄴ ⚖️ Risk Analizi (1Hafta ve 1Ay):
+      0.00 (1A: 1.07) (Sharpe) 🔴 Zayıf Getiri
+      1.00 (1A: 3.81) (Beta) 🟢 Uyumlu
+      %0.0 (1A: %-33.7) (Çöküş) 🛡️ Stabil
+      1.48 (1A: 2.61) (Z-Skor) 🟢 İvmeli
+   ㄴ 📝 Aksiyon: Kâr satışı düşünülebilir. Yeni maliyetlenme çok riskli. (Kâr beyana tabi)
+
+
+📊 Algoritma Eliminasyon Özeti:
+1️⃣ TEFAS Barajı: 4841 fondan [TLY %4.0 Haftalık] Kralını geçebilen 1080 Fon listeye girdi.
+2️⃣ 1/N Kelly Gladyatör: Ağırlık eşiğinin (1/N) altında kalan zayıf fonlar elendi ➜ 493 Güçlü Fon hayatta kaldı.
+3️⃣ Klon Ayıklama: Birebir aynı varlığa odaklanan zayıf klonlar çıkarıldı ➜ 438 Benzersiz Fon arenaya dizildi.
+4️⃣ Emtia Filtresi: Fiziksel dayanaklı 0 adet maden/tarım fonu elendi ➜ 438 Fon yarışa devam ediyor.
+5️⃣ Top10 ve %10 Kuralı: Zirve Top 10 seçildi, %10 zayıf ağırlıklar kesildi ➜ 7 Fonluk altın sepet!
+
+
+\n\n💼 BÖLÜM 2: POZİSYONU KORUNANLAR
+(Her iki analizde de yer alan kemik kadro)
+
+▪️ 🤝 HIMZ, IONL, QBTX, QPUX (Bu varlıklar sistemde kalmaya devam ediyor)
+\n💼 BÖLÜM 3: PORTFÖYDEN ÇIKANLAR
+(Önceki analizde olup listeden düşenler)
+
+▪️ 🔴 NVTX (Listeden düştü)
+▪️ 🔴 ORCU (Listeden düştü)
+▪️ 🔴 RKLX (Listeden düştü)
+\n💼 BÖLÜM 4: PORTFÖYE YENİ GİRENLER
+(Yeni listede yer alan taze girişler)
+
+▪️ 🟢 MSTP (Yeni Giriş) | Kelly: %14.0 | 💰 Fiyat: $2.49
+▪️ 🟢 AFRU (Yeni Giriş) | Kelly: %13.2 | 💰 Fiyat: $9.22
+▪️ 🟢 OKLL (Yeni Giriş) | Kelly: %10.8 | 💰 Fiyat: $10.46
+\n💼 BÖLÜM 5: RİSK PARAMETRELERİ
+
+⚠️ KRİTİK YOĞUNLAŞMA: Portföyünüz 'Kuantum/AI' alanında (Kümelenme: %42) aşırı yoğunlaşmıştır!
+📊 Sektörel Dağılım: Kuantum/AI (%42.4) | Endeks (Dayanak: HIMS) (%19.6) | Endeks (Dayanak: MSTR) (%14.0) | Endeks (Dayanak: AFRM) (%13.2) | Nükleer / Enerji (%10.8)
+\n\n
+───────────────
+📎 ID: #20260418-0057 | 💡 4841 ABD ETF'i tarandı (252 Junk Elendi).
+⚠️ TSİ 16:30-23:00 arası aktiftir. Limit emir önerilir.

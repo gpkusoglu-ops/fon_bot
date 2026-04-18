@@ -1,0 +1,142 @@
+🎯 *TEFAS FON SEÇİCİ (HEIKIN ASHI)*
+_🕒 Analiz: 14.03.2026 18:57 | 📁 Veri: 14.03.2026 11:26_
+📊 *Güncel Makro Durum:*
+BİST30 (1H:%+2.3 | 1G:%-1.4) 🟥 (🟩🟥): BEKLE 🟡
+BİST100 (1H:%+2.3 | 1G:%-1.5) 🟥 (🟩🟥): BEKLE 🟡
+BİST GYO (1H:%-13.0 | 1G:%-7.3) 🟥 (🟥🟥): SAT 🔴
+BİST Banka (1H:%-1.7 | 1G:%-3.3) 🟥 (🟥🟥): SAT 🔴
+BİST Teknoloji (1H:%+3.4 | 1G:%+1.5) 🟩 (🟩🟩): AL 🟢
+Emtia (Geniş) (1H:%+4.4 | 1G:%-0.5) 🟩 (🟩🟩): AL 🟢
+Tarım (Global) (1H:%+0.1 | 1G:%+0.0) 🟩 (🟩🟩): AL 🟢
+Petrol (UK/Brent) (1H:%+6.7 | 1G:%-1.5) 🟩 (🟩🟩): AL 🟢
+Petrol (US/WTI) (1H:%+8.6 | 1G:%+3.1) 🟩 (🟩🟩): AL 🟢
+Altın (1H:%-1.6 | 1G:%-1.1) 🟥 (🟥🟥): SAT 🔴
+Gümüş (1H:%-3.0 | 1G:%-3.9) 🟥 (🟥🟥): SAT 🔴
+
+📌 *İZLEME LİSTESİ (Pusu / Takip):*
+▪️ BİST30 / BİST100: PHE (1G:%+0.7 | 1H:%+3.5 | 1A:%+15.5) / TLY (1G:%+0.3 | 1H:%+3.2 | 1A:%+17.3)
+
+
+💼 *MODEL PORTFÖY (2'LÜ SEPET) DETAYLI ANALİZİ*
+⚖️ *Strateji:* Saf Analitik Kelly Kriteri
+Kapsam:
+_%56.4 TLY (BORSA Sınıfı Alternatifi (Serbest) (Trend Güçlü) / Serbest)
+%43.6 PBR (BORSA Sınıfı Alternatifi (Değişken) (Trend Güçlü) / Değişken)_
+
+🚫 *Kelly Analitiği Tarafından Ağırlığı Düşük Bulunup Elenenler (<%10)*:
+▪️ _%7.7 AES (🛢️ Petrol Trendi Güçlü: Taktiksel Kalkan (AL Sinyali) / Fon Sepeti)_
+▪️ _%7.7 TGE (KIYMETLİ MADEN & EMTİA Sınıfı Alternatifi (Fon Sepeti) (Trend Güçlü) / Fon Sepeti)_
+▪️ _%7.7 OVD (KIYMETLİ MADEN & EMTİA Sınıfı Alternatifi (Fon Sepeti) (Trend Güçlü) / Fon Sepeti)_
+
+🔹 *Seçim:* TLY (14.03.2026 Verisi) ⚡ Stopaj Hesaplanmış Getiri | 🎯 Dayanak: BORSA Sınıfı Alternatifi (Serbest) (Trend Güçlü) (Serbest)
+🔱 **MTF Heikin Puanı:** 4.65 ⚡ (1G: %0.29 | 2G: %1.20 | 3G: %4.34 | 4G: %3.93 | 5G: %4.40)
+🖥 Sermaye Akışı (Flow): %+0.1 | 🟡 Nötr
+🥇 Getiri Sırası (Genel): 1G: 197/965 | 2G: 52/965 | 3G: 70/965 | 4G: 61/965 | 5G: 18/965
+🥇 Getiri Sırası (Kendi Türü): 1G: 55/343 | 2G: 17/343 | 3G: 14/343 | 4G: 19/343 | 5G: 11/343
+📈 Getiri Oranları: 1G: %0.29 | 2G: %1.20 | 3G: %4.34 | 4G: %3.93 | 5G: %4.40
+🌊 Para Çıkış/Giriş: 1G: %+2.70 | 2G: %+4.17 | 3G: %+6.11 | 4G: %+0.00 | 5G: %+10.27
+▪️ Haftalık Mevduat (%1.0) Kıyası: %+13.32 Net Fark (🟢 Yendi)
+▪️ Risk/Getiri Verimi: Sharpe: 5.68 (Muazzam Verim) 🔥 | Beta: 3.00 (Agresif)
+▪️ Max Düşüş (1 Ay): %-1.67 🟢 (Düşük Risk)
+▪️ Makro Uyum (1 Ay): %-14.5 Korelasyon (BİST100 vs TLY) 🔴 (Zayıf/Zıt Uyum)
+▪️ 💸 Vergi Notu: Bu fonun kârından ort. %17.5 stopaj kesintisi hesaba katılmıştır.
+▪️ Fiyat Isınması: Z-Skor 1.51 | 🟡 Isınıyor
+▪️ Aksiyon Planı: 
+
+🔹 *Seçim:* PBR (14.03.2026 Verisi) ⚡ Stopaj Hesaplanmış Getiri | 🎯 Dayanak: BORSA Sınıfı Alternatifi (Değişken) (Trend Güçlü) (Değişken)
+🔱 **MTF Heikin Puanı:** 2.82 ⚡ (1G: %0.76 | 2G: %0.58 | 3G: %1.29 | 4G: %1.54 | 5G: %1.70)
+🖥 Sermaye Akışı (Flow): %+0.9 | 🟡 Nötr
+🥇 Getiri Sırası (Genel): 1G: 80/965 | 2G: 129/965 | 3G: 435/965 | 4G: 322/965 | 5G: 125/965
+🥇 Getiri Sırası (Kendi Türü): 1G: 9/145 | 2G: 17/145 | 3G: 96/145 | 4G: 52/145 | 5G: 8/145
+📈 Getiri Oranları: 1G: %0.76 | 2G: %0.58 | 3G: %1.29 | 4G: %1.54 | 5G: %1.70
+🌊 Para Çıkış/Giriş: 1G: %+7.82 | 2G: %+17.95 | 3G: %+25.93 | 4G: %+0.00 | 5G: %+73.34
+▪️ Haftalık Mevduat (%1.0) Kıyası: %+8.75 Net Fark (🟢 Yendi)
+▪️ Risk/Getiri Verimi: Sharpe: 1.92 (İyi Verim) 🔸 | Beta: 2.55 (Agresif)
+▪️ Makro Uyum (1 Ay): %23.2 Korelasyon (BİST100 vs PBR) 🔴 (Zayıf/Zıt Uyum)
+▪️ 💸 Vergi Notu: Bu fonun kârından ort. %17.5 stopaj kesintisi hesaba katılmıştır.
+▪️ Fiyat Isınması: Z-Skor 1.53 | 🟡 Isınıyor
+▪️ Aksiyon Planı: 
+
+🔥 *YAKIN TAKİP (Sıcak Para) & MODEL PORTFÖY AKIŞI*
+_Son 1 Haftada En Çok Para Girişi Olanlar (PPF Hariç)_
+▪️ ✅ TLY (Serbest) | ⚡ MTF Puanı: 4.65
+   ㄴ 💸 1H: +6.8 Milyar ₺ (1G: +1.9 Milyar ₺)
+▪️ PHE (Hisse Senedi) | ⚡ MTF Puanı: 3.89
+   ㄴ 💸 1H: +4.0 Milyar ₺ (1G: +929.2 Milyon ₺)
+▪️ ✅ PBR (Değişken) | ⚡ MTF Puanı: 2.82
+   ㄴ 💸 1H: +3.4 Milyar ₺ (1G: +586.0 Milyon ₺)
+▪️ KZL (Katılım) | ⚡ MTF Puanı: -0.29
+   ㄴ 💸 1H: +1.9 Milyar ₺ (1G: +754.2 Milyon ₺)
+▪️ UP2 (Serbest) | ⚡ MTF Puanı: 0.18
+   ㄴ 💸 1H: +612.8 Milyon ₺ (1G: +386.9 Milyon ₺)
+▪️ ✅ AES (Fon Sepeti) | 🔥 MTF Puanı: 16.26
+   ㄴ 💸 1H: +515.2 Milyon ₺ (1G: -187.2 Milyon ₺)
+
+---CHUNK_SPLIT---
+
+▪️ BIS (Serbest) | ⚡ MTF Puanı: -0.36
+   ㄴ 💸 1H: +401.6 Milyon ₺ (1G: +0.1 Milyon ₺)
+▪️ ✅ TGE (Fon Sepeti) | ⚡ MTF Puanı: 6.20
+   ㄴ 💸 1H: +283.1 Milyon ₺ (1G: -18.0 Milyon ₺)
+▪️ TI4 (Değişken) | ❄️ MTF Puanı: -0.52
+   ㄴ 💸 1H: +190.6 Milyon ₺ (1G: +141.3 Milyon ₺)
+▪️ ✅ OVD (Fon Sepeti) | ⚡ MTF Puanı: 3.63
+   ㄴ 💸 1H: +39.4 Milyon ₺ (1G: +8.0 Milyon ₺)
+
+👑 *MTF ALPHA & EMA MOMENTUM LİDERLERİ (1G-5G) TOP 10*
+_Heikin Ashi İvmesiyle Benchmarks'ı Ezenler_
+▪️ *HKM* (Serbest) ➡️ Puan: 24.84 🔥 _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%4.9 | 2G:%10.5 | 3G:%18.9 | 4G:%25.3 | 5G:%21.3_
+   ㄴ 💸 _Para Girişi: 1H: +4.4 Mn TL (1G: +4.5 Mn ₺) | Cashflow: -0.03_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Strateji Filtrelerine Uymadı (Alpha King Profit-Taking Exception)_
+▪️ *BRT* (Serbest) ➡️ Puan: 17.52 🔥 _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%6.7 | 2G:%7.8 | 3G:%10.2 | 4G:%12.9 | 5G:%12.6_
+   ㄴ 💸 _Para Girişi: 1H: -538.6 B TL (1G: -29212 ₺) | Cashflow: -0.20_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Strateji Filtrelerine Uymadı (Alpha King Profit-Taking Exception)_
+▪️ *AES* (Fon Sepeti) ➡️ Puan: 16.26 🔥 _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%8.2 | 2G:%7.7 | 3G:%-0.0 | 4G:%9.9 | 5G:%17.8_
+   ㄴ 💸 _Para Girişi: 1H: +515.2 Mn TL (1G: -187.2 Mn ₺) | Cashflow: 0.51_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ✅ _Model Portföyde (Seçildi)_
+▪️ *IIE* (Serbest) ➡️ Puan: 15.53 🔥 _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%2.7 | 2G:%5.2 | 3G:%11.3 | 4G:%15.0 | 5G:%15.3_
+   ㄴ 💸 _Para Girişi: 1H: -24.2 Mn TL (1G: -3.6 Mn ₺) | Cashflow: -0.15_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Strateji Filtrelerine Uymadı (Alpha King Profit-Taking Exception)_
+▪️ *KVT* (Hisse Senedi) ➡️ Puan: 8.49 ⚡ _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%2.2 | 2G:%2.5 | 3G:%6.5 | 4G:%7.7 | 5G:%6.2_
+   ㄴ 💸 _Para Girişi: 1H: +167.6 B TL (1G: +75988 ₺) | Cashflow: 0.01_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Para Giriş İvmesi Yetersiz (FlowRatio: 0.01)_
+▪️ *DNK* (Serbest) ➡️ Puan: 8.42 🔥 _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%1.4 | 2G:%2.4 | 3G:%2.4 | 4G:%8.3 | 5G:%7.4_
+   ㄴ 💸 _Para Girişi: 1H: -20.7 Mn TL (1G: -20.4 Mn ₺) | Cashflow: 0.51_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Para Giriş İvmesi Yetersiz (FlowRatio: 0.51)_
+▪️ *KPH* (Hisse Senedi) ➡️ Puan: 6.61 ⚡ _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%1.8 | 2G:%2.4 | 3G:%5.7 | 4G:%5.8 | 5G:%3.7_
+   ㄴ 💸 _Para Girişi: 1H: -1.4 Mn TL (1G: +313718 ₺) | Cashflow: 0.00_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Para Giriş İvmesi Yetersiz (FlowRatio: 0.00)_
+▪️ *TIL* (Hisse Senedi) ➡️ Puan: 6.55 ⚡ _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%1.7 | 2G:%2.2 | 3G:%5.7 | 4G:%5.2 | 5G:%4.0_
+   ㄴ 💸 _Para Girişi: 1H: +3.5 Mn TL (1G: +80061 ₺) | Cashflow: 0.06_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Para Giriş İvmesi Yetersiz (FlowRatio: 0.06)_
+▪️ *ENJ* (Hisse Senedi) ➡️ Puan: 6.39 ⚡ _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%1.7 | 2G:%1.8 | 3G:%5.0 | 4G:%5.6 | 5G:%4.3_
+   ㄴ 💸 _Para Girişi: 1H: +603.5 B TL (1G: +302416 ₺) | Cashflow: 0.02_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Para Giriş İvmesi Yetersiz (FlowRatio: 0.02)_
+▪️ *IDI* (Hisse Senedi) ➡️ Puan: 6.38 ⚡ _[5G EMA & 5G Momentum]_
+   ㄴ 📈 _Getiri: 1G:%0.2 | 2G:%1.4 | 3G:%6.9 | 4G:%7.6 | 5G:%6.0_
+   ㄴ 💸 _Para Girişi: 1H: +100.0 B TL (1G: +51602 ₺) | Cashflow: -0.10_
+   ㄴ 🏢 _Fon Büyüklüğü: Bilinmiyor_
+   ㄴ ❌ _Elendi: Para Giriş İvmesi Yetersiz (FlowRatio: -0.10)_
+
+⚖️ *Piyasa Radarı:* 27.1 (ABD/Global) | Nötr / Kâr Satışı *(Not: BİST ayrışabilir)*
+
+---CHUNK_SPLIT---
+

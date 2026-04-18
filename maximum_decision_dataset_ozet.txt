@@ -1,0 +1,54 @@
+============================================================
+MAXIMUM DECISION DATASET – ÖZET RAPOR
+(Sadece 3 Excel; harici veri yok)
+============================================================
+
+## 1) TOP 20 (rank_1m)
+--------------------------------------------------
+  1 | BMU | %38.95 | BULLS PORTFÖY MUTLAK GETİRİ HEDEFLİ
+  2 | PHE | %29.46 | PUSULA PORTFÖY HİSSE SENEDİ FONU (H
+  3 | DKR | %24.95 | DENİZ PORTFÖY ONDÖRDÜNCÜ SERBEST FO
+  4 | PBR | %19.25 | PUSULA PORTFÖY BİRİNCİ DEĞİŞKEN FON
+  5 | HRZ | %18.36 | AKTİF PORTFÖY BIST HALKA ARZ ŞİRKET
+  6 | BHA | %18.30 | BULLS PORTFÖY HİSSE SENEDİ (TL) FON
+  7 | SBH | %17.73 | SPARTA PORTFÖY BİRİNCİ HİSSE SENEDİ
+  8 | PIR | %17.01 | PİRAMİT PORTFÖY ALTIN FONU
+  9 | PTN | %16.42 | PHİLLİP PORTFÖY ALTIN FONU
+  10 | HGM | %16.31 | HEDEF PORTFÖY İKİNCİ HİSSE SENEDİ (
+  11 | ROF | %16.26 | ROTA PORTFÖY ONUNCU SERBEST FON
+  12 | ITC | %16.21 | INVEO PORTFÖY TEMETTÜ ÖDEYEN ŞİRKET
+  13 | GZL | %16.05 | GARANTİ PORTFÖY TARIM VE GIDA SEKTÖ
+  14 | TRO | %15.92 | TRIVE PORTFÖY ALTIN FONU
+  15 | KHJ | %15.76 | ATLAS PORTFÖY KATILIM HİSSE SENEDİ 
+  16 | GSP | %15.67 | AZİMUT PORTFÖY  KAR PAYI ÖDEYEN HİS
+  17 | YHK | %15.62 | YAPI KREDİ PORTFÖY KATILIM HİSSE SE
+  18 | SKO | %15.57 | STRATEJİ PORTFÖY KAR PAYI ÖDEYEN Hİ
+  19 | ASJ | %15.56 | AKTİF PORTFÖY HİSSE SENEDİ (TL) FON
+  20 | TI3 | %15.55 | İŞ PORTFÖY İŞ BANKASI İŞTİRAKLERİ E
+
+## 2) TOP 10 OVERALL QUANT SCORE
+--------------------------------------------------
+  PHE | score 84.48 | PUSULA PORTFÖY HİSSE SENEDİ FONU (H
+  ROF | score 84.09 | ROTA PORTFÖY ONUNCU SERBEST FON
+  PBR | score 83.70 | PUSULA PORTFÖY BİRİNCİ DEĞİŞKEN FON
+  TRO | score 83.60 | TRIVE PORTFÖY ALTIN FONU
+  PIR | score 83.31 | PİRAMİT PORTFÖY ALTIN FONU
+  RDF | score 82.80 | ROTA PORTFÖY DOKUZUNCU HİSSE SENEDİ
+  SKO | score 82.77 | STRATEJİ PORTFÖY KAR PAYI ÖDEYEN Hİ
+  BHA | score 82.44 | BULLS PORTFÖY HİSSE SENEDİ (TL) FON
+  YHK | score 82.09 | YAPI KREDİ PORTFÖY KATILIM HİSSE SE
+  GLG | score 81.65 | AKTİF PORTFÖY CAPİTAL HİSSE SENEDİ 
+
+## 3) EN GÜÇLÜ 3 ŞEMSİYE (ort_1m yüksek)
+--------------------------------------------------
+  1. Kıymetli Madenler Şemsiye Fonu | ort_1m: %13.05
+  2. Hisse Senedi Şemsiye Fonu | ort_1m: %10.89
+  3. Katılım Şemsiye Fonu | ort_1m: %5.68
+
+## 4) RİSKLİ AMA YÜKSEK MOMENTUM (low_base_risk=True veya extreme_return_flag=True; rank_1m ≤ 30)
+--------------------------------------------------
+  PHE | rank_1m=2 | low_base=False extreme_ret=True | PUSULA PORTFÖY HİSSE SENEDİ FONU (H
+  PIR | rank_1m=8 | low_base=False extreme_ret=True | PİRAMİT PORTFÖY ALTIN FONU
+  PTN | rank_1m=9 | low_base=False extreme_ret=True | PHİLLİP PORTFÖY ALTIN FONU
+  ROF | rank_1m=11 | low_base=False extreme_ret=True | ROTA PORTFÖY ONUNCU SERBEST FON
+  TRO | rank_1m=14 | low_base=False extreme_ret=True | TRIVE PORTFÖY ALTIN FONU

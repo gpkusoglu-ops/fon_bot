@@ -1,0 +1,36 @@
+//@version=5
+indicator("BIST30 VIOP Pre-Market Radar", overlay=true)
+
+// KULLANIM KILAVUZU:
+// Bu script BIST:XU0301! (BIST 30 Endeksi Vadeli İşlem Sözleşmesi) için tasarlanmıştır.
+// Gece seansları (18:10 - 23:00) ve Sabah seanslarında (09:30 - 10:00) ani hacim/momentum
+// kırılımlarını tespit ederek Spot borsa açılmadan 30 dk veya 12 saat önce erken uyarı sinyali üretir.
+// 
+// ALARM KURULUMU:
+// 1. Sağdaki Alarmlar (saat ikonu) sekmesine gelin -> '+' tuşuna basın.
+// 2. Koşul olarak "VIOP Pre-Market Radar" ı seçin. İşlem olarak "Any alert() function call".
+// 3. Webhook URL kısmına: sunucu_ipadresi_veya_ngrok_url/viop_webhook
+// 4. Mesaj kısmına "{{strategy.order.alert_message}}" "veyahut boş bırakın (alert metni kendi içinde JSON basar)".
+
+fast_length = input.int(12, title="MACD Hızlı Periyodu")
+slow_length = input.int(26, title="MACD Yavaş Periyodu")
+macd_signal_length = input.int(9, title="MACD Sinyal Periyodu")
+[macdLine, signalLine, _] = ta.macd(close, fast_length, slow_length, macd_signal_length)
+
+rsi_length = input.int(14, title="RSI Periyodu")
+rsi = ta.rsi(close, rsi_length)
+
+// Sinyal Mantığı
+// Güçlü AL (Momentum onayı)
+long_cond = ta.crossover(macdLine, signalLine) and rsi < 65 and rsi > 40
+// Güçlü SAT (Düşüş onayı)
+short_cond = ta.crossunder(macdLine, signalLine) and rsi > 35 and rsi < 60
+
+plotshape(series=long_cond, title="LONG İvme", location=location.belowbar, color=color.new(color.green, 0), style=shape.labelup, text="LONG")
+plotshape(series=short_cond, title="SHORT Baskı", location=location.abovebar, color=color.new(color.red, 0), style=shape.labeldown, text="SHORT")
+
+if long_cond
+    alert('{"symbol": "' + syminfo.tickerid + '", "timeframe": "' + timeframe.period + '", "signal": "STRONG BUY", "price": "' + str.tostring(close) + '"}', alert.freq_once_per_bar_close)
+
+if short_cond
+    alert('{"symbol": "' + syminfo.tickerid + '", "timeframe": "' + timeframe.period + '", "signal": "STRONG SELL", "price": "' + str.tostring(close) + '"}', alert.freq_once_per_bar_close)

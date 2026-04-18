@@ -1,0 +1,53 @@
+FON FİLTRELEME VE SIRALAMA KRİTERLERİ (TAM LİSTE)
+=====================================================
+
+Bu belge, fon analiz pipeline'ında (pipeline_v9) kullanılan tüm filtreleme, etiketleme ve sıralama mantığını detaylandırmaktadır.
+
+1. FİLTRELEME KRİTERLERİ (ELEME)
+---------------------------------
+Aşağıdaki kurallardan herhangi birine takılan fonlar analiz dışı bırakılır:
+
+A. MATEMATİKSEL VE TREND KONTROLLERİ:
+- Veri Tutarlılığı: Uzun vadeli getiriler, kısa vadeli getirilerin bileşiği ile uyumlu olmalıdır (25% tolerans). Uyumsuz veriler elenir.
+- Negatif Getiri Kontrolü: 1 Ay, 3 Ay, 6 Ay, 1 Yıl veya Yılbaşı getirilerinden herhangi biri NEGATİF (< 0) ise fon elenir ("Asla eksi görme" kuralı).
+- Trend Tutarlılığı: 6 aylık getiri, 3 aylık getiriden düşük olamaz (6A < 3A ise elenir).
+
+B. BENCHMARK (KIYASLAMA) KONTROLLERİ:
+- Hisse Fonları: Kendi ilgili BIST endeksinin (BIST 30, 100, vb.) altında kalanlar elenir. Endeks vermeyenler faiz ile kıyaslanır.
+- Kıymetli Maden Fonları: Altın fonları Altın benchmark'ı, Gümüş fonları Gümüş benchmark'ı altında kalırsa elenir. Genel maden fonları her ikisinin de altında kalırsa elenir.
+- Diğer Fonlar: Hiçbir timeframe'de mevduat faizini (FAIZ) geçemeyen fonlar elenir.
+
+C. NAKİT AKIŞI VE YATIRIMCI KONTROLLERİ:
+- Net Çıkış: "Net Giriş / Çıkış" değeri negatif olan (para çıkan) fonlar elenir.
+- Yatırımcı Azalışı: "Yatırımcı Sayısı (%)" negatif olan (yatırımcı kaybeden) fonlar elenir.
+
+D. ÖZEL VE PİYASA FİLTRELERİ:
+- Kategori Ortalaması: Fon, tüm zaman dilimlerinde (1A, 3A, 6A, 1Y) kendi kategorisinin ortalamasından yüksek getiri sağlamalıdır.
+  * Hisse fonları için çıta: Kategori Ortalaması x 1.02 (%2 alfa zorunluluğu).
+- Göreceli İvme (Relative Momentum): Piyasa yükselirken (BIST > %2) endeks getirisinin en az %75'ini yakalayamayan fonlar elenir.
+- Stopaj Filtresi: %10 stopajı olan fonlar listeden çıkarılır (Hisse yoğun %0 fonlar ve 'Değişken' fonlar hariç).
+- FlowRatio (Likit Gücü): Net Giriş / Toplam Değer oranı %80'in (0.80) altında olan fonlar "Spekülatif/Zayıf" sayılarak elenebilir.
+
+2. SIRALAMA VE PUANLAMA SİSTEMİ
+--------------------------------
+Filtreleri geçen fonlar aşağıdaki kriterlere göre sıralanır:
+
+A. 4 PUAN MOMENTUM SİSTEMİ (FINTABLES MODU):
+- 1 Hafta, 1 Ay, 3 Ay ve 6 Ay getirileri üzerinden ayrı ayrı sıralama yapılır.
+- Bu 4 periyottaki sıralamaların (Rank) toplamı alınır.
+- En düşük toplam puana sahip olan fon (her dönemde en iyiler arasında olan), listenin başına yerleşir.
+
+B. BİLEŞİK SKOR SİSTEMİ (EN İYİ FON MODU):
+- %85 Getiri Puanı: 1 Aylık normalize edilmiş getiri puanı.
+- %15 Nakit Akışı Bonusu: Pozitif nakit girişi ve yatırımcı artışı için verilen ek puanlar (0-100 arası).
+
+3. ETİKETLEME VE RİSK UYARILARI
+--------------------------------
+Listeye giren fonlar için ek analizler yapılır:
+
+- Düşük Likidite Riski: Fon toplam değeri 300 Milyon TL'nin altında olanlar flagged edilir (Sığ tahta uyarısı).
+- Momentum İvme: 1 Aylık performans, periyodik ortalamaların üzerindeyse "ivmeleniyor" etiketi alır.
+- Yorgun Dev (Dead Momentum): Yıllık getirisi çok yüksek olup son 1 ayda durulan fonlar (1 Yıl > 1 Ay * 10).
+- Zombi Fon: Getirisi çok yüksek ama yatırımcı çıkışı başlamış fonlar (Kurumsal çıkış riski).
+- Smart Money Type: Para girişinin "Büyük Para" (kurumsal) mı yoksa "Küçük Yatırımcı" (perakende) kaynaklı mı olduğu analiz edilir.
+- Sharpe Sentetik: Getiri/Oynaklık dengesine bakılarak istikrarlı yükselip yükselmediği ölçülür.

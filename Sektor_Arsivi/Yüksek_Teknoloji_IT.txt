@@ -1,0 +1,114 @@
+=== Yüksek Teknoloji (IT) (112 Adet ETF) ===
+────────────────────────────────────────
+▪️ AGIX   | Getiri: %-3.66  | kraneshares artificial intelligence & technology etf
+▪️ AIQ    | Getiri: %-5.53  | global x artificial intelligence & technology etf
+▪️ AOTS   | Getiri: %-5.05  | aot software platform etf
+▪️ ARKF   | Getiri: %-4.84  | ark blockchain & fintech innovation etf
+▪️ ARKQ   | Getiri: %-7.50  | ark autonomous technology & robotics etf
+▪️ ARTY   | Getiri: %-5.98  | ishares future ai & tech etf
+▪️ AWAY   | Getiri: %-3.51  | amplify travel tech etf
+▪️ BAI    | Getiri: %-3.71  | ishares a.i. innovation and tech active etf
+▪️ BATT   | Getiri: %-7.25  | amplify lithium & battery technology etf
+▪️ BBC    | Getiri: %0.64   | virtus biotech clinical trials etf
+▪️ BBH    | Getiri: %-4.25  | vaneck biotech etf
+▪️ BBP    | Getiri: %-0.21  | virtus biotech etf
+▪️ BCTK   | Getiri: %-5.62  | baron technology etf
+▪️ BIB    | Getiri: %-3.99  | proshares ultra nasdaq biotechnology
+▪️ BIS    | Getiri: %2.01   | proshares ultrashort nasdaq biotechnology
+▪️ BLOK   | Getiri: %-7.16  | amplify blockchain technology etf
+▪️ BPAY   | Getiri: %-7.57  | ishares fintech active etf
+▪️ CARZ   | Getiri: %-7.45  | first trust s-network future vehicles & technology etf
+▪️ CHAT   | Getiri: %0.81   | roundhill generative ai & technology etf
+▪️ CNQQ   | Getiri: %-3.47  | rayliant-chinaamc transformative china tech etf
+▪️ CQQQ   | Getiri: %-10.36 | invesco china technology etf
+▪️ CRTC   | Getiri: %-3.25  | xtrackers us national critical technologies etf
+▪️ CTEC   | Getiri: %-0.26  | global x climatetech etf
+▪️ CTEX   | Getiri: %-6.37  | proshares s&p kensho cleantech etf
+▪️ DTEC   | Getiri: %-5.37  | alps disruptive technologies etf
+▪️ DTRE   | Getiri: %-7.73  | first trust alerian disruptive technology real estate etf
+▪️ DVXK   | Getiri: %-7.14  | webs technology xlk defined volatility etf
+▪️ FBT    | Getiri: %-0.41  | first trust amex biotech index fund
+▪️ FDTX   | Getiri: %-3.60  | fidelity disruptive technology etf
+▪️ FINX   | Getiri: %-5.88  | global x fintech etf
+▪️ FTEC   | Getiri: %-3.53  | fidelity msci information technology index etf
+▪️ FXL    | Getiri: %-2.82  | first trust technology alphadex
+▪️ GGTL   | Getiri: %-4.12  | gabelli global technology leaders etf
+▪️ GNOM   | Getiri: %-5.20  | global x genomics & biotechnology etf
+▪️ GPTY   | Getiri: %-1.15  | yieldmax ai & tech portfolio option income etf
+▪️ GXPT   | Getiri: %-3.73  | global x purecap msci information technology etf
+▪️ HEAL   | Getiri: %-10.50 | global x healthtech etf
+▪️ HTEC   | Getiri: %-6.32  | robo global healthcare technology and innovation etf
+▪️ IBB    | Getiri: %-2.26  | ishares biotechnology etf
+▪️ IBBQ   | Getiri: %-1.50  | invesco nasdaq biotechnology etf
+▪️ IBLC   | Getiri: %-7.86  | ishares blockchain and tech etf
+▪️ IDRV   | Getiri: %-2.67  | ishares self-driving ev and tech etf
+▪️ IETC   | Getiri: %-3.28  | ishares u.s. tech independence focused etf
+▪️ IGM    | Getiri: %-3.50  | ishares expanded tech sector etf
+▪️ IGPT   | Getiri: %-6.18  | invesco ai and next gen software etf
+▪️ IGV    | Getiri: %-3.54  | ishares expanded tech-software sector etf
+▪️ IHAK   | Getiri: %1.10   | ishares cybersecurity and tech etf
+▪️ ITEQ   | Getiri: %0.33   | amplify bluestar israel technology etf
+▪️ IVRS   | Getiri: %-6.64  | ishares future metaverse tech and communications etf
+▪️ IXN    | Getiri: %-4.90  | ishares global tech etf
+▪️ IYW    | Getiri: %-3.43  | ishares u.s. technology etf
+▪️ IZRL   | Getiri: %-2.84  | ark israel innovative technology etf
+▪️ JTEK   | Getiri: %-4.77  | jpmorgan u.s. tech leaders etf
+▪️ KEMQ   | Getiri: %-8.80  | kraneshares emerging markets consumer technology index etf
+▪️ KGRN   | Getiri: %4.27   | kraneshares msci china clean technology index etf
+▪️ KQQQ   | Getiri: %-2.93  | kurv technology titans select etf
+▪️ KROP   | Getiri: %-4.39  | global x agtech & food innovation etf
+▪️ KTEC   | Getiri: %-4.01  | kraneshares hang seng tech index etf
+▪️ LABD   | Getiri: %-12.32 | direxion daily s&p biotech bear 3x etf
+▪️ LABU   | Getiri: %1.26   | direxion daily s&p biotech bull 3x etf
+▪️ LFGY   | Getiri: %-4.22  | yieldmax crypto industry & tech portfolio option income etf
+▪️ LGDX   | Getiri: %-5.17  | intech s&p large cap diversified alpha etf
+▪️ LGHT   | Getiri: %-9.53  | langar global healthtech etf
+▪️ LIT    | Getiri: %-0.93  | global x lithium & battery tech etf
+▪️ LOUP   | Getiri: %-6.68  | innovator deepwater frontier tech etf
+▪️ LRNZ   | Getiri: %-1.44  | trueshares technology, ai & deep learning etf
+▪️ MOTO   | Getiri: %-7.17  | guinness atkinson smart transportation & technology etf
+▪️ PBE    | Getiri: %-1.54  | invesco biotechnology & genome etf
+▪️ PBPH   | Getiri: %-3.86  | portfolio building block world pharma and biotech index etf
+▪️ PSCT   | Getiri: %-4.15  | invesco s&p smallcap information technology etf
+▪️ PTF    | Getiri: %-5.87  | invesco dorsey wright technology momentum etf
+▪️ QQXT   | Getiri: %-5.68  | first trust nasdaq-100 ex-technology sector index fund
+▪️ QTEC   | Getiri: %-2.21  | first trust nasdaq-100-technology sector index fund
+▪️ REW    | Getiri: %5.61   | proshares ultrashort technology
+▪️ ROM    | Getiri: %-8.16  | proshares ultra technology
+▪️ RSPT   | Getiri: %-2.19  | invesco s&p 500 equal weight technology etf
+▪️ SEMI   | Getiri: %-3.82  | columbia select technology etf
+▪️ SHLD   | Getiri: %-4.70  | global x defense tech etf
+▪️ SIXG   | Getiri: %1.23   | defiance connective technologies etf
+▪️ SMDX   | Getiri: %-5.52  | intech s&p small-mid cap diversified alpha etf
+▪️ SPTE   | Getiri: %-5.79  | sp funds s&p global technology etf
+▪️ SPXT   | Getiri: %-4.79  | proshares s&p 500 ex-technology etf
+▪️ STBQ   | Getiri: %-8.86  | amplify stablecoin technology etf
+▪️ TBXU   | Getiri: %-11.99 | direxion daily biotech top 5 bull 2x etf
+▪️ TCHI   | Getiri: %-6.04  | ishares msci china multisector tech etf
+▪️ TDIV   | Getiri: %-4.35  | first trust nasdaq technology dividend index fund
+▪️ TDV    | Getiri: %-5.22  | proshares s&p technology dividend aristocrats etf
+▪️ TDVI   | Getiri: %-4.27  | ft vest technology dividend target income etf
+▪️ TEC    | Getiri: %-4.98  | harbor transformative technologies etf
+▪️ TECB   | Getiri: %-2.87  | ishares u.s. tech breakthrough multisector etf
+▪️ TECS   | Getiri: %6.65   | direxion technology bear 3x etf
+▪️ TEK    | Getiri: %-4.64  | ishares technology opportunities active etf
+▪️ TEKX   | Getiri: %-11.69 | state street galaxy transformative tech accelerators etf
+▪️ TEKY   | Getiri: %-5.89  | lazard next gen technologies etf
+▪️ TINY   | Getiri: %-11.67 | proshares nanotechnology etf
+▪️ TKNQ   | Getiri: %-2.98  | amplify tokenization technology etf
+▪️ TRUT   | Getiri: %-3.79  | vaneck technology trusector etf
+▪️ TTEQ   | Getiri: %-4.19  | t. rowe price technology etf
+▪️ TTXD   | Getiri: %10.78  | direxion daily technology top 5 bear 2x etf
+▪️ TTXU   | Getiri: %-12.30 | direxion daily technology top 5 bull 2x etf
+▪️ TYLG   | Getiri: %-2.46  | global x information technology covered call & growth etf
+▪️ VGT    | Getiri: %-3.37  | vanguard information tech etf
+▪️ WAR    | Getiri: %-2.74  | u.s. global technology and aerospace & defense etf
+▪️ XBI    | Getiri: %2.31   | state street spdr s&p biotech etf
+▪️ XHYT   | Getiri: %-0.66  | bondbloxx usd high yield bond telecom, media & technology sector etf
+▪️ XITK   | Getiri: %-5.92  | state street spdr factset innovative technology etf
+▪️ XLK    | Getiri: %-2.86  | state street technology select sector spdr etf
+▪️ XLKI   | Getiri: %-2.72  | state street technology select sector spdr premium income etf
+▪️ XNTK   | Getiri: %-2.71  | state street spdr nyse technology etf
+▪️ XPND   | Getiri: %-4.40  | first trust expanded technology etf
+▪️ XSW    | Getiri: %-6.26  | state street spdr s&p software & services etf
+▪️ XT     | Getiri: %-4.12  | ishares future exponential technologies etf

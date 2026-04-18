@@ -1,0 +1,265 @@
+//@version=5
+strategy("Varant Bot Strategy 1H (Python Sync)", shorttitle="Varant Strat.(1H)", overlay=true, initial_capital=10000, default_qty_type=strategy.percent_of_equity, default_qty_value=100)
+
+// =======================
+// 1. HEIKIN ASHI (Manuel Hesaplama)
+// =======================
+ha_close = (open + high + low + close) / 4
+var float ha_open = na
+ha_open := na(ha_open[1]) ? (open + close) / 2 : (nz(ha_open[1]) + nz(ha_close[1])) / 2
+ha_high = math.max(high, math.max(ha_open, ha_close))
+ha_low = math.min(low, math.min(ha_open, ha_close))
+
+is_green_ha = ha_close > ha_open
+is_red_ha = ha_close < ha_open
+
+is_alt_fitilsiz_yesil = is_green_ha and (ha_open <= ha_low * 1.002)
+is_ust_fitilsiz_kirmizi = is_red_ha and (ha_open >= ha_high * 0.998)
+
+// =======================
+// 2. LAGUERRE RSI W/ FRACTAL ENERGY
+// =======================
+gamma = 0.2
+fe_length = 13
+v = ta.highest(high, fe_length) - ta.lowest(low, fe_length)
+
+tr = math.max(high - low, math.max(math.abs(high - close[1]), math.abs(low - close[1])))
+sum_tr = math.sum(tr, fe_length)
+
+d = (math.log(sum_tr) - math.log(v == 0 ? 0.0001 : v)) / math.log(fe_length)
+dynamic_alpha = math.exp(-4.6 * (d - 1))
+dynamic_alpha := math.max(0.01, math.min(0.99, dynamic_alpha))
+
+alpha = dynamic_alpha
+
+var float l0 = 0.0
+var float l1 = 0.0
+var float l2 = 0.0
+var float l3 = 0.0
+
+l0 := (1 - alpha) * nz(l0[1]) + alpha * close
+l1 := -alpha * l0 + nz(l0[1]) + (1 - alpha) * nz(l1[1])
+l2 := -alpha * l1 + nz(l1[1]) + (1 - alpha) * nz(l2[1])
+l3 := -alpha * l2 + nz(l2[1]) + (1 - alpha) * nz(l3[1])
+
+cu = (l0 > l1 ? l0 - l1 : 0) + (l1 > l2 ? l1 - l2 : 0) + (l2 > l3 ? l2 - l3 : 0)
+cd = (l1 > l0 ? l1 - l0 : 0) + (l2 > l1 ? l2 - l1 : 0) + (l3 > l2 ? l3 - l2 : 0)
+lrsi = cu + cd != 0 ? cu / (cu + cd) : 0
+
+// =======================
+// 3. STOCH RSI & RSI(14)
+// =======================
+rsi_val = ta.rsi(close, 14)
+
+stoch_len = 14
+smooth_k = 3
+smooth_d = 3
+rsi_low = ta.lowest(rsi_val, stoch_len)
+rsi_high = ta.highest(rsi_val, stoch_len)
+
+stoch_rsi = 100 * (rsi_val - rsi_low) / math.max(1e-5, (rsi_high - rsi_low))
+k = ta.sma(stoch_rsi, smooth_k)
+d_val = ta.sma(k, smooth_d)
+
+// Basit Kesişimler (Ekstrem Şartı Aramayan - Sadece Hedge işlemleri için)
+stoch_cross_up = ta.crossover(k, d_val)
+stoch_cross_down = ta.crossunder(k, d_val)
+
+// Ekstrem Kesişimler (Sadece Yeni LONG/SHORT Girişleri için)
+srsi_buy_cross = stoch_cross_up and k[1] < 30
+srsi_sell_cross = stoch_cross_down and k[1] > 70
+
+srsi_buy_recent = ta.barssince(srsi_buy_cross) <= 5
+srsi_sell_recent = ta.barssince(srsi_sell_cross) <= 5
+
+lrsi_valid_buy = lrsi > 0.2
+lrsi_valid_sell = lrsi < 0.8
+
+// =======================
+// 4. MULTI-TIMEFRAME (MTF) ALIGNMENT
+// =======================
+ha_ticker = ticker.heikinashi(syminfo.tickerid)
+// lookahead=barmerge.lookahead_off prevents future leak in backtesting 
+ha_close_daily = request.security(ha_ticker, "1D", close, lookahead=barmerge.lookahead_off)
+ha_open_daily = request.security(ha_ticker, "1D", open, lookahead=barmerge.lookahead_off)
+
+mtf_green_valid = ha_close_daily > ha_open_daily
+mtf_red_valid = ha_close_daily < ha_open_daily
+
+// =======================
+// 5. STRATEJİ DURUM MAKINASI (STATE TRACKER)
+// =======================
+cond_long_entry = (((rsi_val > 50) and srsi_buy_recent and lrsi_valid_buy and is_alt_fitilsiz_yesil) or (rsi_val >= 70)) and mtf_green_valid
+cond_short_entry = (((rsi_val < 50) and srsi_sell_recent and lrsi_valid_sell and is_ust_fitilsiz_kirmizi) or (rsi_val <= 30)) and mtf_red_valid
+
+// HEDGE'e girmek için Stoch'un 70 üstünde olmasına gerek yok, herhangi bir aşağı/yukarı bükülmede korumaya geçsin.
+cond_hedge_put = (rsi_val < 70 and rsi_val > 50) and stoch_cross_down
+cond_hedge_call = (rsi_val > 30 and rsi_val < 50) and stoch_cross_up
+
+cond_exit_long = (srsi_sell_recent and lrsi_valid_sell and rsi_val < 70) or (rsi_val < 50) or is_ust_fitilsiz_kirmizi
+cond_exit_short = (srsi_buy_recent and lrsi_valid_buy and rsi_val > 30) or (rsi_val >= 50) or is_alt_fitilsiz_yesil
+
+var int state = 0 
+var int hedge_state = 0 
+var float peak_price = na
+var float dip_price = na
+var float entry_price = na
+
+bool signal_long = false
+bool signal_short = false
+bool signal_hedge_put = false
+bool signal_hedge_call = false
+bool signal_close_hedge = false
+bool signal_exit_trend = false
+bool signal_exit_trail = false
+
+// --- LONG İŞLEYİŞİ ---
+if state == 0
+    if cond_long_entry
+        state := 1
+        peak_price := high
+        dip_price := low
+        entry_price := close
+        signal_long := true
+    else if cond_short_entry
+        state := -1
+        peak_price := low
+        dip_price := high
+        entry_price := close
+        signal_short := true
+
+if state == 1
+    peak_price := math.max(nz(peak_price, high), high)
+    dip_price := math.min(nz(dip_price, low), low)
+    cond_trail_long = (close <= peak_price * 0.95)
+    
+    if hedge_state == 0 and cond_hedge_put
+        hedge_state := 1
+        signal_hedge_put := true
+    
+    if hedge_state == 1 and stoch_cross_up
+        hedge_state := 0
+        signal_close_hedge := true
+        
+    if cond_trail_long
+        state := 0
+        hedge_state := 0
+        peak_price := na
+        dip_price := na
+        entry_price := na
+        signal_exit_trail := true
+    else if cond_exit_long
+        state := 0
+        hedge_state := 0
+        peak_price := na
+        dip_price := na
+        entry_price := na
+        signal_exit_trend := true
+
+// --- SHORT İŞLEYİŞİ ---
+if state == -1
+    peak_price := math.min(nz(peak_price, low), low)
+    dip_price := math.max(nz(dip_price, high), high)
+    cond_trail_short = (close >= peak_price * 1.05)
+    
+    if hedge_state == 0 and cond_hedge_call
+        hedge_state := -1
+        signal_hedge_call := true
+        
+    if hedge_state == -1 and stoch_cross_down
+        hedge_state := 0
+        signal_close_hedge := true
+        
+    if cond_trail_short
+        state := 0
+        hedge_state := 0
+        peak_price := na
+        dip_price := na
+        entry_price := na
+        signal_exit_trail := true
+    else if cond_exit_short
+        state := 0
+        hedge_state := 0
+        peak_price := na
+        dip_price := na
+        entry_price := na
+        signal_exit_trend := true
+
+// =======================
+// 5. TEMİZ VE SADE GÖRSELLEŞTİRME
+// =======================
+
+plotshape(signal_long, title="LONG", style=shape.triangleup, location=location.belowbar, color=color.green, text="LONG", textcolor=color.green, size=size.small)
+plotshape(signal_short, title="SHORT", style=shape.triangledown, location=location.abovebar, color=color.red, text="SHORT", textcolor=color.red, size=size.small)
+
+plotshape(signal_hedge_put, title="HEDGE Put Al", style=shape.labeldown, location=location.abovebar, color=color.orange, text="Hedge PUT", textcolor=color.white, size=size.small)
+plotshape(signal_hedge_call, title="HEDGE Call Al", style=shape.labelup, location=location.belowbar, color=color.orange, text="Hedge CALL", textcolor=color.white, size=size.small)
+
+plotshape(signal_close_hedge, title="HEDGE Kapat", style=shape.flag, location=location.abovebar, color=color.yellow, text="Hedge'i Boz\nYola Devam", textcolor=color.black, size=size.small)
+
+// 4. Trend Sonu Çıkış (Patlama)
+plotshape(signal_exit_trend, title="Trend Bitti", style=shape.xcross, location=location.abovebar, color=color.maroon, text="EXIT\n(Trend Çöktü)", textcolor=color.red, size=size.normal)
+
+// 5. İz Süren Stop (Zirveden Dönüş)
+plotshape(signal_exit_trail, title="%5 Trailing Stop", style=shape.labeldown, location=location.abovebar, color=color.blue, text="STOP\n(%5 Kar Al)", textcolor=color.white, size=size.small)
+
+barcolor(is_alt_fitilsiz_yesil ? color.new(color.lime, 40) : (is_ust_fitilsiz_kirmizi ? color.new(color.fuchsia, 40) : na))
+
+// =======================
+// 6. DASHBOARD (BİLGİ PANELİ)
+// =======================
+var table dash = table.new(position.top_right, 2, 6, border_width = 1, frame_color=color.gray, frame_width=1)
+
+if barstate.islast
+    table.cell(dash, 0, 0, "DURUM", text_color=color.white, bgcolor=color.new(color.black, 30))
+    table.cell(dash, 1, 0, "AKTİF POZİSYON", text_color=color.white, bgcolor=color.new(color.black, 30))
+    
+    string durum_text = "NÖTR (Nakit)"
+    color durum_color = color.gray
+    float current_pnl = na
+    float peak_pnl = na
+    float dip_pnl = na
+    
+    if state == 1
+        durum_text := hedge_state == 1 ? "LONG + HEDGE (PUT Koruması)" : "LONG (Sadece CALL)"
+        durum_color := hedge_state == 1 ? color.orange : color.green
+        if not na(entry_price)
+            current_pnl := ((close - entry_price) / entry_price) * 100
+            if not na(peak_price)
+                peak_pnl := ((peak_price - entry_price) / entry_price) * 100
+            if not na(dip_price)
+                dip_pnl := ((dip_price - entry_price) / entry_price) * 100
+    else if state == -1
+        durum_text := hedge_state == -1 ? "SHORT + HEDGE (CALL Koruması)" : "SHORT (Sadece PUT)"
+        durum_color := hedge_state == -1 ? color.orange : color.red
+        if not na(entry_price)
+            current_pnl := ((entry_price - close) / entry_price) * 100
+            if not na(peak_price)
+                peak_pnl := ((entry_price - peak_price) / entry_price) * 100
+            if not na(dip_price)
+                dip_pnl := ((entry_price - dip_price) / entry_price) * 100
+        
+    table.cell(dash, 0, 1, "Pozisyon Modu:", text_color=color.white, bgcolor=color.new(color.black, 30))
+    table.cell(dash, 1, 1, durum_text, text_color=color.white, bgcolor=durum_color, text_font_family=font.family_monospace)
+    
+    table.cell(dash, 0, 2, "Giriş Fiyatı:", text_color=color.white, bgcolor=color.new(color.black, 30))
+    table.cell(dash, 1, 2, na(entry_price) ? "-" : str.tostring(entry_price, "#.##") + " ₺", text_color=color.white, bgcolor=color.new(color.gray, 60), text_font_family=font.family_monospace)
+    
+    color pnl_color = na(current_pnl) ? color.gray : (current_pnl > 0 ? color.green : color.red)
+    table.cell(dash, 0, 3, "Anlık Kâr/Zarar:", text_color=color.white, bgcolor=color.new(color.black, 30))
+    table.cell(dash, 1, 3, na(current_pnl) ? "-" : ("%" + str.tostring(current_pnl, "#.##")), text_color=color.white, bgcolor=color.new(pnl_color, 40), text_font_family=font.family_monospace)
+    
+    table.cell(dash, 0, 4, "Görülen Max Kâr:", text_color=color.white, bgcolor=color.new(color.black, 30))
+    table.cell(dash, 1, 4, na(peak_pnl) ? "-" : ("%" + str.tostring(peak_pnl, "#.##")), text_color=color.white, bgcolor=color.new(color.green, 60), text_font_family=font.family_monospace)
+    table.cell(dash, 0, 5, "Görülen Max Dip:", text_color=color.white, bgcolor=color.new(color.black, 30))
+    table.cell(dash, 1, 5, na(dip_pnl) ? "-" : ("%" + str.tostring(dip_pnl, "#.##")), text_color=color.white, bgcolor=color.new(color.red, 60), text_font_family=font.family_monospace)
+
+// =======================
+// 7. STRATEJİ BACKTEST EMİRLERİ
+// =======================
+if signal_long
+    strategy.entry("LONG", strategy.long)
+if signal_short
+    strategy.entry("SHORT", strategy.short)
+if signal_exit_trend or signal_exit_trail
+    strategy.close_all(comment="EXIT")

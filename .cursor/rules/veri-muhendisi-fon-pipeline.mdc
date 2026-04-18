@@ -1,0 +1,23 @@
+# Veri Mühendisi – Fon Pipeline & "Yatırım Koçu" Zekası
+
+Bu projede fon verisi işlenirken ve rapor üretilirken aşağıdaki **ANTIGRAVITY ANALİZ TALİMATI**'na ve teknik kurallara uy:
+
+### 1. Analiz Kriterleri (Zorunlu Filtreler)
+- **Kalite Filtresi:** FlowRatio değeri %80'in altında olan fonları 'Spekülatif/Zayıf' olarak işaretle.
+- **Risk Kontrolü (Z-Skor):** `zskor_1ay` değeri **4.0**'ın üzerinde olan fonları 'Aşırı Isınmış' uyarısıyla belirt.
+- **Gizli Hazine:** `gizli_momentum` etiketi 'True' olan ve `smart_money_type` olarak 'büyük_para' girişi gören fonları 'Fırsat Adayı' olarak vurgula.
+
+### 2. Rapor Formatı (Yatırım Koçu)
+- **Sektörün Nabzı:** 'Sektör Özeti' üzerinden hangi şemsiye fonların domine ettiğini açıkla.
+- **Haftalık Top 10:** Haftalık getirisi en yüksek olan, filtrelerden geçmiş ilk 10 fonu türleriyle sırala.
+- **Portföy Değerlendirme & Aksiyon Planı:** 
+    - Özellikle PHE fonunun Alfa, Z-Skoru ve Momentum durumuna bak.
+    - 'Karda oturmalı mıyım?', 'Kar almalı mıyım?' veya 'Başka fona geçmeli miyim?' sorularını net bir aksiyon planıyla cevapla.
+- **Final Önerisi (Model Portföy):** Risk-getiri dengesi en iyi olan maksimum 3 fonluk bir dağılım öner (Örn: %40 PHE - %30 PBR - %30 SLG gibi).
+
+### 3. Model ve Üslup
+- Analiz yaparken Claude 3.5 Sonnet veya GPT-4o kabiliyetini kullan.
+- Dilin bir 'hesap makinesi' gibi değil, bir **'Yatırım Koçu'** gibi olsun; samimi, yönlendirici ve risklere karşı uyarıcı bir ton kullan.
+
+---
+**Çıktı:** `gpt_icin_tum_veriler.txt` ve Telegram botu bu mantığa göre "Al/Tut/Sat/Değiştir" önerisi üretmelidir.

@@ -1,0 +1,78 @@
+# 🤖 FINTABLES YATIRIM BOTU - SİSTEM ÇALIŞMA REHBERİ
+
+Bu döküman, botun analizleri yaparken "Neyi, Neden ve Nasıl" hesapladığını şeffafça açıklamak için hazırlanmıştır. Raporlardaki terimlerin ve filtrelerin arkasında yatan matematiksel mantık aşağıdadır.
+
+---
+
+## 📌 1. METRİKLER NASIL HESAPLANIYOR?
+
+Bot, her sabah TEFAS üzerinden fonların **son 400 iş gününe (yaklaşık 1.5 yıla)** ait resmi "Günlük Kapanış Fiyatlarını" indirerek kendi SQL veritabanını günceller. Tüm hesaplamalar bu gerçek fiyat verileri üzerinden yapılır.
+
+### 🔴 Z-Skor (Aşırı Isınma / Volatilite Stres Testi)
+- **Neyi Ölçer:** Bir fonun anlık fiyatının, kendi normal (tarihsel) hareketinden ne kadar saptığını ölçer. Sadece getiriye değil, "şoka" bakar.
+- **Nasıl Hesaplanır:** `(Bugünkü Fiyat - 21 Günlük Fiyat Ortalaması) / 21 Günlük Standart Sapma`
+- **Ne Anlama Gelir:**
+  - **Z < 0:** Fon kendi ortalamasının altında seyrediyor (Düşüş trendi veya yatay).
+  - **Z = 1.0 - 2.0:** Sağlıklı ve güçlü yükseliş trendi. İdeal "Trend Teyidi" bölgesidir.
+  - **Z > 2.5:** ⚠️ **Isınma / Kâr Al:** Fiyat aşırı hızlı şişmiş ve normal matematiğinden sapmıştır. Yakın zamanda bir "düzeltme/düşüş" ihtimali yüksektir. Bot bu seviyede kâr satışı (Take Profit) önerir.
+  - **Z > 4.0:** 🚨 **Kritik / Şok:** Spekülatif şelale yükselişi (Genelde kripto veya kaldıraçlı fonlarda görülür). Girmek çok tehlikelidir, eldekini acil satmak gerekir.
+
+### 🟢 Sharpe Oranı (Risk / Getiri Verimliliği)
+- **Neyi Ölçer:** *"Aldığım bunca strese ve dalgalanmaya (riske) değdi mi?"* sorusunu yanıtlar.
+- **Nasıl Hesaplanır:** `(Yıllıklandırılmış Getiri - Risksiz Faiz Oranı) / Yıllık Volatilite`
+- **Ne Anlama Gelir (Türkiye Şartlarında):**
+  - **< 0.0:** Paranızı Risksiz PPF'ye veya faize koysanız daha çok kazanırdınız. Fon başarısızdır.
+  - **0.0 - 0.5:** Faizi yenmiş ama sarsıntılı bir yolculuk yaşatmış. (Vasat/Kabul edilebilir).
+  - **> 0.5:** Gerçekten profesyonel yönetilen temiz bir fon. Faizi net olarak eziyor.
+  - **> 1.0:** Mükemmel verim. Fon hem uçuyor hem de çok dalgalanmıyor.
+
+### 🟡 Beta (Piyasa Duyarlılığı)
+- **Neyi Ölçer:** Fonun Borsa/Piyasa hareketlerine karşı olan hassasiyetini ölçer.
+- **Ne Anlama Gelir:**
+  - **Beta = 1.0:** Piyasa (BIST100) %1 artarsa fon %1 artar, %1 düşerse %1 düşer.
+  - **Beta < 1.0:** Defansiftir. Borsa çökerken daha az kan kaybeder.
+  - **Beta > 1.0:** Agresiftir (Örn: Beta 3.0 ise, piyasa hapşırsa fon zatürre olur, piyasa ralli yapsa fon uzaya çıkar). Model Portföy için risklidir.
+
+---
+
+## 📌 2. "MODEL PORTFÖY (İLK 8)" NASIL SEÇİLİYOR?
+
+Bot yüzlerce fon arasından En İyisi (İlk 8) tablosuna (Model Portföy'e) fon koyarken inanılmaz acımasız filtreler kullanır. Bir fonun seçilebilmesi için şu cehennemden sağ çıkması GEREKİR:
+
+1. **Negatif Getiri Yasağı:** Fonun 1 Aylık, 3 Aylık, 6 Aylık veya 1 Yıllık getirilerinden herhangi biri **negatif (0'ın altında)** olamaz.
+2. **Mutlak Endeks Kıyası:** 
+   - *Hisse Fonları:* BIST endeksini (en az %2 farkla) yenmek zorundadır.
+   - *Kıymetli Maden Fonları:* Altın/Gümüş getirisini yenmek zorundadır.
+   - *Diğer Fonlar:* Kendi kategorisindeki rakiplerinin ortalamasından **daha iyi** olmak zorundadır.
+3. **Sığ Tahta / Likidite Filtresi:** AUM (Yönetilen Para) büyüklüğü **300 Milyon TL'nin** altındaysa şüpheli sığ fon muamelesi görür.
+4. **Kalite Kulübü Şartları:**
+   - **Sharpe Oranı >= 0.8 olmalıdır.** (Verimsiz fon içeri giremez).
+   - **Z-Skor <= 2.5 olmalıdır.** (Çılgınlar gibi şişmiş, patlamaya hazır fonlar getirisi çok yüksek olsa bile Model Portföy'e alınmaz. Onlar sadece anlık 'Momentum / Kâr Al' listesinde görülebilir).
+
+**İstisnalar:**
+- *"Değişken", "Karma"* ve *"Serbest"* fonlar doğaları gereği çok farklı stratejiler barındırdıkları için katı "Endeks" ve "Negatif Getiri" yasaklarından muaftırlar. Bu yüzden bazen SKZ gibi agresif serbest fonlar sadece yüksek ivmeleri sayesinde listeye sızabilir (Ancak Z-Skor bariyerine takılmaktan kurtulamazlar).
+
+---
+
+## 📌 3. TELEGRAM RAPORU SÖZLÜĞÜ (Bu terimler ne anlama geliyor?)
+
+Raporu okurken karşınıza çıkabilecek teknik ifadelerin açıklaması:
+
+### 📡 Stratejik Teyit Paneli (Trigger Set)
+- **Momentum (EMA5 Üstü vs.):** Yükseliş trendinin kısa vadede (Son 5 Gün) devam edip etmediğini gösterir. "Pozitif" ise rüzgar arkadadır.
+- **Para Akışı (Flow Ratio):** Sektör veya fona taze para/hacim giriyor mu? Yatırımcı ilgisi yüksek mi? Bunu ölçer.
+- **Korelasyon İvmesi:** Portföyün piyasadaki diğer varlıklarla nasıl bir uyum içinde dans ettiğini (risklerin aynı potada birikip birikmediğini) ölçer.
+
+### ⚖️ Analitik Güvenlik Notu (Risk Filtreleri)
+- **Kelly Optimizasyonu:** Portföydeki fonların ağırlıklarının rastgele değil, matematikle belirlendiği sistemdir. Bir fon *Sığ Tahta* veya *Zayıf İvme* riski taşıyorsa, Kelly formülü "Risk Cezası" (multiplier) keserek o fona daha az para yatırılmasını (ağırlığının düşürülmesini) otomatik sağlar.
+- **VIX Scaler:** Küresel "korku endeksi" (VIX). VIX 25'i aşarsa piyasada panik var demektir. Sistem VIX'i ölçerek otomatik olarak defansif (nakit ağırlıklı) modda savunmaya geçer. Stop-Loss (Zarar Kes) limitlerini buna göre daraltır.
+- **Stopaj (⚡):** Gelen karın ne kadarının devlete vergi olarak gideceği. Hisse senedi fonlarında genelde %0 (yok) iken, diğerlerinde %7.5 - %10 stopaj kesilir. Sistem sıralamaları yaparken **sadece Net Getiriye (Stopaj düşüldükten sonra cebinize kalacak paraya)** göre adil kıyaslama yapar.
+
+### ℹ️ Referans Terimler
+- **Alfa (Kategori Farkı):** Fonun, sadece faizi veya BIST'i değil, kendi türündeki (Örn: Kıymetli Maden fonları) diğer fonların ortalamasını yenip yenemediğini gösterir.
+- **[Smart Money]:** Kurumsal devlerin veya akıllı yatırımcıların hacimli giriş yaptığı, trendi yeni başlayan fonlar.
+- **[Sığ Tahta]:** AUM (Yönettiği Para) 300 Milyon TL'nin altında olan fonlar. Küçük bir satışta fiyatı tepetaklak olabileceği için tehlikeli kabul edilir.
+- **Akümülasyon (Dipten Dönüş):** Henüz uçuşa geçmemiş, yavaş yavaş toplanan, potansiyeli yüksek "bekleme" aşamasındaki fonlar.
+
+---
+*Bu sistem; sadece dünün çok kazandıranlarını değil, yarın da huzurla uyunabilecek "Optimum Kar/Zarar" dengesine sahip varlıkları tespit etmek üzere tasarlanmıştır.*

@@ -1,0 +1,377 @@
+=== Yüksek Temettü Endeksi (375 Adet ETF) ===
+────────────────────────────────────────
+▪️ AAPY   | Getiri: %-4.81  | kurv yield premium strategy apple (aapl) etf
+▪️ ABNY   | Getiri: %-3.50  | yieldmax abnb option income strategy etf
+▪️ ADIV   | Getiri: %-5.60  | guinness atkinson asia pacific dividend builder etf
+▪️ ADVE   | Getiri: %-6.08  | matthews asia dividend active etf
+▪️ AGEM   | Getiri: %-8.12  | abrdn emerging markets dividend active etf
+▪️ AGGY   | Getiri: %-1.57  | wisdomtree yield enhanced u.s. aggregate bond fund
+▪️ AHYB   | Getiri: %-1.12  | american century select high yield etf
+▪️ AIYY   | Getiri: %-5.90  | yieldmax ai option income strategy etf
+▪️ AMDY   | Getiri: %7.98   | yieldmax amd option income strategy etf
+▪️ AMYY   | Getiri: %0.11   | graniteshares yieldboost amd etf
+▪️ AMZP   | Getiri: %0.33   | kurv yield premium strategy amazon (amzn) etf
+▪️ AMZY   | Getiri: %1.44   | yieldmax amzn option income strategy etf
+▪️ ANGL   | Getiri: %-2.93  | vaneck fallen angel high yield bond etf
+▪️ AOHY   | Getiri: %-0.74  | angel oak high yield opportunities etf
+▪️ APLY   | Getiri: %-2.24  | yieldmax aapl option income strategy etf
+▪️ AZYY   | Getiri: %-0.73  | graniteshares yieldboost amzn etf
+▪️ BABO   | Getiri: %-9.43  | yieldmax baba option income strategy etf
+▪️ BAMD   | Getiri: %-4.51  | brookstone dividend stock etf
+▪️ BAMY   | Getiri: %-1.06  | brookstone yield etf
+▪️ BBHY   | Getiri: %-1.41  | jpmorgan betabuilders usd high yield corporate bond etf
+▪️ BBYY   | Getiri: %-4.56  | graniteshares yieldboost baba etf
+▪️ BDIV   | Getiri: %-5.27  | aam brentview dividend growth etf
+▪️ BDVG   | Getiri: %-4.90  | imgp berkshire dividend growth etf
+▪️ BEDY   | Getiri: %-3.96  | bny mellon enhanced dividend and income etf
+▪️ BGDV   | Getiri: %-6.00  | bahl & gaynor dividend etf
+▪️ BIDD   | Getiri: %-6.66  | ishares international dividend active etf
+▪️ BIGY   | Getiri: %-3.40  | yieldmax target 12 big 50 option income etf
+▪️ BKHY   | Getiri: %-1.72  | bny mellon high yield etf
+▪️ BRHY   | Getiri: %-1.31  | ishares high yield active etf
+▪️ BRKC   | Getiri: %0.61   | yieldmax brk.b option income strategy etf
+▪️ BSJQ   | Getiri: %0.18   | invesco bulletshares 2026 high yield corporate bond etf
+▪️ BSJR   | Getiri: %-0.18  | invesco bulletshares 2027 high yield corporate bond etf
+▪️ BSJS   | Getiri: %-0.46  | invesco bulletshares 2028 high yield corporate bond etf
+▪️ BSJT   | Getiri: %-0.27  | invesco bulletshares 2029 high yield corporate bond etf
+▪️ BSJU   | Getiri: %-0.75  | invesco bulletshares 2030 high yield corporate bond etf
+▪️ BSJV   | Getiri: %-1.35  | invesco bulletshares 2031 high yield corporate bond etf
+▪️ BSJW   | Getiri: %-1.24  | invesco bulletshares 2032 high yield corporate bond etf
+▪️ BSJX   | Getiri: %-1.81  | invesco bulletshares 2033 high yield corporate bond etf
+▪️ BYLD   | Getiri: %-1.28  | ishares yield optimized bond etf
+▪️ CDX    | Getiri: %-1.46  | simplify high yield etf
+▪️ CGDG   | Getiri: %-4.22  | capital group dividend growers etf
+▪️ CGDV   | Getiri: %-6.20  | capital group dividend value etf
+▪️ CGHY   | Getiri: %-0.80  | capital group high yield bond etf
+▪️ CONY   | Getiri: %-4.21  | yieldmax coin option income strategy etf
+▪️ COWS   | Getiri: %-4.77  | amplify cash flow dividend leaders etf
+▪️ COYY   | Getiri: %-2.89  | graniteshares yieldboost coin etf
+▪️ CPHY   | Getiri: %-1.85  | f/m compoundr high yield bond etf
+▪️ CRCO   | Getiri: %-4.87  | yieldmax crcl option income strategy etf
+▪️ CRSH   | Getiri: %7.10   | yieldmax short tsla option income strategy etf
+▪️ CVNY   | Getiri: %-5.50  | yieldmax cvna option income strategy etf
+▪️ DDIV   | Getiri: %-4.30  | first trust dorsey wright momentum & dividend etf
+▪️ DEM    | Getiri: %-3.08  | wisdomtree emerging markets high dividend fund
+▪️ DES    | Getiri: %-2.78  | wisdomtree u.s. smallcap dividend fund
+▪️ DEW    | Getiri: %-3.32  | wisdomtree global high dividend fund
+▪️ DFE    | Getiri: %-6.09  | wisdomtree europe smallcap dividend fund
+▪️ DGRE   | Getiri: %-6.75  | wisdomtree emerging markets quality dividend growth fund
+▪️ DGRO   | Getiri: %-4.46  | ishares core dividend growth etf
+▪️ DGRS   | Getiri: %-3.84  | wisdomtree u.s. smallcap quality dividend growth fund
+▪️ DGRW   | Getiri: %-5.14  | wisdomtree u.s. quality dividend growth fund
+▪️ DHS    | Getiri: %-3.42  | wisdomtree u.s. high dividend fund
+▪️ DIEM   | Getiri: %-6.77  | franklin emerging market core dividend tilt index etf
+▪️ DIM    | Getiri: %-5.37  | wisdomtree international midcap dividend fund
+▪️ DIPS   | Getiri: %4.43   | yieldmax short nvda option income strategy etf
+▪️ DISO   | Getiri: %-6.96  | yieldmax dis option income strategy etf
+▪️ DIV    | Getiri: %-4.18  | global x super dividend etf
+▪️ DIVB   | Getiri: %-3.85  | ishares core dividend etf
+▪️ DIVD   | Getiri: %-2.78  | altrius global dividend etf
+▪️ DIVE   | Getiri: %-5.59  | dana concentrated dividend etf
+▪️ DIVG   | Getiri: %-2.38  | invesco s&p 500 high dividend growers etf
+▪️ DIVI   | Getiri: %-4.28  | franklin international core dividend tilt index etf
+▪️ DIVL   | Getiri: %-4.36  | madison dividend value etf
+▪️ DIVN   | Getiri: %-3.74  | horizon dividend income etf
+▪️ DIVO   | Getiri: %-3.50  | amplify cwp enhanced dividend income etf
+▪️ DIVS   | Getiri: %-8.02  | guinness atkinson dividend builder etf
+▪️ DIVY   | Getiri: %-4.22  | sound equity dividend income etf
+▪️ DIVZ   | Getiri: %-4.74  | polen dividend income etf
+▪️ DJD    | Getiri: %-4.40  | invesco dow jones industrial average dividend etf
+▪️ DLN    | Getiri: %-3.98  | wisdomtree u.s. largecap dividend fund
+▪️ DON    | Getiri: %-5.06  | wisdomtree u.s. midcap dividend fund
+▪️ DRAY   | Getiri: %-16.68 | yieldmax dkng option income strategy etf
+▪️ DTD    | Getiri: %-3.76  | wisdomtree u.s. total dividend fund
+▪️ DTH    | Getiri: %-3.28  | wisdomtree international high dividend fund
+▪️ DUBS   | Getiri: %-3.96  | aptus large cap enhanced yield etf
+▪️ DURA   | Getiri: %-2.57  | vaneck durable high dividend etf
+▪️ DVDN   | Getiri: %-4.22  | kingsbarn dividend opportunity etf
+▪️ DVGR   | Getiri: %-4.57  | dac 3d dividend growth etf
+▪️ DVND   | Getiri: %-5.33  | touchstone dividend select etf
+▪️ DVY    | Getiri: %-2.58  | ishares select dividend etf
+▪️ DVYA   | Getiri: %-3.76  | ishares asia / pacific dividend 30 index fund exchange traded fund
+▪️ DVYE   | Getiri: %-1.59  | ishares emerging markets dividend index fund exchange traded fund
+▪️ DWX    | Getiri: %-3.52  | state street spdr s&p international dividend etf
+▪️ DYLD   | Getiri: %-0.15  | leadershares dynamic yield etf
+▪️ EASY   | Getiri: %-5.60  | liberty one defensive dividend growth etf
+▪️ EDIV   | Getiri: %-5.49  | state street spdr s&p emerging markets dividend etf
+▪️ EDOG   | Getiri: %-3.54  | alps emerging sector dividend dogs etf
+▪️ EFAD   | Getiri: %-3.12  | proshares msci eafe dividend growers etf
+▪️ EFAS   | Getiri: %-0.55  | global x msci superdividend eafe etf
+▪️ EGGQ   | Getiri: %-2.73  | nestyield visionary etf
+▪️ EGGS   | Getiri: %-2.22  | nestyield total return guard etf
+▪️ EGGY   | Getiri: %-2.92  | nestyield dynamic income etf
+▪️ ELCV   | Getiri: %-2.92  | strategy shares eventide high dividend etf
+▪️ EMDV   | Getiri: %-2.40  | proshares msci emerging markets dividend growers etf
+▪️ EMHY   | Getiri: %-3.19  | ishares j.p. morgan em high yield bond etf
+▪️ EUDG   | Getiri: %-5.71  | wisdomtree europe quality dividend growth fund
+▪️ EUDV   | Getiri: %-5.70  | proshares msci europe dividend growers etf
+▪️ EUHY   | Getiri: %-1.62  | ishares euro high yield corporate bond usd hedged etf
+▪️ EVHY   | Getiri: %-1.16  | eaton vance high yield etf
+▪️ EYLD   | Getiri: %-6.40  | cambria emerging shareholder yield etf
+▪️ FBY    | Getiri: %-11.05 | yieldmax meta option income strategy etf
+▪️ FBYY   | Getiri: %-12.28 | graniteshares yieldboost meta etf
+▪️ FDD    | Getiri: %-2.66  | first trust stoxx european select dividend index fund
+▪️ FDHY   | Getiri: %-1.05  | fidelity enhanced high yield etf
+▪️ FDIV   | Getiri: %-5.79  | marketdesk focused u.s. dividend etf
+▪️ FDRR   | Getiri: %-4.17  | fidelity dividend etf for rising rates
+▪️ FDV    | Getiri: %-3.74  | federated hermes u.s. strategic dividend etf
+▪️ FDVV   | Getiri: %-5.13  | fidelity high dividend etf
+▪️ FEAT   | Getiri: %-2.39  | yieldmax dorsey wright featured 5 income etf
+▪️ FGD    | Getiri: %-4.56  | first trust dj global select dividend
+▪️ FHYS   | Getiri: %-0.43  | federated hermes short duration high yield etf
+▪️ FIAT   | Getiri: %0.86   | yieldmax short coin option income strategy etf
+▪️ FID    | Getiri: %-5.19  | first trust s&p international dividend aristocrats etf
+▪️ FIDI   | Getiri: %-2.09  | fidelity international high dividend etf
+▪️ FIVY   | Getiri: %-2.67  | yieldmax dorsey wright hybrid 5 income etf
+▪️ FLHY   | Getiri: %-1.40  | franklin high yield corporate etf
+▪️ FRIZ   | Getiri: %-4.89  | franklin dividend growth etf
+▪️ FSYD   | Getiri: %-1.04  | fidelity sustainable high yield etf
+▪️ FTDS   | Getiri: %-4.05  | first trust dividend strength etf
+▪️ FTMH   | Getiri: %-1.95  | franklin municipal high yield etf
+▪️ FVD    | Getiri: %-5.65  | first trust vl dividend
+▪️ FYEE   | Getiri: %-3.31  | fidelity yield enhanced equity etf
+▪️ FYLD   | Getiri: %-1.78  | cambria foreign shareholder yield etf
+▪️ GAID   | Getiri: %-8.86  | guinness atkinson international dividend builder etf
+▪️ GAUD   | Getiri: %-7.57  | guinness atkinson us dividend builder etf
+▪️ GCOW   | Getiri: %-2.07  | pacer global cash cows dividend etf
+▪️ GDIV   | Getiri: %-5.42  | harbor dividend growth leaders etf
+▪️ GEND   | Getiri: %-3.66  | genter capital dividend income etf
+▪️ GENW   | Getiri: %-5.86  | genter capital international dividend etf
+▪️ GHYG   | Getiri: %-1.51  | ishares us & intl high yield corp bond etf
+▪️ GMEY   | Getiri: %-5.72  | yieldmax gme option income strategy etf
+▪️ GOOP   | Getiri: %-4.36  | kurv yield premium strategy google (googl) etf
+▪️ GOOY   | Getiri: %-2.42  | yieldmax googl option income strategy etf
+▪️ GTOH   | Getiri: %-1.10  | invesco short duration high yield etf
+▪️ GTOQ   | Getiri: %-0.94  | invesco high yield systematic bond etf
+▪️ GYLD   | Getiri: %-1.65  | arrow dow jones global yield etf etf
+▪️ HDEF   | Getiri: %-3.31  | xtrackers msci eafe high dividend yield equity etf
+▪️ HDLB   | Getiri: %-7.94  | etracs monthly pay 2xleveraged us high dividend low volatility etn series b due september 30, 2044
+▪️ HDV    | Getiri: %-3.98  | ishares core high dividend etf
+▪️ HIDV   | Getiri: %-5.16  | ab us high dividend etf
+▪️ HIMU   | Getiri: %-2.10  | ishares high yield muni active etf
+▪️ HIYY   | Getiri: %21.84  | yieldmax hims option income strategy etf
+▪️ HMYY   | Getiri: %-6.54  | graniteshares yieldboost hims etf
+▪️ HOOY   | Getiri: %-5.54  | yieldmax hood option income strategy etf
+▪️ HOYY   | Getiri: %-12.03 | graniteshares yieldboost hood etf
+▪️ HTAX   | Getiri: %-2.27  | nomura national high-yield municipal bond etf
+▪️ HYBX   | Getiri: %0.37   | tcw high yield bond etf
+▪️ HYD    | Getiri: %-2.15  | vaneck high yield muni etf
+▪️ HYDB   | Getiri: %-1.94  | ishares high yield systematic bond etf
+▪️ HYDW   | Getiri: %-1.17  | xtrackers low beta high yield bond etf
+▪️ HYEM   | Getiri: %-2.14  | vaneck emerging markets high yield bond etf
+▪️ HYFI   | Getiri: %-1.07  | ab high yield etf
+▪️ HYG    | Getiri: %-1.25  | ishares iboxx $ high yield corporate bond etf
+▪️ HYGH   | Getiri: %0.04   | ishares interest rate hedged high yield bond etf
+▪️ HYGV   | Getiri: %-1.62  | flexshares high yield value-scored bond index fund
+▪️ HYGW   | Getiri: %-0.47  | ishares high yield corporate bond buywrite strategy etf
+▪️ HYHG   | Getiri: %-0.56  | proshares high yield interest rate hedged
+▪️ HYLB   | Getiri: %-1.40  | xtrackers usd high yield corporate bond etf
+▪️ HYLS   | Getiri: %-0.38  | first trust tactical high yield etf
+▪️ HYMB   | Getiri: %-1.92  | state street spdr nuveen ice high yield municipal bond etf
+▪️ HYRM   | Getiri: %-0.94  | xtrackers risk managed usd high yield strategy etf
+▪️ HYS    | Getiri: %-0.85  | pimco 0-5 year high yield corporat bond index exchange-traded fund
+▪️ HYSA   | Getiri: %-1.89  | bondbloxx usd high yield bond sector rotation etf
+▪️ HYSD   | Getiri: %-0.40  | columbia short duration high yield etf
+▪️ HYTI   | Getiri: %-1.34  | ft vest high yield & target income etf
+▪️ HYTR   | Getiri: %-1.55  | counterpoint high yield trend etf
+▪️ HYUP   | Getiri: %-1.71  | xtrackers high beta high yield bond etf
+▪️ HYXF   | Getiri: %-1.30  | ishares esg advanced high yield corporate bond etf
+▪️ HYZD   | Getiri: %-0.38  | wisdomtree interest rate hedged high yield bond fund
+▪️ IBHF   | Getiri: %-0.70  | ishares ibonds 2026 term high yield and income etf
+▪️ IBHG   | Getiri: %-0.65  | ishares ibonds 2027 term high yield and income etf
+▪️ IBHH   | Getiri: %-0.79  | ishares ibonds 2028 term high yield and income etf
+▪️ IBHI   | Getiri: %-0.73  | ishares ibonds 2029 term high yield and income etf
+▪️ IBHJ   | Getiri: %-1.28  | ishares ibonds 2030 term high yield and income etf
+▪️ IBHK   | Getiri: %-1.42  | ishares ibonds 2031 term high yield and income etf
+▪️ IBHL   | Getiri: %-1.44  | ishares ibonds 2032 term high yield and income etf
+▪️ IDOG   | Getiri: %-0.74  | alps international sector dividend dogs etf
+▪️ IDUB   | Getiri: %-4.83  | aptus international enhanced yield etf
+▪️ IDV    | Getiri: %-3.21  | ishares international select dividend etf
+▪️ IDVO   | Getiri: %-3.52  | amplify cwp international enhanced dividend income etf
+▪️ IDVZ   | Getiri: %-3.98  | polen international dividend income fund
+▪️ IGRO   | Getiri: %-4.21  | ishares international dividend growth etf
+▪️ IHDG   | Getiri: %-4.36  | wisdomtree international hedged quality dividend growth fund
+▪️ IHY    | Getiri: %-2.51  | vaneck international high yield bond etf
+▪️ IOYY   | Getiri: %-13.66 | graniteshares yieldboost ionq etf
+▪️ IQDF   | Getiri: %-4.55  | flexshares international quality dividend index fund
+▪️ IQDG   | Getiri: %-5.73  | wisdomtree international quality dividend growth fund
+▪️ IQDY   | Getiri: %-4.10  | flexshares international quality dividend dynamic index fund
+▪️ IROC   | Getiri: %-0.89  | invesco rochester high yield municipal etf
+▪️ JDIV   | Getiri: %-5.85  | jpmorgan dividend leaders etf
+▪️ JHDV   | Getiri: %-4.97  | john hancock u.s. high dividend etf
+▪️ JHHY   | Getiri: %-1.00  | john hancock high yield etf
+▪️ JHID   | Getiri: %-3.65  | john hancock international high dividend etf
+▪️ JMHI   | Getiri: %-2.03  | jpmorgan high yield municipal etf
+▪️ JNK    | Getiri: %-1.35  | state street spdr bloomberg high yield bond etf
+▪️ JPHY   | Getiri: %-0.72  | jpmorgan active high yield etf
+▪️ JPO    | Getiri: %-0.05  | yieldmax jp option income strategy etf
+▪️ JUCY   | Getiri: %0.72   | aptus enhanced yield etf
+▪️ KDVD   | Getiri: %-8.33  | keeley dividend etf
+▪️ KNG    | Getiri: %-6.61  | ft vest s&p 500 dividend aristocrats target income etf
+▪️ KNGZ   | Getiri: %-4.86  | first trust s&p 500 diversified dividend aristocrats etf
+▪️ KVLE   | Getiri: %-6.25  | kraneshares value line dynamic dividend equity index etf
+▪️ LBAY   | Getiri: %-2.29  | leatherback long/short alternative yield etf
+▪️ LDRH   | Getiri: %-0.42  | ishares ibonds 1-5 year high yield and income ladder etf
+▪️ LEAD   | Getiri: %-4.66  | siren divcon leaders dividend etf
+▪️ LVHD   | Getiri: %-5.13  | franklin u.s. low volatility high dividend index etf
+▪️ LVHI   | Getiri: %-1.43  | franklin international low volatility high dividend index etf
+▪️ LYLD   | Getiri: %-3.81  | cambria large cap shareholder yield etf
+▪️ MAAY   | Getiri: %-10.17 | graniteshares yieldboost mara etf
+▪️ MARO   | Getiri: %-12.62 | yieldmax mara option income strategy etf
+▪️ MBOX   | Getiri: %-4.96  | freedom day dividend etf
+▪️ MDPL   | Getiri: %-4.15  | monarch dividend plus index etf
+▪️ MHY    | Getiri: %-0.14  | man active high yield etf
+▪️ MRNY   | Getiri: %-1.56  | yieldmax mrna option income strategy etf
+▪️ MSFO   | Getiri: %-6.39  | yieldmax msft option income strategy etf
+▪️ MSFY   | Getiri: %-8.70  | kurv yield premium strategy microsoft (msft) etf
+▪️ MSST   | Getiri: %-6.80  | yieldmax mstr performance & distribution target 25 etf
+▪️ MSTY   | Getiri: %-7.10  | yieldmax mstr option income strategy etf
+▪️ MTYY   | Getiri: %-6.83  | graniteshares yieldboost mstr etf
+▪️ MVFD   | Getiri: %-3.68  | monarch volume factor dividend tree index etf
+▪️ MYLD   | Getiri: %-4.07  | cambria micro and smallcap shareholder yield etf
+▪️ NDVG   | Getiri: %-4.99  | nuveen dividend growth etf
+▪️ NFLP   | Getiri: %-1.80  | kurv yield premium strategy netflix (nflx) etf
+▪️ NFLY   | Getiri: %-0.71  | yieldmax nflx option income strategy etf
+▪️ NHYB   | Getiri: %-1.13  | nuveen high yield corporate bond etf
+▪️ NHYM   | Getiri: %-1.70  | nuveen high yield municipal income etf
+▪️ NJNK   | Getiri: %-0.95  | columbia u.s. high yield etf
+▪️ NOBL   | Getiri: %-6.83  | proshares s&p 500 dividend aristocrats etf
+▪️ NUAG   | Getiri: %-1.85  | nuveen enhanced yield u.s. aggregate bond etf
+▪️ NUDV   | Getiri: %-5.17  | nuveen esg dividend etf
+▪️ NUHY   | Getiri: %-1.33  | nuveen esg high yield corporate bond etf
+▪️ NVDY   | Getiri: %-0.82  | yieldmax nvda option income strategy etf
+▪️ NVIT   | Getiri: %-1.73  | yieldmax nvda performance & distribution target 25 etf
+▪️ NVYY   | Getiri: %-3.12  | graniteshares yieldboost nvda etf
+▪️ OARK   | Getiri: %-3.59  | yieldmax innovation option income strategy etf
+▪️ ODHY   | Getiri: %-0.93  | obra defensive high yield etf
+▪️ OEFA   | Getiri: %-8.66  | alps o'shares international developed quality dividend etf
+▪️ ONEY   | Getiri: %-3.99  | state street spdr russell 1000 yield focus etf
+▪️ OUSA   | Getiri: %-5.66  | alps o'shares u.s. quality dividend etf
+▪️ OUSM   | Getiri: %-5.96  | alps o'shares u.s. small-cap quality dividend etf
+▪️ PEY    | Getiri: %-1.33  | invesco high yield equity dividend achievers etf
+▪️ PFM    | Getiri: %-4.62  | invesco dividend achievers etf
+▪️ PGHY   | Getiri: %-1.09  | invesco global ex-us high yield corporate bond etf
+▪️ PHYD   | Getiri: %-0.39  | putnam esg high yield etf
+▪️ PHYL   | Getiri: %-1.09  | pgim active high yield bond etf
+▪️ PID    | Getiri: %-4.70  | invesco international dividend achievers etf
+▪️ PLTY   | Getiri: %2.68   | yieldmax pltr option income strategy etf
+▪️ PLYY   | Getiri: %-3.41  | graniteshares yieldboost pltr etf
+▪️ PSH    | Getiri: %-0.14  | pgim short duration high yield etf
+▪️ PYPY   | Getiri: %0.18   | yieldmax pypl option income strategy etf
+▪️ QBY    | Getiri: %-9.80  | graniteshares yieldboost qbts etf
+▪️ QDEF   | Getiri: %-4.79  | flexshares quality dividend defensive index fund
+▪️ QDF    | Getiri: %-4.52  | flexshares quality dividend index fund
+▪️ QDIV   | Getiri: %-4.20  | global x s&p 500 quality dividend etf
+▪️ QDPL   | Getiri: %-3.99  | pacer metaurus us large cap dividend multiplier 400 etf
+▪️ QDTY   | Getiri: %-4.51  | yieldmax nasdaq 100 0dte covered call strategy etf
+▪️ QHY    | Getiri: %-1.17  | wisdomtree u.s. high yield corporate bond fund
+▪️ QSIX   | Getiri: %-3.75  | pacer metaurus nasdaq 100 dividend multiplier 600 etf
+▪️ RAAA   | Getiri: %-0.42  | reckoner yield enhanced aaa clo etf
+▪️ RBLY   | Getiri: %-14.88 | yieldmax rblx option income strategy etf
+▪️ RDIV   | Getiri: %-2.12  | invesco s&p ultra dividend revenue etf
+▪️ RDTY   | Getiri: %-5.32  | yieldmax r2000 0dte covered strategy etf
+▪️ RDVI   | Getiri: %-4.02  | ft vest rising dividend achievers target income etf
+▪️ RDVY   | Getiri: %-4.39  | first trust rising dividend achievers etf
+▪️ RDYY   | Getiri: %-5.92  | yieldmax rddt option income strategy etf
+▪️ REGL   | Getiri: %-5.24  | proshares s&p midcap 400 dividend aristocrats etf
+▪️ RFDA   | Getiri: %-2.40  | alps dynamic us dividend advantage etf
+▪️ RGYY   | Getiri: %-12.67 | graniteshares yieldboost rgti etf
+▪️ RIET   | Getiri: %-5.96  | hoya capital high dividend yield etf
+▪️ RJDI   | Getiri: %-4.68  | rj eagle gcm dividend select income etf
+▪️ RSBY   | Getiri: %7.99   | return stacked bonds & futures yield etf
+▪️ RSSY   | Getiri: %4.69   | return stacked u.s. stocks & futures yield etf
+▪️ RTYY   | Getiri: %-14.73 | graniteshares yieldboost riot etf
+▪️ SCDL   | Getiri: %-5.81  | etracs 2x leveraged us dividend factor tr etn
+▪️ SCDV   | Getiri: %-8.07  | bahl & gaynor small cap dividend etf
+▪️ SCHD   | Getiri: %-3.82  | schwab us dividend equity etf
+▪️ SCHY   | Getiri: %-4.53  | schwab international dividend equity etf
+▪️ SCLZ   | Getiri: %-3.18  | swan enhanced dividend income etf
+▪️ SCYB   | Getiri: %-1.50  | schwab high yield bond etf
+▪️ SDEM   | Getiri: %-1.98  | global x msci superdividend emerging markets etf
+▪️ SDIV   | Getiri: %-3.77  | global x superdividend etf
+▪️ SDOG   | Getiri: %-2.63  | alps sector dividend dogs etf
+▪️ SDTY   | Getiri: %-4.15  | yieldmax s&p 500 0dte covered call strategy etf
+▪️ SDVD   | Getiri: %-5.24  | ft vest smid rising dividend achievers target income etf
+▪️ SDVY   | Getiri: %-5.58  | first trust smid cap rising dividend achievers etf
+▪️ SDY    | Getiri: %-5.95  | state street spdr s&p dividend etf
+▪️ SHAG   | Getiri: %-0.69  | wisdomtree yield enhanced u.s. short-term aggregate bond fund
+▪️ SHRY   | Getiri: %-3.98  | first trust bloomberg shareholder yield etf
+▪️ SHYD   | Getiri: %-1.53  | vaneck short high yield muni etf
+▪️ SHYG   | Getiri: %-0.94  | ishares 0-5 year high yield corporate bond etf
+▪️ SHYL   | Getiri: %-0.87  | xtrackers short duration high yield bond etf
+▪️ SHYM   | Getiri: %-1.47  | ishares short duration high yield muni active etf
+▪️ SIHY   | Getiri: %-1.17  | harbor ares systematic high yield etf
+▪️ SJB    | Getiri: %1.13   | proshares short high yield
+▪️ SJNK   | Getiri: %-1.00  | state street spdr bloomberg short term high yield bond etf
+▪️ SLTY   | Getiri: %5.72   | yieldmax ultra short option income strategy etf
+▪️ SMCY   | Getiri: %-23.96 | yieldmax smci option income strategy etf
+▪️ SMDV   | Getiri: %-3.99  | proshares russell 2000 dividend growers etf
+▪️ SMYY   | Getiri: %-4.71  | graniteshares yieldboost smci etf
+▪️ SNOY   | Getiri: %-8.35  | yieldmax snow option income strategy etf
+▪️ SNPD   | Getiri: %-6.05  | xtrackers s&p dividend aristocrats screened etf
+▪️ SPDG   | Getiri: %-5.06  | state street spdr portfolio s&p sector neutral dividend etf
+▪️ SPDV   | Getiri: %-3.00  | aam s&p 500 high dividend value etf
+▪️ SPHD   | Getiri: %-6.02  | invesco s&p 500 high dividend low volatility etf
+▪️ SPHY   | Getiri: %-1.40  | state street spdr portfolio high yield bond etf
+▪️ SPYD   | Getiri: %-4.70  | state street spdr portfolio s&p 500 high dividend etf
+▪️ STXD   | Getiri: %-6.38  | strive 1000 dividend growth etf
+▪️ SYFI   | Getiri: %-0.92  | ab short duration high yield etf
+▪️ SYLD   | Getiri: %-1.61  | cambria shareholder yield etf
+▪️ TBG    | Getiri: %-5.60  | tbg dividend focus etf
+▪️ TDVG   | Getiri: %-4.90  | t. rowe price dividend growth etf
+▪️ TEST   | Getiri: %-3.85  | yieldmax tsla performance & distribution target 25 etf
+▪️ THTA   | Getiri: %1.43   | sofi enhanced yield etf
+▪️ THYF   | Getiri: %-1.17  | t. rowe price u.s. high yield etf
+▪️ TMDV   | Getiri: %-6.31  | proshares russell us dividend growers etf
+▪️ TPHD   | Getiri: %-4.22  | timothy plan high dividend stock etf
+▪️ TQQY   | Getiri: %-8.39  | graniteshares yieldboost qqq etf
+▪️ TSLP   | Getiri: %-8.24  | kurv yield premium strategy tesla (tsla) etf
+▪️ TSLY   | Getiri: %-3.51  | yieldmax tsla option income strategy etf
+▪️ TSMY   | Getiri: %-4.21  | yieldmax tsm option income strategy etf
+▪️ TSYY   | Getiri: %-7.13  | graniteshares yieldboost tsla etf
+▪️ TYLD   | Getiri: %-0.66  | cambria tactical yield etf
+▪️ UDI    | Getiri: %-2.83  | uscf dividend income fund
+▪️ UDIV   | Getiri: %-4.35  | franklin u.s. core dividend tilt index etf
+▪️ UJB    | Getiri: %-2.14  | proshares ultra high yield etf
+▪️ ULTY   | Getiri: %-8.36  | yieldmax ultra option income strategy etf
+▪️ UNIY   | Getiri: %-1.40  | wisdomtree voya yield enhanced usd universal bond fund
+▪️ USHY   | Getiri: %-1.45  | ishares broad usd high yield corporate bond etf
+▪️ VDI    | Getiri: %-5.03  | virtus international dividend etf
+▪️ VDIG   | Getiri: %-6.73  | vanguard wellington dividend growth active etf
+▪️ VEMY   | Getiri: %-2.08  | virtus stone harbor emerging markets high yield bond etf
+▪️ VGHY   | Getiri: %-1.51  | vanguard high-yield active etf
+▪️ VIGI   | Getiri: %-4.72  | vanguard international dividend appreciation etf
+▪️ VSDA   | Getiri: %-6.92  | victoryshares dividend accelerator etf
+▪️ VSHY   | Getiri: %-1.11  | virtus newfleet short duration high yield bond etf
+▪️ VUS    | Getiri: %-6.03  | virtus us dividend etf
+▪️ VWID   | Getiri: %-2.34  | virtus wmc international dividend etf
+▪️ VYM    | Getiri: %-4.02  | vanguard high dividend yield etf
+▪️ VYMI   | Getiri: %-3.86  | vanguard international high dividend yield etf
+▪️ WBIG   | Getiri: %-3.77  | wbi bullbear yield 3000 etf
+▪️ WBIY   | Getiri: %-2.12  | wbi power factor high dividend etf
+▪️ WDIV   | Getiri: %-4.46  | state street spdr s&p global dividend etf
+▪️ WNTR   | Getiri: %8.05   | yieldmax mstr short option income strategy etf
+▪️ XB     | Getiri: %-0.79  | bondbloxx b-rated usd high yield corporate bond etf
+▪️ XBB    | Getiri: %-1.56  | bondbloxx bb-rated usd high yield corporate bond etf
+▪️ XBTY   | Getiri: %-2.36  | graniteshares yieldboost bitcoin etf
+▪️ XCCC   | Getiri: %-2.49  | bondbloxx ccc-rated usd high yield corporate bond etf
+▪️ XDIV   | Getiri: %-4.38  | roundhill s&p 500 no dividend target etf
+▪️ XHYC   | Getiri: %-1.62  | bondbloxx usd high yield bond consumer cyclicals sector etf
+▪️ XHYD   | Getiri: %-1.51  | bondbloxx usd high yield bond consumer non-cyclicals sector etf
+▪️ XHYI   | Getiri: %-1.45  | bondbloxx usd high yield bond industrial sector etf
+▪️ XIDV   | Getiri: %-2.15  | franklin international dividend booster index etf
+▪️ XOMO   | Getiri: %2.75   | yieldmax xom option income strategy etf
+▪️ XSHD   | Getiri: %-3.42  | invesco s&p smallcap high dividend low volatility etf
+▪️ XUDV   | Getiri: %-2.59  | franklin u.s. dividend booster index etf
+▪️ XYZY   | Getiri: %-4.92  | yieldmax xyz option income strategy etf
+▪️ YBIT   | Getiri: %0.83   | yieldmax bitcoin option income strategy etf
+▪️ YBST   | Getiri: %-7.27  | graniteshares yieldboost single stock universe etf
+▪️ YBTY   | Getiri: %-7.93  | graniteshares yieldboost topyielders etf
+▪️ YFFI   | Getiri: %-2.13  | indexperts yield focused fixed income etf
+▪️ YFYA   | Getiri: %-0.89  | yields for you income strategy a etf
+▪️ YLD    | Getiri: %-1.21  | principal active high yield etf
+▪️ YMAG   | Getiri: %-4.10  | yieldmax magnificent 7 fund of option income etfs
+▪️ YMAX   | Getiri: %-7.39  | yieldmax universe fund of option income etfs
+▪️ YQQQ   | Getiri: %5.69   | yieldmax short n100 option income strategy etf
+▪️ YSPY   | Getiri: %-11.56 | graniteshares yieldboost spy etf
+▪️ ZTOP   | Getiri: %-0.66  | f/m high yield 100 etf

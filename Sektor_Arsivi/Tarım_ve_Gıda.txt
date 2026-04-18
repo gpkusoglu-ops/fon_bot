@@ -1,0 +1,11 @@
+=== Tarım ve Gıda (9 Adet ETF) ===
+────────────────────────────────────────
+▪️ DBA    | Getiri: %3.91   | invesco db agriculture fund
+▪️ FTAG   | Getiri: %-0.86  | first trust indxx global agriculture etf
+▪️ FTXG   | Getiri: %-6.48  | first trust nasdaq food & beverage etf
+▪️ MOO    | Getiri: %-1.11  | vaneck agribusiness etf
+▪️ PBJ    | Getiri: %-3.29  | invesco food & beverage etf
+▪️ PDBA   | Getiri: %3.97   | invesco agriculture commodity strategy no k-1 etf
+▪️ TAGS   | Getiri: %4.27   | teucrium agricultural fund etv
+▪️ TILL   | Getiri: %4.75   | teucrium agricultural strategy no k-1 etf
+▪️ VEGI   | Getiri: %-2.59  | ishares msci agriculture producers etf

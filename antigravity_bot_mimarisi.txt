@@ -1,0 +1,89 @@
+🛡️ ANTIGRAVITY | KANTİTATİF İŞLEM VE RAPORLAMA YAZILIMI
+GENEL SİSTEM MİMARİSİ VE ÇALIŞMA PRENSİBİ (BAŞTAN SONA DETAYLI DÖKÜM)
+Tarih: 17 Nisan 2026
+
+Antigravity Bot Sistemi, 3 ana koldan oluşan kurumsal düzeyde bir algoritmik tarama, eleme ve portföy yönetim simülasyonudur. Sistem baştan sona veri tabanı güncellemesi (Mega Scanner), matematiksel eleme ve skorlama (Scanner Bot) ve portföy takibi ile mesajlaşma (Paper Trader & Telegram Bot) şeklinde çalışır.
+
+───────────────
+BÖLÜM 1: VERİ TOPLAMA VE VERİTABANI YÖNETİMİ (mega_etf_updater.py)
+───────────────
+Görevi: Amerikan borsalarındaki 5000'den fazla ETF'in canlı piyasa verilerini çekmek, risk ve getiri analizlerini yaprak lokal bir JSON hafızasına yazmak.
+
+1. Ticker (Sembol) Evreninin Yüklenmesi:
+   - "US_ETF_TICKERS.json" veya Wikipedia ETF listelerinden sistemde kayıtlı olan binlerce (genelde 4800+) ticker hafızaya alınır.
+   - SPY (S&P 500) ayrı bir dayanak (benchmark) olarak çekilir ve tüm fonların "Beta" korelasyonları bu SPY değerlerine göre hesaplanacak şekilde hazırlanır.
+
+2. Fiyat Motoru ve Veri İndirme:
+   - Yfinance API kullanılarak tüm fonların son 1 yıllık kapanış fiyatları ve hacim (Volume) bilgileri indirilir. Sistem hıza odaklandığı için yfinance kütüphanesinin `history` fonksiyonunu yığın (chunk) şeklinde parçalar halinde çalıştırır ("Rate Limit" yememek için).
+   - Fiyatı 1.0 Doların altında kalan pennystock formatındaki çöp ETF'ler anında temizlenir (Kuruşluk Junk Fon filtresi).
+
+3. Kantitatif Metriklerin Hesaplanması (Satır Satır):
+   Sistem indirdiği her bir ETF için geçmiş gün ve aylara giderek şu istatistikleri çıkarır:
+   - Getiri Oranları: 1 Günlük, 5 Günlük, 1 Haftalık (7G), 1 Aylık (30G) yüzdelik büyüme katsayıları.
+   - Z-Skoru: Fonun son 1 ve 4 haftalık periyotta normal standart sapmasından (volatilitesi) ne kadar yukarı veya aşağı savrulduğunu ölçmeye yarar. (Fon çok riskli mi girdi sorusunun yanıtı).
+   - Max Drawdown (MaxDD): Fonun kendi lokal zirvesinden en fazla yüzde kaç geri çekildiğini (çöküş oranını) gösterir.
+   - Sharpe ve Beta: Fonun risksiz getiri oranına (0.04) kıyasla ne kadar verimli bir büyüme yakaladığını (Sharpe) ve direkt piyasa(SPY) ile nasıl bir korelasyon izlediğini (Beta) bulur.
+   - 13 Aylık Kusursuzluk Testi: Fonun son 13 ay boyunca aralıksız pozitif getiri sunup sunmadığını kontrol eder. Bu özel durum "Mutlak Getiri" (Kutsal Kâse) onayıdır.
+   - Hacim (Volume Proxy): Son 5 günün işlem hacmini son 25 günün hacmine bölerek fon üzerindeki taze para akışı ölçülür. Toxic veya maden ağırlıklı (hacimsiz varlıklar) arka planda diskalifiye edilir.
+
+4. Lokal Veritabanı (mega_etf_database.json):
+   - Bütün bu karmaşık hesaplamalar tek bir devasa JSON dosyası halinde (mega_etf_database.json) diske kaydedilir. Böylece kullanıcı "Piyasa Görece" butonuna bastığında bot gidip yfinance servisinden baştan veri indirmek için saniyeler kaybetmez, direkt bu JSON'ın içindeki taze hazır hesabı okur.
+
+───────────────
+BÖLÜM 2: ANALİZ VE MATEMATİKSEL ELEME ALGORİTMASI (etf_scanner_bot.py)
+───────────────
+Görevi: Güncel veri tabanını kullanarak yüzlerce parametreden filtreleme yapmak, klonları ayıklamak, en iyileri seçip onlara Kelly stratejisine göre kasa ağırlığı belirlemek. Mimarinin "Beyin" kısmıdır.
+
+Kullanıcı "Radardakiler (Piyasa Görece)" veya "Mutlak" butonuna bastığında süreç şu 5 filtreyle başlar:
+
+1. TEFAS Barajı (Alt Eşik Filtresi):
+   - Sisteme dahil edilecek hiçbir fonun aylık/haftalık getirisi, o periyotta Türkiye Cumhuriyet Merkez Bankası (TL) faizlerinden (TLY oranı) veya seçilmiş dayanak barajından aşağıda olamaz. Barajı geçemeyenler doğrudan "Gladyatör Arenasına" dahi giremezler.
+
+2. Çoklu Zaman Dilimi (MTF Puanlama) ve Algoritmik Puan:
+   - Fonların sadece son 1 günü değil, Z-skoru, Sharpe oranı ve hacim gücüne bakılarak bir "Toplam Puan" listesi çıkartılır. MTF Alpha Skoru 0'ın altında olan veya yüksek Z-skoruyla şişmiş riskli fonlara ceza puanı verilir. 
+
+3. 1/N Kelly Gladyatör Yüzleşmesi:
+   - Seçilen iyi fonların formüllerle matematiksel optimal ağırlığı hesaplanır. Eğer bir fonun "Kelly" formülü ile alabileceği kasa ağırlığı, bütün portföyün eşit ağırlıklı oranından (1 / Toplam Sayı) daha düşük çıkıyorsa o fon "Zayıf" sayılır ve elenir.
+
+4. Klon Ayıklama ve Emtia Temizliği (Benzersizlik):
+   - ETF pazarında aynı hisseyi/endeksi barındıran birbirinin kopyası fonlar (Örn: ORCU ve ORCX) bulunur. Bot, aynı aileden gelen (isim/meta veri benzerliği olan) veya dayanağı aynı olan klon fonları eşleştirir. Klonların sadece en güçlü skora sahip olan kabadayısı hayatta kalır, zayıf kopyası arenadan silinir ("Yerini Klonuna bıraktı" uyarısı buradan gelir).
+   - Emtia Filtresi ile altın, gümüş, tarım gibi sadece enflasyon koruması yapan agresif büyüme potansiyeli olmayan fonlar çıkarılır.
+
+5. Zirve Top 10 ve %10'luk Zayıf Halka Kesintisi:
+   - Arenada sağ kalan onlarca fon arasından sırf puana göre listelenmiş En İyi 10 (Top 10) fon kalır.
+   - Bot, bu 10 fonun aralarında Kelly stratejisine (kazanma oranı/standart sapma) bağlı olarak kasadan ne kadar ağırlık (% yüzde) almaları gerektiğini dağıtır. Ancak eğer bu dağılımdan bir fon sadece kasa ağırlığının %10'undan az (Örn: %8 veya %4) pay alabilmişse, ona "Alt Sınır Hedefi Dışı" denir ve silinir. (Histerezis). Geriye genellikle elit olan 4 ile 7 fon kalır. Bu fonlar nihai Antigravity Portföy Sepeti onayını alır.
+
+* Risk ve Yoğunlaşma Uyarısı (Bölüm 5):
+   Eğer enstitü onayından çıkan o 7 fonun büyük bölümü yapay zeka (NVDA tabanlı veya QPU tabanlı vs.) ağırlıklı ise sistem bir kümelenme analizi yapar. Tek bir sektöre kasa ağırlığı çok kaydıysa "⚠️ KRİTİK YOĞUNLAŞMA: Portföyünüz 'Kuantum/AI' alanında aşırı yoğunlaşmıştır!" diyerek acil uyarı çakar.
+
+───────────────
+BÖLÜM 3: PORTFÖY HAFIZASI VE DİNAMİK DELTA RAPORLAMASI (us_paper_trader.py ve format yöneticileri)
+───────────────
+Görevi: Botun dün veya birkaç saat önce yaptığı analizlerle yeni yaptığı güncel analizleri bir araya getirerek neyin satılacağını, neyin tutulacağını izole bir şekilde tutmak.
+
+1. Paper Trader Snapshots (Geçmişin Fotoğrafı):
+   - `us_paper_portfolio.json` dosyası, Antigravity sisteminin cüzdanıdır. İçinde "cash_available", "holdings" (elinde tuttuğu), ve "daily_target_weights" (Günün tarihine ait hedeflenen ağırlıklar) array'lerini saklar.
+   - Her tarama bittiğinde, az önceki 5 filtreden sağ kurtulan o altın fonların isimleri ve hedef Kelly ağırlıkları o günün tarihine kazınır (Örn: 2026-04-17 target_weights).
+
+2. Çıkanlar (Exit) ve Girenler (Entry) Mantığı:
+   Bot bir önceki analizin hedef ağırlık fotoğraflarını hafızadan (json formatında) çeker (Örn: 2026-04-16 verileri).
+   Eski fotoğrafta (dünün listesinde) olup, yeni yapılan analizlerde Top 7'ye giremeyen her fon ölüm çizgisine çekilir:
+   - "🔴 Listeden Düştü": Artık pozisyonun acilen kapatılması gerekir. (Bölüm 3)
+   Aynı şekilde yeni yapılan analizde Top 7'de olan ama önceki fotoğrafta hiç var olmamış fonlar radara takılır:
+   - "🟢 Yeni Giriş": Acil tazealım hedefine girer ve taranma sırasındaki Market/Limit Fiyatları da rapora dahil edilerek 💰 Fiyat formunda basılır. (Bölüm 4)
+   
+3. Korunanlar ve Yaş (HODL Süresi):
+   İki analiz üst üste listeye devam edebilen (Bölüm 2) varlıkların yaşlarına her gün +1 eklenir. Kurumsal rapordaki "3G, 10G" uzantıları fonun bu elit altın listesinde kaç gündür tutunamadan kalabildiğini ifade eder.
+
+───────────────
+BÖLÜM 4: KULLANICI ARAYÜZÜ VE TELEGRAM BOT CİDDİYETİ (etf_telegram_bot.py)
+───────────────
+Görevi: Telefonunuzdan bu koca Unix/Kantitatif laboratuvarına tek tıkla hükmetmenizi sağlamak. Arka planda 7/24 döngü olarak asılı durur. (Daemons).
+
+Kullanıcı arayüzünde çok kritik komutlar bulunur:
+- 📈 "Radardakiler (Piyasa Görece)": Bot arka plandaki scanner'ı tetikler ve Kullanıcıya (sürüm notlarında anlaştığımız üzere) EN DETAYLI raporu gönderir. Saniyeler içinde Gladyatör savaşlarından kimin elenip kimin geçerek kasaya girmeye hak kazandığını "Roman/Log (Funnel Sistemi)" diliyle ve alt kısımda BÖLÜM 1-2-3-4-5 dökümüyle gösterir.
+- 💼 "Güncel Pozisyonlar": Sadece soğukkanlı, "Institutional Grade V4" isimli katı tasarımı getirir. Bu metotta hiçbir savaş log'u görünmez. Yalnızca senin fonlarının anlık değerleri, hedef farklılıkları (✅ AKTİF), cüzdan durumu, %Kâr ve Kelly ağırlıkları saf ve sade bir matematikle dökülür.
+- ♻️ "Sistemi Yeniden Başlat": Kod veya parametre değişimi olduğu zaman, RAM üzerinde asılı olan verileri boşaltır ve Python dosyasını Server üstünde kendi kendini yok edip yeniden uyandıracak şekilde boot eder (os._exit kombosu). Bu özellik botu her daim güncel tutmaya yarar.
+- Arka Plan Döngüleri (Auto Scanner Job): Bot sen hiçbir şeye basmasan da eğer yetki verilmişse veya saat başı döngü kodu tetiklendiyse (Cron Job) arka planda bu taramaları kendi yapar, piyasa koşullarını izler. Eğer radikal bir portföy değişimi yakalarsa, seni alarm çalarak uyaracak otonom bir korumaya sahiptir.
+
+Bütün bu mimari, AWS/VPS sunucundaki Mac terminali üzerinde, yfinance kütüphanesinden verileri manipüle eden, numpy/pandas tabanlı vektörel fonksiyonlarla 4800 varlığın içinden 10 tanesini süzüp Telegram'dan bir Hedge Fund yöneticisine sunarmış gibi önüne dizen kapalı bir Antigravity sistemidir.

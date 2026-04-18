@@ -1,0 +1,35 @@
+=== Sağlık Sektörü (Geniş) (33 Adet ETF) ===
+────────────────────────────────────────
+▪️ BMED   | Getiri: %-5.83  | ishares health innovation active etf
+▪️ CURE   | Getiri: %-19.14 | direxion daily healthcare bull 3x etf
+▪️ DVXV   | Getiri: %-10.08 | webs health care xlv defined volatility etf
+▪️ EKG    | Getiri: %-9.17  | first trust nasdaq lux digital health solutions etf
+▪️ FHLC   | Getiri: %-6.21  | fidelity msci health care index etf
+▪️ FXH    | Getiri: %-3.93  | first trust health care alphadex
+▪️ HRTS   | Getiri: %-4.92  | tema heart & health etf
+▪️ IBRN   | Getiri: %3.87   | ishares neuroscience and healthcare etf
+▪️ IHF    | Getiri: %-8.51  | ishares u.s. health care providers etf
+▪️ IHI    | Getiri: %-10.40 | ishares u.s. medical devices etf
+▪️ IXJ    | Getiri: %-6.25  | ishares global healthcare etf
+▪️ IYH    | Getiri: %-6.18  | ishares u.s. healthcare etf
+▪️ JDOC   | Getiri: %-5.49  | jpmorgan healthcare leaders etf
+▪️ KURE   | Getiri: %2.36   | kraneshares msci all china health care index etf
+▪️ MDEV   | Getiri: %-7.70  | first trust indxx medical devices etf
+▪️ MEDI   | Getiri: %-6.24  | harbor health care etf
+▪️ MEDX   | Getiri: %-4.31  | horizon kinetics medical etf
+▪️ PILL   | Getiri: %-15.96 | direxion daily pharmaceutical & medical bull 3x etf
+▪️ PINK   | Getiri: %-5.99  | simplify health care etf
+▪️ PSCH   | Getiri: %-4.76  | invesco s&p smallcap health care etf
+▪️ PTH    | Getiri: %-1.07  | invesco dorsey wright healthcare momentum etf
+▪️ RSPH   | Getiri: %-7.47  | invesco s&p 500 equal weight health care etf
+▪️ RXD    | Getiri: %15.10  | proshares ultrashort health care
+▪️ RXL    | Getiri: %-13.96 | proshares ultra health care
+▪️ SBIO   | Getiri: %4.26   | alps medical breakthroughs etf
+▪️ SPXV   | Getiri: %-4.89  | proshares s&p 500 ex-health care etf
+▪️ TMED   | Getiri: %-3.20  | t. rowe price health care etf
+▪️ VHT    | Getiri: %-6.19  | vanguard health care etf
+▪️ XHE    | Getiri: %-10.60 | state street spdr s&p health care equipment etf
+▪️ XHS    | Getiri: %-8.13  | state street spdr s&p health care services etf
+▪️ XHYH   | Getiri: %-1.27  | bondbloxx usd high yield bond healthcare sector etf
+▪️ XLV    | Getiri: %-6.76  | state street health care select sector spdr etf
+▪️ XLVI   | Getiri: %-6.88  | state street health care select sector spdr premium income etf

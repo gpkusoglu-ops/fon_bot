@@ -1,0 +1,78 @@
+//@version=5
+strategy("Varant Bot HA Trend (1D EMA10 + 3D) Strategy", overlay=true, initial_capital=10000, default_qty_type=strategy.percent_of_equity, default_qty_value=100, margin_long=100/5, margin_short=100/5)
+
+// =========================================================================
+// GİRİŞ PARAMETRELERİ
+// =========================================================================
+emaLength = input.int(10, title="EMA Periyodu", minval=1)
+leverage = input.int(5, title="Varant Kaldıracı", minval=1, maxval=100)
+
+// Gerçek Dayanak Varlık ve Heikin Ashi Sembolleri
+std_ticker = ticker.standard(syminfo.tickerid)
+ha_ticker = ticker.heikinashi(syminfo.tickerid)
+
+// ===========================================
+// 1 Günlük (1D) HEIKIN ASHI ve EMA Verileri
+// ===========================================
+ha_close_1d = request.security(ha_ticker, "1D", close)
+ha_open_1d = request.security(ha_ticker, "1D", open)
+
+// EMA her zaman GERÇEK fiyattan alınır (std_ticker)
+std_close_1d = request.security(std_ticker, "1D", close)
+ema10_1d = request.security(std_ticker, "1D", ta.ema(close, emaLength))
+
+isGreen1D = ha_close_1d > ha_open_1d
+isAboveEMA1D = std_close_1d > ema10_1d
+
+// ===========================================
+// 3 Günlük (3D) HEIKIN ASHI Verileri (EMA KALDIRILDI)
+// ===========================================
+ha_close_3d = request.security(ha_ticker, "3D", close)
+ha_open_3d = request.security(ha_ticker, "3D", open)
+
+isGreen3D = ha_close_3d > ha_open_3d
+
+// =========================================================================
+// ANA STRATEJİ MANTIĞI (VARANT BOT KURALI)
+// =========================================================================
+longCondition = (isGreen1D and isAboveEMA1D) and isGreen3D
+shortCondition = (not isGreen1D or not isAboveEMA1D) or not isGreen3D
+
+var int position_status = 0 // 1 = Long'da, 0 = Dışarıda
+
+if (longCondition and position_status == 0)
+    strategy.entry("Long", strategy.long, comment="AL")
+    position_status := 1
+
+if (shortCondition and position_status == 1)
+    strategy.close("Long", comment="SAT")
+    position_status := 0
+
+// =========================================================================
+// GÖRSELLEŞTİRME VE BİLGİLENDİRME
+// =========================================================================
+bgcolor(longCondition ? color.new(color.green, 85) : shortCondition ? color.new(color.red, 85) : na, title="Onay Arkaplanı")
+plot(ema10_1d, color=color.orange, linewidth=3, title="Gerçek 1D EMA10")
+
+plotshape(longCondition and position_status[1] == 0, title="AL Sinyali", style=shape.labelup, location=location.belowbar, color=color.new(color.green, 0), text="AL", textcolor=color.white, size=size.normal)
+plotshape(shortCondition and position_status[1] == 1, title="SAT Sinyali", style=shape.labeldown, location=location.abovebar, color=color.new(color.red, 0), text="SAT", textcolor=color.white, size=size.normal)
+
+var table panel = table.new(position.bottom_right, 2, 4, border_width = 1)
+if barstate.islast
+    table.cell(panel, 0, 0, "Kontrol Paneli", bgcolor=color.gray, text_color=color.white)
+    table.cell(panel, 1, 0, "Durum", bgcolor=color.gray, text_color=color.white)
+    
+    colorHA1D = isGreen1D ? color.green : color.red
+    statusHA1D = isGreen1D ? "YEŞİL ONAY" : "RET (Kırmızı)"
+    table.cell(panel, 0, 1, "1D Heikin Ashi", bgcolor=colorHA1D, text_color=color.white)
+    table.cell(panel, 1, 1, statusHA1D, bgcolor=colorHA1D, text_color=color.white)
+    
+    colorEMA1D = isAboveEMA1D ? color.green : color.red
+    statusEMA1D = isAboveEMA1D ? "EMA ÜSTÜ (" + str.tostring(ema10_1d, "#.##") + ")" : "RET (" + str.tostring(ema10_1d, "#.##") + ")"
+    table.cell(panel, 0, 2, "1D Gerçek EMA", bgcolor=colorEMA1D, text_color=color.white)
+    table.cell(panel, 1, 2, statusEMA1D, bgcolor=colorEMA1D, text_color=color.white)
+    
+    colorHA3D = isGreen3D ? color.green : color.red
+    statusHA3D = isGreen3D ? "YEŞİL ONAY" : "RET (Kırmızı)"
+    table.cell(panel, 0, 3, "3D Heikin Ashi", bgcolor=colorHA3D, text_color=color.white)
+    table.cell(panel, 1, 3, statusHA3D, bgcolor=colorHA3D, text_color=color.white)

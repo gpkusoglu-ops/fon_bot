@@ -1,0 +1,200 @@
+======================================================================
+GPT KARAR RAPORU – Haftalık (Karar-Ready)
+Sadece 3 Excel: yield, cashflow, growth. SS talep yok.
+======================================================================
+
+## 1) EVREN ÖZETİ
+--------------------------------------------------
+Toplam fon sayısı (yield, Kod ile): 972
+Filtre sonrası kalan fon sayısı: 422
+Elenen toplam: 550
+  - net çıkış: 435
+  - yatırımcı düşüş: 448
+(Not: Bu rapor sadece 3 Excel kullanır; faiz/endeks benchmark elemesi yapılmadı.)
+
+## 2) ANA SIRALAMA (SADECE 1 AY'A GÖRE)
+(rank_1ay: 1 = en iyi. toplam_puan = puan_1_ay = score_1ay, 0–100. low_base_flag: tek alan.)
+--------------------------------------------------
+  1 | PHE | PUSULA PORTFÖY HİSSE SENEDİ FONU (HİSSE SE | Hisse Senedi Şemsiye F | puan_1ay:100.0 | 1ay:%29.46 3ay:%60.09 6ay:%69.11 1yıl:%95.47 | FlowRatio:%91.70 Yat%:%1172.40 Port%:%3012.94 | ivme:2 low_base:True out_of_top15:False
+  2 | PBR | PUSULA PORTFÖY BİRİNCİ DEĞİŞKEN FON | Değişken Şemsiye Fonu | puan_1ay:99.8 | 1ay:%19.25 3ay:%40.08 6ay:%55.68 1yıl:%86.02 | FlowRatio:%90.16 Yat%:%306.14 Port%:%1374.70 | ivme:2 low_base:True out_of_top15:False
+  3 | HRZ | AKTİF PORTFÖY BIST HALKA ARZ ŞİRKETLERİ Hİ | Hisse Senedi Şemsiye F | puan_1ay:99.5 | 1ay:%18.36 3ay:%28.02 6ay:%30.74 1yıl:%71.65 | FlowRatio:%56.20 Yat%:%121.11 Port%:%189.83 | ivme:2 low_base:True out_of_top15:False
+  4 | BHA | BULLS PORTFÖY HİSSE SENEDİ (TL) FONU (HİSS | Hisse Senedi Şemsiye F | puan_1ay:99.3 | 1ay:%18.30 3ay:%38.08 6ay:%29.97 1yıl:%327.91 | FlowRatio:%75.84 Yat%:%67.77 Port%:%523.26 | ivme:2 low_base:True out_of_top15:False
+  5 | ROF | ROTA PORTFÖY ONUNCU SERBEST FON | Serbest Şemsiye Fonu | puan_1ay:99.0 | 1ay:%16.26 3ay:%58.67 6ay:%82.20 1yıl:%102.56 | FlowRatio:%52.97 Yat%:%111.52 Port%:%181.36 | ivme:1 low_base:True out_of_top15:False
+  6 | ITC | INVEO PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER HİS | Hisse Senedi Şemsiye F | puan_1ay:98.8 | 1ay:%16.21 3ay:%56.94 6ay:%146.30 1yıl:%506.63 | FlowRatio:%79.16 Yat%:%900.00 Port%:%676.59 | ivme:0 low_base:True out_of_top15:False
+  7 | GZL | GARANTİ PORTFÖY TARIM VE GIDA SEKTÖRÜ DEGİ | Değişken Şemsiye Fonu | puan_1ay:98.6 | 1ay:%16.05 3ay:%28.50 6ay:%29.15 1yıl:%49.45 | FlowRatio:%29.77 Yat%:%11.04 Port%:%74.16 | ivme:2 low_base:False out_of_top15:False
+  8 | TRO | TRIVE PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:98.3 | 1ay:%15.92 3ay:%35.73 6ay:%62.71 1yıl:%99.55 | FlowRatio:%37.16 Yat%:%13.18 Port%:%103.85 | ivme:2 low_base:True out_of_top15:False
+  9 | KHJ | ATLAS PORTFÖY KATILIM HİSSE SENEDİ FONU(Hİ | Hisse Senedi Şemsiye F | puan_1ay:98.1 | 1ay:%15.76 3ay:%19.77 6ay:%15.13 1yıl:%30.12 | FlowRatio:%7.78 Yat%:%23.80 Port%:%28.16 | ivme:2 low_base:True out_of_top15:False
+  10 | GSP | AZİMUT PORTFÖY  KAR PAYI ÖDEYEN HİSSE SENE | Hisse Senedi Şemsiye F | puan_1ay:97.9 | 1ay:%15.67 3ay:%27.32 6ay:%28.83 1yıl:%37.70 | FlowRatio:%1.24 Yat%:%1.21 Port%:%19.97 | ivme:2 low_base:False out_of_top15:False
+  11 | YHK | YAPI KREDİ PORTFÖY KATILIM HİSSE SENEDİ FO | Hisse Senedi Şemsiye F | puan_1ay:97.6 | 1ay:%15.62 3ay:%32.64 6ay:%35.77 1yıl:%64.36 | FlowRatio:%84.44 Yat%:%204.25 Port%:%946.17 | ivme:2 low_base:True out_of_top15:False
+  12 | SKO | STRATEJİ PORTFÖY KAR PAYI ÖDEYEN HİSSE SEN | Hisse Senedi Şemsiye F | puan_1ay:97.4 | 1ay:%15.57 3ay:%35.02 6ay:%47.04 1yıl:%272.09 | FlowRatio:%74.18 Yat%:%398.94 Port%:%472.36 | ivme:2 low_base:True out_of_top15:False
+  13 | ASJ | AKTİF PORTFÖY HİSSE SENEDİ (TL) FONU (HİSS | Hisse Senedi Şemsiye F | puan_1ay:97.2 | 1ay:%15.56 3ay:%29.69 6ay:%20.05 1yıl:%37.20 | FlowRatio:%10.56 Yat%:%6.90 Port%:%36.00 | ivme:2 low_base:False out_of_top15:False
+  14 | PGS | AZİMUT PORTFÖY PAY GERİ ALIMI YAPAN ŞİRKET | Hisse Senedi Şemsiye F | puan_1ay:96.9 | 1ay:%15.46 3ay:%25.38 6ay:%20.93 1yıl:%218.21 | FlowRatio:%5.87 Yat%:%52.64 Port%:%25.45 | ivme:2 low_base:False out_of_top15:False
+  14 | RDF | ROTA PORTFÖY DOKUZUNCU HİSSE SENEDİ SERBES | Serbest Şemsiye Fonu | puan_1ay:96.9 | 1ay:%15.46 3ay:%41.87 6ay:%44.03 1yıl:%69.98 | FlowRatio:%77.29 Yat%:%326.05 Port%:%613.06 | ivme:2 low_base:True out_of_top15:False
+  16 | ACC | İSTANBUL PORTFÖY DÖRDÜNCÜ HİSSE SENEDİ FON | Hisse Senedi Şemsiye F | puan_1ay:96.4 | 1ay:%15.41 3ay:%34.60 6ay:%22.93 1yıl:%47.11 | FlowRatio:%5.53 Yat%:%16.31 Port%:%27.71 | ivme:2 low_base:False out_of_top15:True
+  17 | PHI | PİRAMİT PORTFÖY HİSSE SENEDİ FONU (HİSSE S | Hisse Senedi Şemsiye F | puan_1ay:96.2 | 1ay:%15.20 3ay:%24.81 6ay:%18.12 1yıl:%42.71 | FlowRatio:%40.39 Yat%:%41.38 Port%:%95.17 | ivme:2 low_base:True out_of_top15:True
+  18 | IML | İŞ PORTFÖY MODEL PORTFÖY HİSSE SENEDİ (TL) | Hisse Senedi Şemsiye F | puan_1ay:96.0 | 1ay:%14.92 3ay:%32.42 6ay:%32.03 1yıl:%62.46 | FlowRatio:%44.33 Yat%:%51.20 Port%:%122.14 | ivme:2 low_base:True out_of_top15:True
+  19 | FAL | ONE PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:95.7 | 1ay:%14.71 3ay:%33.17 6ay:%102.59 1yıl:%316.78 | FlowRatio:%34.01 Yat%:%228.67 Port%:%77.02 | ivme:1 low_base:True out_of_top15:True
+  20 | MLT | DENİZ PORTFÖY MELTEM HİSSE SENEDİ SERBEST  | Serbest Şemsiye Fonu | puan_1ay:95.5 | 1ay:%14.60 3ay:%32.93 6ay:%101.61 1yıl:%312.68 | FlowRatio:%43.40 Yat%:%217.54 Port%:%122.66 | ivme:1 low_base:True out_of_top15:True
+  21 | VPS | VEGA PORTFÖY SALUR HİSSE SENEDİ SERBEST (T | Serbest Şemsiye Fonu | puan_1ay:95.2 | 1ay:%14.56 3ay:%50.35 6ay:%126.05 1yıl:%410.97 | FlowRatio:%80.94 Yat%:%2323.23 Port%:%821.85 | ivme:0 low_base:True out_of_top15:True
+  22 | KNJ | KUVEYT TÜRK PORTFÖY ENERJİ KATILIM FONU | Katılım Şemsiye Fonu | puan_1ay:95.0 | 1ay:%14.52 3ay:%23.71 6ay:%36.45 1yıl:%57.62 | FlowRatio:%21.39 Yat%:%12.98 Port%:%49.55 | ivme:2 low_base:False out_of_top15:True
+  23 | BV1 | BV PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) FONU  | Hisse Senedi Şemsiye F | puan_1ay:94.8 | 1ay:%14.40 3ay:%29.50 6ay:%44.18 1yıl:%230.53 | FlowRatio:%25.87 Yat%:%14.30 Port%:%64.11 | ivme:2 low_base:False out_of_top15:True
+  24 | ORC | QİNVEST PORTFÖY ALFA SERBEST FON | Serbest Şemsiye Fonu | puan_1ay:94.5 | 1ay:%14.23 3ay:%29.16 6ay:%19.73 1yıl:%45.69 | FlowRatio:%0.66 Yat%:%59.46 Port%:%16.77 | ivme:2 low_base:False out_of_top15:True
+  25 | GLG | AKTİF PORTFÖY CAPİTAL HİSSE SENEDİ SERBEST | Serbest Şemsiye Fonu | puan_1ay:94.3 | 1ay:%14.11 3ay:%32.26 6ay:%47.36 1yıl:%77.42 | FlowRatio:%75.35 Yat%:%231.84 Port%:%437.00 | ivme:2 low_base:True out_of_top15:True
+  25 | HJB | HEDEF PORTFÖY BİRİNCİ DEĞİŞKEN FON | Değişken Şemsiye Fonu | puan_1ay:94.3 | 1ay:%14.11 3ay:%25.77 6ay:%29.99 1yıl:%67.58 | FlowRatio:%45.10 Yat%:%4.52 Port%:%120.94 | ivme:2 low_base:True out_of_top15:True
+  27 | OMG | AZİMUT PORTFÖY İKİNCİ HİSSE SENEDİ FONU (H | Hisse Senedi Şemsiye F | puan_1ay:93.8 | 1ay:%13.97 3ay:%27.86 6ay:%29.72 1yıl:%61.99 | FlowRatio:%21.32 Yat%:%43.74 Port%:%51.36 | ivme:2 low_base:False out_of_top15:True
+  28 | HVS | HSBC PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE | Hisse Senedi Şemsiye F | puan_1ay:93.6 | 1ay:%13.96 3ay:%32.23 6ay:%21.60 1yıl:%33.51 | FlowRatio:%9.91 Yat%:%1.96 Port%:%32.80 | ivme:2 low_base:False out_of_top15:True
+  29 | YTV | YAPI KREDİ PORTFÖY TARIM DEĞİŞKEN FON | Değişken Şemsiye Fonu | puan_1ay:93.3 | 1ay:%13.92 3ay:%22.27 6ay:%25.29 1yıl:%50.15 | FlowRatio:%12.06 Yat%:%15.74 Port%:%29.92 | ivme:2 low_base:False out_of_top15:True
+  30 | AU1 | A1 CAPİTAL PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:93.1 | 1ay:%13.90 3ay:%27.65 6ay:%90.64 1yıl:%271.13 | FlowRatio:%37.19 Yat%:%140.00 Port%:%80.44 | ivme:1 low_base:True out_of_top15:True
+  31 | KHA | PARDUS PORTFÖY İKİNCİ HİSSE SENEDİ (TL) FO | Hisse Senedi Şemsiye F | puan_1ay:92.9 | 1ay:%13.83 3ay:%27.34 6ay:%47.55 1yıl:%87.74 | FlowRatio:%2.38 Yat%:%11.75 Port%:%19.52 | ivme:2 low_base:False out_of_top15:True
+  32 | BVD | BV PORTFÖY BİRİNCİ DEĞİŞKEN FON | Değişken Şemsiye Fonu | puan_1ay:92.6 | 1ay:%13.82 3ay:%47.45 6ay:%117.43 1yıl:%372.74 | FlowRatio:%86.22 Yat%:%16833.33 Port%:%922.55 | ivme:0 low_base:True out_of_top15:True
+  33 | GO9 | ONE PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (HİS | Hisse Senedi Şemsiye F | puan_1ay:92.4 | 1ay:%13.77 3ay:%35.48 6ay:%38.35 1yıl:%60.10 | FlowRatio:%70.15 Yat%:%210.20 Port%:%364.04 | ivme:2 low_base:True out_of_top15:True
+  34 | KZL | KUVEYT TÜRK PORTFÖY ALTIN KATILIM FONU | Katılım Şemsiye Fonu | puan_1ay:92.2 | 1ay:%13.74 3ay:%26.39 6ay:%64.65 1yıl:%117.98 | FlowRatio:%1.90 Yat%:%8.81 Port%:%16.27 | ivme:1 low_base:False out_of_top15:True
+  35 | KMF | AZİMUT PORTFÖY ALTIN KATILIM FONU | Katılım Şemsiye Fonu | puan_1ay:91.9 | 1ay:%13.71 3ay:%26.11 6ay:%58.58 1yıl:%106.78 | FlowRatio:%7.41 Yat%:%4.57 Port%:%23.12 | ivme:1 low_base:False out_of_top15:True
+  36 | OJK | QNB PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:91.7 | 1ay:%13.70 3ay:%26.61 6ay:%62.75 1yıl:%114.30 | FlowRatio:%11.02 Yat%:%12.99 Port%:%27.33 | ivme:1 low_base:False out_of_top15:True
+  37 | SLG | QNB PORTFÖY ALGORİTMİK STRATEJİLER HİSSE S | Hisse Senedi Şemsiye F | puan_1ay:91.5 | 1ay:%13.69 3ay:%46.95 6ay:%115.94 1yıl:%366.30 | FlowRatio:%88.48 Yat%:%379.92 Port%:%1706.59 | ivme:0 low_base:True out_of_top15:True
+  38 | NKT | NUROL PORTFÖY BİRİNCİ KATILIM HİSSE SENEDİ | Hisse Senedi Şemsiye F | puan_1ay:91.2 | 1ay:%13.67 3ay:%46.87 6ay:%115.71 1yıl:%365.32 | FlowRatio:%57.85 Yat%:%292.54 Port%:%178.85 | ivme:0 low_base:True out_of_top15:True
+  39 | AFO | AK PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:91.0 | 1ay:%13.64 3ay:%25.27 6ay:%61.35 1yıl:%109.27 | FlowRatio:%6.83 Yat%:%6.67 Port%:%21.81 | ivme:1 low_base:False out_of_top15:True
+  40 | YKT | YAPI KREDİ PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:90.7 | 1ay:%13.63 3ay:%25.64 6ay:%58.74 1yıl:%110.21 | FlowRatio:%6.25 Yat%:%5.10 Port%:%21.12 | ivme:1 low_base:False out_of_top15:True
+  41 | ALC | AK PORTFÖY KAR PAYI ÖDEYEN ŞİRKETLER HİSSE | Hisse Senedi Şemsiye F | puan_1ay:90.5 | 1ay:%13.61 3ay:%29.30 6ay:%30.97 1yıl:%55.45 | FlowRatio:%8.97 Yat%:%5.50 Port%:%29.35 | ivme:2 low_base:False out_of_top15:True
+  42 | BUY | AK PORTFÖY BÜYÜYEN ŞİRKETLER HİSSE SENEDİ  | Hisse Senedi Şemsiye F | puan_1ay:90.3 | 1ay:%13.55 3ay:%29.29 6ay:%22.75 1yıl:%39.94 | FlowRatio:%9.16 Yat%:%0.78 Port%:%29.09 | ivme:2 low_base:False out_of_top15:True
+  43 | GKG | GARANTİ PORTFÖY KAR PAYI ÖDEYEN HİSSE SENE | Hisse Senedi Şemsiye F | puan_1ay:90.0 | 1ay:%13.45 3ay:%28.69 6ay:%28.03 1yıl:%197.60 | FlowRatio:%47.03 Yat%:%40.77 Port%:%141.51 | ivme:2 low_base:True out_of_top15:True
+  43 | DPT | DENİZ PORTFÖY BIST TEMETTÜ 25 ENDEKSİ HİSS | Hisse Senedi Şemsiye F | puan_1ay:90.0 | 1ay:%13.45 3ay:%26.93 6ay:%23.70 1yıl:%30.65 | FlowRatio:%16.26 Yat%:%0.32 Port%:%42.95 | ivme:2 low_base:False out_of_top15:True
+  45 | GBH | GARANTİ PORTFÖY BİRİNCİ HİSSE SENEDİ SERBE | Serbest Şemsiye Fonu | puan_1ay:89.5 | 1ay:%13.43 3ay:%32.15 6ay:%23.79 1yıl:%42.11 | FlowRatio:%4.65 Yat%:%16.09 Port%:%23.06 | ivme:2 low_base:False out_of_top15:True
+  46 | RHI | RE-PİE PORTFÖY BİRİNCİ HİSSE SENEDİ (TL) F | Hisse Senedi Şemsiye F | puan_1ay:89.3 | 1ay:%13.32 3ay:%35.38 6ay:%23.84 1yıl:%212.56 | FlowRatio:%32.25 Yat%:%106.30 Port%:%63.79 | ivme:2 low_base:True out_of_top15:True
+  47 | PTO | PARDUS PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER Hİ | Hisse Senedi Şemsiye F | puan_1ay:89.1 | 1ay:%13.11 3ay:%26.18 6ay:%24.85 1yıl:%36.14 | FlowRatio:%12.67 Yat%:%23.79 Port%:%34.92 | ivme:2 low_base:True out_of_top15:True
+  48 | KLH | ATLAS PORTFÖY KATILIM HİSSE SENEDİ SERBEST | Serbest Şemsiye Fonu | puan_1ay:88.8 | 1ay:%13.10 3ay:%18.91 6ay:%41.55 1yıl:%91.14 | FlowRatio:%20.14 Yat%:%5.21 Port%:%49.23 | ivme:1 low_base:False out_of_top15:True
+  48 | DBA | DENİZ PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:88.8 | 1ay:%13.10 3ay:%25.85 6ay:%61.14 1yıl:%110.68 | FlowRatio:%12.66 Yat%:%8.43 Port%:%30.21 | ivme:1 low_base:False out_of_top15:True
+  50 | ZHH | ZİRAAT PORTFÖY HALKBANK SÜRDÜRÜLEBİLİRLİK  | Hisse Senedi Şemsiye F | puan_1ay:88.4 | 1ay:%13.08 3ay:%32.09 6ay:%23.59 1yıl:%41.24 | FlowRatio:%42.20 Yat%:%41.44 Port%:%107.49 | ivme:2 low_base:True out_of_top15:True
+  51 | DFC | DENİZ PORTFÖY TARIM VE GIDA DEĞİŞKEN FON | Değişken Şemsiye Fonu | puan_1ay:88.1 | 1ay:%13.04 3ay:%24.36 6ay:%19.13 1yıl:%38.71 | FlowRatio:%42.43 Yat%:%16.21 Port%:%104.37 | ivme:2 low_base:True out_of_top15:True
+  52 | HAM | HEDEF PORTFÖY ALTIN KATILIM FONU | Katılım Şemsiye Fonu | puan_1ay:87.9 | 1ay:%13.01 3ay:%25.01 6ay:%67.10 1yıl:%119.47 | FlowRatio:%14.54 Yat%:%5.66 Port%:%28.50 | ivme:1 low_base:False out_of_top15:True
+  53 | GZH | GARANTİ PORTFÖY TEMİZ ENERJİ DEĞİŞKEN FON | Değişken Şemsiye Fonu | puan_1ay:87.7 | 1ay:%13.00 3ay:%21.63 6ay:%46.69 1yıl:%89.62 | FlowRatio:%30.09 Yat%:%31.93 Port%:%65.75 | ivme:1 low_base:False out_of_top15:True
+  53 | GAF | INVEO PORTFÖY BİRİNCİ HİSSE SENEDİ FONU (H | Hisse Senedi Şemsiye F | puan_1ay:87.7 | 1ay:%13.00 3ay:%34.60 6ay:%35.71 1yıl:%50.62 | FlowRatio:%7.24 Yat%:%12.30 Port%:%28.08 | ivme:2 low_base:False out_of_top15:True
+  55 | MTK | MT PORTFÖY KATILIM HİSSE SENEDİ (TL) FONU  | Hisse Senedi Şemsiye F | puan_1ay:87.2 | 1ay:%12.96 3ay:%28.89 6ay:%29.16 1yıl:%191.47 | FlowRatio:%73.18 Yat%:%693.10 Port%:%373.78 | ivme:2 low_base:True out_of_top15:True
+  56 | RPC | ROTA PORTFÖY İKLİM DEĞİŞİKLİĞİ ÇÖZÜMLERİ D | Değişken Şemsiye Fonu | puan_1ay:86.9 | 1ay:%12.94 3ay:%27.02 6ay:%36.87 1yıl:%68.59 | FlowRatio:%5.17 Yat%:%18.85 Port%:%22.23 | ivme:2 low_base:True out_of_top15:True
+  57 | HBU | HSBC PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ  | Hisse Senedi Şemsiye F | puan_1ay:86.7 | 1ay:%12.93 3ay:%31.25 6ay:%25.49 1yıl:%42.76 | FlowRatio:%42.31 Yat%:%33.63 Port%:%116.29 | ivme:2 low_base:True out_of_top15:True
+  58 | IHK | İŞ PORTFÖY İŞ'TE KADIN HİSSE SENEDİ (TL) F | Hisse Senedi Şemsiye F | puan_1ay:86.5 | 1ay:%12.92 3ay:%27.57 6ay:%20.53 1yıl:%29.64 | FlowRatio:%1.40 Yat%:%2.87 Port%:%18.44 | ivme:2 low_base:False out_of_top15:True
+  59 | BIG | YAPI KREDİ PORTFÖY ÜÇÜNCÜ HİSSE SENEDİ FON | Hisse Senedi Şemsiye F | puan_1ay:86.2 | 1ay:%12.88 3ay:%26.92 6ay:%24.01 1yıl:%44.72 | FlowRatio:%15.50 Yat%:%4.71 Port%:%39.55 | ivme:2 low_base:False out_of_top15:True
+  60 | DTM | DENİZ PORTFÖY TEMETTÜ ÖDEYEN ŞİRKETLER DEĞ | Değişken Şemsiye Fonu | puan_1ay:86.0 | 1ay:%12.87 3ay:%23.88 6ay:%22.10 1yıl:%170.70 | FlowRatio:%4.16 Yat%:%0.18 Port%:%20.69 | ivme:2 low_base:True out_of_top15:True
+  60 | PEA | PERFORM PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:86.0 | 1ay:%12.87 3ay:%24.44 6ay:%54.23 1yıl:%201.72 | FlowRatio:%0.80 Yat%:%25.27 Port%:%13.91 | ivme:1 low_base:False out_of_top15:True
+  62 | TUA | TEB PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:85.5 | 1ay:%12.85 3ay:%24.72 6ay:%59.50 1yıl:%108.80 | FlowRatio:%12.84 Yat%:%6.56 Port%:%28.86 | ivme:1 low_base:False out_of_top15:True
+  63 | THT | TRİVE PORTFÖY HİSSE SENEDİ SERBEST FON (Hİ | Serbest Şemsiye Fonu | puan_1ay:85.3 | 1ay:%12.84 3ay:%35.38 6ay:%14.39 1yıl:%18.40 | FlowRatio:%62.21 Yat%:%10.51 Port%:%244.07 | ivme:2 low_base:True out_of_top15:True
+  63 | AKU | AK PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ (T | Hisse Senedi Şemsiye F | puan_1ay:85.3 | 1ay:%12.84 3ay:%30.65 6ay:%25.00 1yıl:%41.39 | FlowRatio:%20.18 Yat%:%10.90 Port%:%47.86 | ivme:2 low_base:False out_of_top15:True
+  65 | CAH | A1 CAPİTAL PORTFÖY HİSSE SENEDİ SERBEST FO | Serbest Şemsiye Fonu | puan_1ay:84.8 | 1ay:%12.83 3ay:%31.12 6ay:%89.12 1yıl:%260.64 | FlowRatio:%47.88 Yat%:%216.13 Port%:%143.50 | ivme:1 low_base:True out_of_top15:True
+  66 | RPG | ROTA PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:84.6 | 1ay:%12.72 3ay:%25.52 6ay:%62.92 1yıl:%113.29 | FlowRatio:%5.86 Yat%:%12.48 Port%:%19.60 | ivme:1 low_base:False out_of_top15:True
+  67 | YPR | AZİMUT PORTFÖY YILDIZ PAZAR ŞİRKETLERİ HİS | Hisse Senedi Şemsiye F | puan_1ay:84.3 | 1ay:%12.71 3ay:%27.66 6ay:%27.91 1yıl:%183.16 | FlowRatio:%40.74 Yat%:%47.60 Port%:%98.63 | ivme:2 low_base:False out_of_top15:True
+  68 | GHS | GARANTİ PORTFÖY HİSSE SENEDİ (TL) FONU (Hİ | Hisse Senedi Şemsiye F | puan_1ay:84.1 | 1ay:%12.68 3ay:%31.99 6ay:%24.46 1yıl:%40.78 | FlowRatio:%7.55 Yat%:%10.42 Port%:%26.64 | ivme:2 low_base:False out_of_top15:True
+  69 | HBF | HSBC PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:83.8 | 1ay:%12.67 3ay:%26.67 6ay:%63.75 1yıl:%116.24 | FlowRatio:%14.60 Yat%:%16.41 Port%:%33.32 | ivme:1 low_base:False out_of_top15:True
+  69 | MKG | AKTİF PORTFÖY ALTIN KATILIM FONU | Kıymetli Madenler Şems | puan_1ay:83.8 | 1ay:%12.67 3ay:%25.30 6ay:%59.85 1yıl:%114.10 | FlowRatio:%9.52 Yat%:%3.31 Port%:%23.37 | ivme:1 low_base:False out_of_top15:True
+  71 | GOL | GARANTİ PORTFÖY ALTIN KATILIM FONU | Katılım Şemsiye Fonu | puan_1ay:83.4 | 1ay:%12.63 3ay:%24.44 6ay:%57.84 1yıl:%104.32 | FlowRatio:%22.25 Yat%:%17.22 Port%:%45.38 | ivme:1 low_base:False out_of_top15:True
+  72 | TAL | ATLAS PORTFÖY ALTIN KATILIM FONU | Kıymetli Madenler Şems | puan_1ay:83.1 | 1ay:%12.62 3ay:%24.71 6ay:%58.21 1yıl:%104.36 | FlowRatio:%6.40 Yat%:%8.32 Port%:%16.84 | ivme:1 low_base:True out_of_top15:True
+  73 | YEF | YAPI KREDİ PORTFÖY BIST 30 ENDEKSİ HİSSE S | Hisse Senedi Şemsiye F | puan_1ay:82.9 | 1ay:%12.61 3ay:%29.60 6ay:%24.22 1yıl:%40.03 | FlowRatio:%7.47 Yat%:%5.91 Port%:%26.04 | ivme:2 low_base:False out_of_top15:True
+  74 | TI2 | İŞ PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE S | Hisse Senedi Şemsiye F | puan_1ay:82.7 | 1ay:%12.60 3ay:%26.43 6ay:%20.87 1yıl:%31.13 | FlowRatio:%2.83 Yat%:%5.27 Port%:%19.88 | ivme:2 low_base:False out_of_top15:True
+  75 | ICA | ICBC TURKEY PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:82.4 | 1ay:%12.57 3ay:%24.60 6ay:%59.13 1yıl:%107.70 | FlowRatio:%4.99 Yat%:%4.18 Port%:%17.84 | ivme:1 low_base:False out_of_top15:True
+  76 | GIH | ALLBATROSS PORTFÖY GIDA VE İÇECEK SEKTÖRÜ  | Hisse Senedi Şemsiye F | puan_1ay:82.2 | 1ay:%12.53 3ay:%22.37 6ay:%18.53 1yıl:%24.99 | FlowRatio:%50.34 Yat%:%30.85 Port%:%140.02 | ivme:2 low_base:True out_of_top15:True
+  77 | FIB | FİBA PORTFÖY ALTIN FONU | Kıymetli Madenler Şems | puan_1ay:82.0 | 1ay:%12.50 3ay:%24.82 6ay:%59.81 1yıl:%107.92 | FlowRatio:%6.14 Yat%:%6.34 Port%:%19.60 | ivme:1 low_base:False out_of_top15:True
+  78 | YZH | TEB PORTFÖY BIST BANKA ENDEKSİ HİSSE SENED | Hisse Senedi Şemsiye F | puan_1ay:81.7 | 1ay:%12.49 3ay:%33.77 6ay:%19.99 1yıl:%36.08 | FlowRatio:%13.16 Yat%:%1.13 Port%:%34.65 | ivme:2 low_base:False out_of_top15:True
+  79 | OPI | OSMANLI PORTFÖY KAR PAYI ÖDEYEN HİSSE SENE | Hisse Senedi Şemsiye F | puan_1ay:81.5 | 1ay:%12.46 3ay:%26.28 6ay:%23.44 1yıl:%34.01 | FlowRatio:%4.09 Yat%:%6.19 Port%:%21.09 | ivme:2 low_base:False out_of_top15:True
+  80 | MMH | AKTİF PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ | Hisse Senedi Şemsiye F | puan_1ay:81.2 | 1ay:%12.44 3ay:%30.52 6ay:%26.33 1yıl:%43.64 | FlowRatio:%31.34 Yat%:%16.80 Port%:%54.57 | ivme:2 low_base:False out_of_top15:True
+
+## 3) MOMENTUM ADAY LİSTESİ (rank_1ay≤15, FlowRatio>0, momentum_ivme_skoru≥1)
+--------------------------------------------------
+  [1] PHE – PUSULA PORTFÖY HİSSE SENEDİ FONU (HİSSE 
+      Neden aday? 1 ayda 1. sırada. 1 ay getirisi %29.46. FlowRatio %91.70 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [2] PBR – PUSULA PORTFÖY BİRİNCİ DEĞİŞKEN FON
+      Neden aday? 1 ayda 2. sırada. 1 ay getirisi %19.25. FlowRatio %90.16 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [3] HRZ – AKTİF PORTFÖY BIST HALKA ARZ ŞİRKETLERİ 
+      Neden aday? 1 ayda 3. sırada. 1 ay getirisi %18.36. FlowRatio %56.20 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [4] BHA – BULLS PORTFÖY HİSSE SENEDİ (TL) FONU (Hİ
+      Neden aday? 1 ayda 4. sırada. 1 ay getirisi %18.30. FlowRatio %75.84 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [5] ROF – ROTA PORTFÖY ONUNCU SERBEST FON
+      Neden aday? 1 ayda 5. sırada. 1 ay getirisi %16.26. FlowRatio %52.97 (pozitif akış). Momentum ivme skoru 1; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [6] GZL – GARANTİ PORTFÖY TARIM VE GIDA SEKTÖRÜ DE
+      Neden aday? 1 ayda 7. sırada. 1 ay getirisi %16.05. FlowRatio %29.77 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor.
+
+  [7] TRO – TRIVE PORTFÖY ALTIN FONU
+      Neden aday? 1 ayda 8. sırada. 1 ay getirisi %15.92. FlowRatio %37.16 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [8] KHJ – ATLAS PORTFÖY KATILIM HİSSE SENEDİ FONU(
+      Neden aday? 1 ayda 9. sırada. 1 ay getirisi %15.76. FlowRatio %7.78 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [9] GSP – AZİMUT PORTFÖY  KAR PAYI ÖDEYEN HİSSE SE
+      Neden aday? 1 ayda 10. sırada. 1 ay getirisi %15.67. FlowRatio %1.24 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor.
+
+  [10] YHK – YAPI KREDİ PORTFÖY KATILIM HİSSE SENEDİ 
+      Neden aday? 1 ayda 11. sırada. 1 ay getirisi %15.62. FlowRatio %84.44 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [11] SKO – STRATEJİ PORTFÖY KAR PAYI ÖDEYEN HİSSE S
+      Neden aday? 1 ayda 12. sırada. 1 ay getirisi %15.57. FlowRatio %74.18 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+  [12] ASJ – AKTİF PORTFÖY HİSSE SENEDİ (TL) FONU (Hİ
+      Neden aday? 1 ayda 13. sırada. 1 ay getirisi %15.56. FlowRatio %10.56 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor.
+
+  [13] PGS – AZİMUT PORTFÖY PAY GERİ ALIMI YAPAN ŞİRK
+      Neden aday? 1 ayda 14. sırada. 1 ay getirisi %15.46. FlowRatio %5.87 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor.
+
+  [14] RDF – ROTA PORTFÖY DOKUZUNCU HİSSE SENEDİ SERB
+      Neden aday? 1 ayda 14. sırada. 1 ay getirisi %15.46. FlowRatio %77.29 (pozitif akış). Momentum ivme skoru 2; ivmeleniyor. Düşük baz (küçük fon / aşırı büyüme) uyarısı var.
+
+
+## 4) ŞEMSİYE ÖZETİ
+--------------------------------------------------
+  Kıymetli Madenler Şemsiye Fonu | Ort. 1 ay: %12.72 | Ort. FlowRatio: %15.20
+  Hisse Senedi Şemsiye Fonu | Ort. 1 ay: %12.03 | Ort. FlowRatio: %25.43
+  Katılım Şemsiye Fonu | Ort. 1 ay: %7.03 | Ort. FlowRatio: %24.91
+  Değişken Şemsiye Fonu | Ort. 1 ay: %6.99 | Ort. FlowRatio: %26.89
+  Karma Şemsiye Fonu | Ort. 1 ay: %5.97 | Ort. FlowRatio: %5.66
+  Fon Sepeti Şemsiye Fonu | Ort. 1 ay: %5.84 | Ort. FlowRatio: %21.65
+  Serbest Şemsiye Fonu | Ort. 1 ay: %5.10 | Ort. FlowRatio: %27.41
+  Borçlanma Araçları Şemsiye Fonu | Ort. 1 ay: %3.42 | Ort. FlowRatio: %29.48
+  Para Piyasası Şemsiye Fonu | Ort. 1 ay: %3.34 | Ort. FlowRatio: %25.09
+En güçlü şemsiye: Kıymetli Madenler Şemsiye Fonu
+
+## 5) ÇIKIŞ UYARILARI
+--------------------------------------------------
+rank_1ay > 15 olan fonlar (top 15 dışı):
+  ACC rank_1ay=16 1ay=%15.41
+  PHI rank_1ay=17 1ay=%15.20
+  IML rank_1ay=18 1ay=%14.92
+  FAL rank_1ay=19 1ay=%14.71
+  MLT rank_1ay=20 1ay=%14.60
+  VPS rank_1ay=21 1ay=%14.56
+  KNJ rank_1ay=22 1ay=%14.52
+  BV1 rank_1ay=23 1ay=%14.40
+  ORC rank_1ay=24 1ay=%14.23
+  GLG rank_1ay=25 1ay=%14.11
+  HJB rank_1ay=25 1ay=%14.11
+  OMG rank_1ay=27 1ay=%13.97
+  HVS rank_1ay=28 1ay=%13.96
+  YTV rank_1ay=29 1ay=%13.92
+  AU1 rank_1ay=30 1ay=%13.90
+  KHA rank_1ay=31 1ay=%13.83
+  BVD rank_1ay=32 1ay=%13.82
+  GO9 rank_1ay=33 1ay=%13.77
+  KZL rank_1ay=34 1ay=%13.74
+  KMF rank_1ay=35 1ay=%13.71
+  OJK rank_1ay=36 1ay=%13.70
+  SLG rank_1ay=37 1ay=%13.69
+  NKT rank_1ay=38 1ay=%13.67
+  AFO rank_1ay=39 1ay=%13.64
+  YKT rank_1ay=40 1ay=%13.63
+  ALC rank_1ay=41 1ay=%13.61
+  BUY rank_1ay=42 1ay=%13.55
+  GKG rank_1ay=43 1ay=%13.45
+  DPT rank_1ay=43 1ay=%13.45
+  GBH rank_1ay=45 1ay=%13.43
+
+Net Giriş negatif olan fonlar (bu veri setinde filtreden sonra kalan yok; zaten elendi):
+  (Filtre net çıkış/yatırımcı düşüş uygulandığı için listede negatif akışlı fon yok.)
+
+Momentum ivme skoru 0 olan üst sıra fonlar (ivme düşük uyarısı):
+  ITC rank_1ay=6 ivme=0
+  VPS rank_1ay=21 ivme=0
+
+Benchmark (referans):
+  source: fetch_benchmarks.py (Yahoo Finance) / manuel (TÜİK, config)
+  as_of_date: 2026-02-13

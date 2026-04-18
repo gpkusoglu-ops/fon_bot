@@ -1,0 +1,156 @@
+/Users/alimacpc/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+🌐 TEFAS verileri güncelleniyor: 2026-03-29 - 2026-04-18 (Parçalı indirme...)
+YFinance: Dayanak Endeksler (BIST, Altın, Brent) senkronize ediliyor...
+
+👑 EN İYİ 15 MTF ALPHA & EMA MOMENTUM KİMYASI (1D-5D Sıralı Analiz) 👑
+Kod   | Şemsiye         | Kıyas    | 1G Get.  | 5G Get.  | EMA5 Mesafe  | Net Puan
+--------------------------------------------------------------------------------
+ESP   | Serbest         | MEVDUAT  | %1.32    | %1.82    | %2.08        | 311.00
+GMI   | Serbest         | MEVDUAT  | %1.52    | %2.60    | %1.82        | 329.00
+IJC   | Değişken        | XU100.IS | %0.83    | %2.66    | %1.42        | 339.00
+BTK   | Katılım         | MEVDUAT  | %0.66    | %2.26    | %1.33        | 395.00
+RTD   | Değişken        | XU100.IS | %0.36    | %2.89    | %1.28        | 419.00
+DTZ   | Değişken        | XU100.IS | %1.29    | %1.59    | %1.64        | 445.00
+FJB   | Serbest         | MEVDUAT  | %1.47    | %1.25    | %1.65        | 457.00
+NTI   | Değişken        | XU100.IS | %1.05    | %1.88    | %1.39        | 464.00
+MTV   | Değişken        | XU100.IS | %0.93    | %1.89    | %1.40        | 473.00
+YAY   | Hisse Senedi    | XU100.IS | %1.04    | %1.98    | %1.48        | 524.00
+IRT   | Değişken        | XU100.IS | %0.53    | %2.20    | %1.16        | 561.00
+BVV   | Değişken        | XU100.IS | %1.08    | %1.71    | %1.31        | 569.00
+FSH   | Serbest         | MEVDUAT  | %1.26    | %1.19    | %1.41        | 584.00
+ZMY   | Değişken        | XU100.IS | %0.56    | %1.56    | %1.20        | 595.00
+OJT   | Fon Sepeti      | MEVDUAT  | %1.07    | %1.43    | %1.29        | 611.00
+📅 <b>Fon Analiz Raporu - 2026-04-18</b>
+
+🤖 <b>Yatırım Koçu:</b> <i>Sana yüklediğim dosyaları ve piyasanın nabzını bir Kıdemli Portföy Yöneticisi gözüyle analiz ettim. Sadece rakamları değil, paranın kalitesini, riskin ısısını ve senin aksiyon planını konuşacağız.</i>
+
+🏆 <b>1H, 2H, 3H VE 4H İZOLE KARMA SIRALAMA</b>
+<i>Puan = 1H+2H+3H+4H Sıra Toplamı (Düşük Puan = Momentum Gücü)</i>
+
+1. 🔹 <b>TLY</b> (Serbest) | <b>%2.15</b> | Puan: 48 (1H:23 | %2.1, 2H:4 | %6.8, 3H:15 | %7.2, 4H:6 | %-1.3) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+5.2 | 1A: %+32.7]
+2. 🔹 <b>PHE</b> (Hisse Senedi) | <b>%1.67</b> | Puan: 101 (1H:66 | %1.7, 2H:14 | %4.6, 3H:16 | %8.0, 4H:5 | %1.1) 🌊 [Flow: 1H: %+20.4 | 1A: %+78.7]
+3. 🔹 <b>PBR</b> (Değişken) | <b>%0.68</b> | Puan: 177 (1H:131 | %0.7, 2H:5 | %5.7, 3H:34 | %4.0, 4H:7 | %-1.1) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+1.6 | 1A: %+33.2]
+4. 🔹 <b>GZM</b> (Serbest) | <b>%1.16</b> | Puan: 381 (1H:158 | %1.2, 2H:62 | %0.8, 3H:97 | %1.7, 4H:64 | %5.7) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+14.8 | 1A: %+218.3]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+5. 🔹 <b>ICH</b> (Değişken) | <b>%1.46</b> | Puan: 418 (1H:220 | %1.5, 2H:136 | %-0.0, 3H:40 | %3.3, 4H:22 | %1.2) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+28.4 | 1A: %+69.2]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+6. 🔹 <b>BSM</b> (Serbest) | <b>%0.94</b> | Puan: 432 (1H:126 | %0.9, 2H:99 | %1.2, 3H:154 | %1.3, 4H:53 | %3.1) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+9.6 | 1A: %+55.4]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+7. 🔹 <b>BBS</b> (Serbest) | <b>%0.77</b> | Puan: 631 (1H:222 | %0.8, 2H:61 | %0.9, 3H:279 | %0.8, 4H:69 | %1.0) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+12.8 | 1A: %+24.6]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+8. 🔹 <b>IYB</b> (Değişken) | <b>%1.34</b> | Puan: 737 (1H:205 | %1.3, 2H:457 | %-0.8, 3H:60 | %2.5, 4H:15 | %2.0) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+13.6 | 1A: %-15.0]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.17)</i>
+9. 🔹 <b>MCU</b> (Serbest) | <b>%0.71</b> | Puan: 752 (1H:58 | %0.7, 2H:41 | %3.8, 3H:274 | %1.0, 4H:379 | %-4.3) 🌊 [Flow: 1H: %-26.6 | 1A: %-30.0]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.26)</i>
+10. 🔹 <b>TRJ</b> (Borçlanma Araçları) | <b>%0.87</b> | Puan: 804 (1H:237 | %0.9, 2H:143 | %0.5, 3H:311 | %0.7, 4H:113 | %2.8) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+32.0 | 1A: %+74.7]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+11. 🔹 <b>OVD</b> (Fon Sepeti) | <b>%1.42</b> | Puan: 813 (1H:15 | %1.4, 2H:13 | %5.9, 3H:116 | %1.7, 4H:669 | %-8.1) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+0.3 | 1A: %+6.1]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+12. 🔹 <b>FSU</b> (Fon Sepeti) | <b>%2.45</b> | Puan: 815 (1H:112 | %2.5, 2H:580 | %-2.1, 3H:82 | %1.9, 4H:41 | %4.0) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-3.8 | 1A: %-1.1]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.31)</i>
+13. 🔹 <b>HVK</b> (Borçlanma Araçları) | <b>%0.65</b> | Puan: 816 (1H:265 | %0.7, 2H:89 | %0.7, 3H:342 | %0.6, 4H:120 | %1.0) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-1.1 | 1A: %+0.6]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+14. 🔹 <b>KPF</b> (Serbest) | <b>%0.93</b> | Puan: 820 (1H:484 | %0.9, 2H:33 | %1.2, 3H:181 | %1.5, 4H:122 | %-0.1) 🌊 [Flow: 1H: %-1.8 | 1A: %-0.4]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+15. 🔹 <b>HGM</b> (Hisse Senedi) | <b>%2.01</b> | Puan: 887 (1H:22 | %2.0, 2H:775 | %-1.4, 3H:38 | %4.0, 4H:52 | %3.8) 🌊 [Flow: 1H: %+13.1 | 1A: %+21.4]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+16. 🔹 <b>OSD</b> (Borçlanma Araçları) | <b>%0.64</b> | Puan: 908 (1H:287 | %0.6, 2H:94 | %0.7, 3H:385 | %0.6, 4H:142 | %0.9) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-1.1 | 1A: %-0.8]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+17. 🔹 <b>DFD</b> (Serbest) | <b>%1.80</b> | Puan: 914 (1H:45 | %1.8, 2H:55 | %2.0, 3H:54 | %2.7, 4H:760 | %-4.2) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-0.1 | 1A: %-2.9]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.03)</i>
+18. 🔹 <b>EKF</b> (Katılım) | <b>%0.61</b> | Puan: 935 (1H:315 | %0.6, 2H:97 | %0.7, 3H:370 | %0.6, 4H:153 | %1.0) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-4.0 | 1A: %-4.7]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.03)</i>
+19. 🔹 <b>TBV</b> (Borçlanma Araçları) | <b>%0.62</b> | Puan: 944 (1H:285 | %0.6, 2H:114 | %0.6, 3H:388 | %0.6, 4H:157 | %0.9) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-1.1 | 1A: %+5.3]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+20. 🔹 <b>YHZ</b> (Hisse Senedi) | <b>%5.37</b> | Puan: 946 (1H:665 | %5.4, 2H:6 | %0.4, 3H:257 | %1.1, 4H:18 | %6.7) 🌊 [Flow: 1H: %+0.3 | 1A: %+2.1]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Karma Puan Sıralamasında Liderlerin Gerisinde Kaldı</i>
+21. 🔹 <b>GZE</b> (Serbest) | <b>%1.68</b> | Puan: 950 (1H:19 | %1.7, 2H:29 | %3.6, 3H:36 | %3.6, 4H:866 | %-8.7) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-3.5 | 1A: %-5.5]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.04)</i>
+22. 🔹 <b>MD2</b> (Değişken) | <b>%1.63</b> | Puan: 951 (1H:228 | %1.6, 2H:544 | %-1.8, 3H:96 | %1.7, 4H:83 | %3.6) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-0.7 | 1A: %-15.4]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.21)</i>
+23. 🔹 <b>GBZ</b> (Fon Sepeti) | <b>%3.23</b> | Puan: 952 (1H:34 | %3.2, 2H:26 | %1.7, 3H:73 | %2.3, 4H:819 | %-2.8) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %+0.2 | 1A: %-3.7]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.02)</i>
+24. 🔹 <b>NJR</b> (Borçlanma Araçları) | <b>%0.72</b> | Puan: 956 (1H:296 | %0.7, 2H:158 | %0.5, 3H:358 | %0.6, 4H:144 | %1.2) ⚡ [Stopaj Hesaplanmış Getiri] 🌊 [Flow: 1H: %-0.4 | 1A: %-3.2]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.04)</i>
+25. 🔹 <b>DOH</b> (Serbest) | <b>%3.17</b> | Puan: 966 (1H:55 | %3.2, 2H:794 | %-4.2, 3H:19 | %6.3, 4H:98 | %9.5) 🌊 [Flow: 1H: %+7.1 | 1A: %-5.9]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Girişi Negatif/Nötr (FlowRatio: -0.09)</i>
+
+🔥 <b>YAKIN TAKİP (Sıcak Para) & MODEL PORTFÖY AKIŞI</b>
+<i>Son 1 Haftada En Çok Para Girişi Olanlar (PPF/Repo Hariç)</i>
+▪️ TLY (Serbest) [🌟 PORTFÖYDE] | Puan: 48 ➡️ 1H Flow: +5.8 Milyar ₺
+▪️ PHE (Hisse Senedi) [🌟 PORTFÖYDE] | Puan: 101 ➡️ 1H Flow: +5.8 Milyar ₺
+▪️ KZL (Katılım) | Puan: 1887 ➡️ 1H Flow: +864.1 Milyon ₺
+   ㄴ ❌ Model Portföye Alınmama Nedeni: <i>Karma Puan Sıralamasında Çok Geride Kaldı (Puan: 1887)</i>
+▪️ VPS (Serbest) | Puan: 1876 ➡️ 1H Flow: +681.2 Milyon ₺
+   ㄴ ❌ Model Portföye Alınmama Nedeni: <i>Karma Puan Sıralamasında Çok Geride Kaldı (Puan: 1876)</i>
+▪️ KHA (Hisse Senedi) | Puan: 1418 ➡️ 1H Flow: +218.1 Milyon ₺
+   ㄴ ❌ Model Portföye Alınmama Nedeni: <i>Karma Puan Sıralamasında Çok Geride Kaldı (Puan: 1418)</i>
+▪️ PBR (Değişken) [🌟 PORTFÖYDE] | Puan: 177 ➡️ 1H Flow: +198.6 Milyon ₺
+▪️ YHK (Hisse Senedi) | Puan: 2324 ➡️ 1H Flow: +176.3 Milyon ₺
+   ㄴ ❌ Model Portföye Alınmama Nedeni: <i>Karma Puan Sıralamasında Çok Geride Kaldı (Puan: 2324)</i>
+▪️ GMA (Değişken) | Puan: 2426 ➡️ 1H Flow: +172.9 Milyon ₺
+   ㄴ ❌ Model Portföye Alınmama Nedeni: <i>Karma Puan Sıralamasında Çok Geride Kaldı (Puan: 2426)</i>
+▪️ ZCK (Katılım) | Puan: 2382 ➡️ 1H Flow: +142.9 Milyon ₺
+   ㄴ ❌ Model Portföye Alınmama Nedeni: <i>Karma Puan Sıralamasında Çok Geride Kaldı (Puan: 2382)</i>
+▪️ BSM (Serbest) | Puan: 432 ➡️ 1H Flow: +117.8 Milyon ₺
+   ㄴ ❌ Model Portföye Alınmama Nedeni: <i>Karma Puan Sıralamasında Çok Geride Kaldı (Puan: 432)</i>
+
+💼 <b>MODEL PORTFÖY (3'LÜ SEPET) DETAYLI ANALİZİ</b>
+🛡 <b>MAKRO TREND FİLTRESİ:</b> Tüm ana varlıklarda SAT görünümü hakim. Savunma (PPF/Borçlanma Araçları) pozisyonu önerilir.
+
+
+🔹 <b>Lider Fon:</b> TLY ⚡ Stopaj Hesaplanmış Getiri | 🎯 Kategori: Serbest
+🏆 İzole Puan: <b>48</b> (1H: 23 | %2.1, 2H: 4 | %6.8, 3H: 15 | %7.2, 4H: 6 | %-1.3)
+📈 Orta/Uzun Vade Getiri: 1A: %14.80 | 3A: %47.92 | 6A: %1.21 | 1Y: %12.22
+   ㄴ ▪️ Haftalık Mevduat (%1.0) Kıyası: %+1.15 Net Fark (🟢 Yendi)
+   ㄴ ▪️ Aylık Mevduat (%4.0) Kıyası: %+10.80 Net Fark (🟢 Yendi)
+🖥 Sermaye Akışı (Son 1 Aylık Oran): %+0.2 | 🟡 Nötr
+🌊 Para Çıkış/Giriş: 1H: %+5.2 | 2H: %+6.1 | 3H: %+8.4 | 4H: %+13.0
+▪️ Risk/Getiri & Isınma: Sharpe: 5.69 (Muazzam Verim) 🔥 | Beta: 2.96 (Agresif) | Z-Skor: 1.69 🟡(Isınıyor)
+▪️ Max Düşüş (1 Ay): %-1.67 🟢 (Düşük Risk)
+▪️ Aksiyon Planı: ️ Kademeli alım için uygun bölge.
+
+
+
+🔹 <b>Lider Fon:</b> PHE | 🎯 Kategori: Hisse Senedi
+🏆 İzole Puan: <b>101</b> (1H: 66 | %1.7, 2H: 14 | %4.6, 3H: 16 | %8.0, 4H: 5 | %1.1)
+📈 Orta/Uzun Vade Getiri: 1A: %15.38 | 3A: %70.36 | 6A: %1.27 | 1Y: %1.71
+   ㄴ ▪️ Haftalık Mevduat (%1.0) Kıyası: %+0.67 Net Fark (🟢 Yendi)
+   ㄴ ▪️ Aylık Mevduat (%4.0) Kıyası: %+11.38 Net Fark (🟢 Yendi)
+🖥 Sermaye Akışı (Son 1 Aylık Oran): %+0.4 | 🟡 Nötr
+🌊 Para Çıkış/Giriş: 1H: %+20.4 | 2H: %+19.6 | 3H: %+40.8 | 4H: %-2.2
+▪️ Risk/Getiri & Isınma: Sharpe: 1.35 (İyi Verim) 🔸 | Beta: 3.00 (Agresif) | Z-Skor: 1.56 🟡(Isınıyor)
+▪️ Max Düşüş (1 Ay): %-1.09 🟢 (Düşük Risk)
+▪️ Aksiyon Planı: ️ Kademeli alım için uygun bölge.
+
+
+
+🔹 <b>Lider Fon:</b> PBR ⚡ Stopaj Hesaplanmış Getiri | 🎯 Kategori: Değişken
+🏆 İzole Puan: <b>177</b> (1H: 131 | %0.7, 2H: 5 | %5.7, 3H: 34 | %4.0, 4H: 7 | %-1.1)
+📈 Orta/Uzun Vade Getiri: 1A: %9.23 | 3A: %42.50 | 6A: %73.66 | 1Y: %1.03
+   ㄴ ▪️ Haftalık Mevduat (%1.0) Kıyası: %-0.32 Net Fark (🔴 Yenildi)
+   ㄴ ▪️ Aylık Mevduat (%4.0) Kıyası: %+5.23 Net Fark (🟢 Yendi)
+🖥 Sermaye Akışı (Son 1 Aylık Oran): %+0.2 | 🟡 Nötr
+🌊 Para Çıkış/Giriş: 1H: %+1.6 | 2H: %+11.9 | 3H: %+37.1 | 4H: %-17.4
+▪️ Risk/Getiri & Isınma: Sharpe: 1.98 (İyi Verim) 🔸 | Beta: 1.85 (Agresif) | Z-Skor: 1.42 🟢(Soğuk)
+▪️ Max Düşüş (1 Ay): %-0.18 🟢 (Düşük Risk)
+▪️ Aksiyon Planı: ️ Kademeli alım için uygun bölge.
+
+
+
+⚖️ <b>MODEL PORTFÖY ÖNERİSİ (1 AYLIK PURE KELLY)</b>
+📡 <b>Market Sentiment:</b> VIX 17.48  | Radar: 🔵 Sakin | 🟢 Açgözlü (Alım İştahı)
+1. <b>PHE</b> (%35.5) <i>[🌟 Puan: 101]</i>
+2. <b>TLY</b> (%34.8) <i>[🌟 Puan: 48]</i>
+3. <b>PBR</b> (%29.7) <i>[🌟 Puan: 177]</i>
+
+📖 <b>Neden Sadece 3 Fon?</b> Modern portföy teorisinde (ve Kelly Kriteri optimizasyonunda) piyasayı yenmenin ideali konsantre bir risk yönetimidir (3-4 fon). 1-2 fon aşırı risk yaratırken, 5 ve üzeri fon aşırı çeşitlendirme ('diworsification') yaparak getiriyi törpüleyip sıradan bir endeks getirisine hapseder. PUMA Motoru, maksimum momentumu yakalamak için sermayeyi elit hedeflere odaklar.
+
+<i>Bu sepet; Lider Fon (Momentum) + Fırsat Adayları (Organik Büyüme) + Akümülasyon (Dipten Dönüş) şeklinde çeşitlendirilerek %100'e tamamlanmıştır.</i>
+
+───────────────
+📖 <b>NOT:</b> Terimlerin anlamları (Kelly, Sharpe, Sığ Tahta vb.) ve hesaplama eşikleri mesajın altında gönderilen <b>"Fintables_Sistem_Rehberi.txt"</b> belgesinde detaylıca anlatılmıştır.
+
+<code>📎 Analiz Kimliği: #2026-04-18-0005</code>
+

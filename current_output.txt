@@ -1,0 +1,108 @@
+💾 Önbellekten güncel TEFAS verisi yükleniyor (Bugün zaten çekilmiş)...
+💾 Önbellekten güncel TEFAS verisi yükleniyor (Bugün zaten çekilmiş)...
+💾 Önbellekten güncel TEFAS verisi yükleniyor (Bugün zaten çekilmiş)...
+💾 Önbellekten güncel TEFAS verisi yükleniyor (Bugün zaten çekilmiş)...
+💾 Önbellekten güncel TEFAS verisi yükleniyor (Bugün zaten çekilmiş)...
+💾 Önbellekten güncel TEFAS verisi yükleniyor (Bugün zaten çekilmiş)...
+💾 Önbellekten güncel TEFAS verisi yükleniyor (Bugün zaten çekilmiş)...
+📅 <b>Fon Analiz Raporu - 2026-03-15</b>
+
+🤖 <b>Yatırım Koçu:</b> <i>Sana yüklediğim dosyaları ve piyasanın nabzını bir Kıdemli Portföy Yöneticisi gözüyle analiz ettim. Sadece rakamları değil, paranın kalitesini, riskin ısısını ve senin aksiyon planını konuşacağız.</i>
+
+🏆 <b>1H, 2H, 3H VE 1A KARMA SIRALAMA</b>
+<i>Puan = 1H+2H+3H+1A Sıra Toplamı (Düşük Puan = Momentum Gücü)</i>
+
+1. 🔹 <b>AES</b> (Fon Sepeti) | <b>%8.20</b> | Puan: 36 (1H:6, 2H:14, 3H:14, 1A:2) ⚡ [Stopaj Hesaplanmış Getiri]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Giriş İvmesi Yetersiz (FlowRatio: 0.51)</i>
+2. 🔹 <b>GMI</b> (Serbest) | <b>%4.03</b> | Puan: 74 (1H:55, 2H:6, 3H:3, 1A:10) ⚡ [Stopaj Hesaplanmış Getiri]
+3. 🔹 <b>TGE</b> (Fon Sepeti) | <b>%4.70</b> | Puan: 87 (1H:32, 2H:23, 3H:27, 1A:5) ⚡ [Stopaj Hesaplanmış Getiri]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Giriş İvmesi Yetersiz (FlowRatio: 0.07)</i>
+4. 🔹 <b>PHE</b> (Hisse Senedi) | <b>%3.55</b> | Puan: 115 (1H:83, 2H:26, 3H:2, 1A:4)
+5. 🔹 <b>DMG</b> (Fon Sepeti) | <b>%3.35</b> | Puan: 122 (1H:102, 2H:4, 3H:4, 1A:12) ⚡ [Stopaj Hesaplanmış Getiri]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Giriş İvmesi Yetersiz (FlowRatio: -0.09)</i>
+6. 🔹 <b>FPG</b> (Serbest) | <b>%3.21</b> | Puan: 149 (1H:123, 2H:8, 3H:7, 1A:11) ⚡ [Stopaj Hesaplanmış Getiri]
+7. 🔹 <b>GUM</b> (Fon Sepeti) | <b>%3.28</b> | Puan: 149 (1H:109, 2H:11, 3H:13, 1A:16) ⚡ [Stopaj Hesaplanmış Getiri]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Giriş İvmesi Yetersiz (FlowRatio: -0.06)</i>
+8. 🔹 <b>TLY</b> (Serbest) | <b>%3.24</b> | Puan: 161 (1H:115, 2H:28, 3H:15, 1A:3) ⚡ [Stopaj Hesaplanmış Getiri]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Giriş İvmesi Yetersiz (FlowRatio: 0.13)</i>
+9. 🔹 <b>YZG</b> (Fon Sepeti) | <b>%3.04</b> | Puan: 170 (1H:140, 2H:5, 3H:6, 1A:19) ⚡ [Stopaj Hesaplanmış Getiri]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Giriş İvmesi Yetersiz (FlowRatio: -0.07)</i>
+10. 🔹 <b>GTZ</b> (Fon Sepeti) | <b>%2.93</b> | Puan: 184 (1H:154, 2H:7, 3H:8, 1A:15) ⚡ [Stopaj Hesaplanmış Getiri]
+   ㄴ ❌ <i>Model Portföye Alınmama Nedeni: Para Giriş İvmesi Yetersiz (FlowRatio: -0.07)</i>
+
+💼 <b>MODEL PORTFÖY (3'LÜ SEPET) DETAYLI ANALİZİ</b>
+🛡 <b>MAKRO TREND FİLTRESİ:</b> Tüm ana varlıklarda SAT görünümü hakim. Savunma (PPF/Borçlanma Araçları) pozisyonu önerilir.
+
+
+🔹 <b>Seçim:</b> PHE (15.03.2026 Verisi) | 🎯 Dayanak: Hisse Senedi (Hisse Senedi) Onaylı Taktik Seçim (Hisse Senedi)
+🔱 MTF Heikin Puanı: (Hesaplanamadı)
+🖥 Sermaye Akışı (Flow): %+0.8 | 🟡 Nötr
+🥇 Getiri Sırası (Genel): Veri Yok
+🥇 Getiri Sırası (Kendi Türü): Veri Yok
+📈 Getiri Oranları: Veri Yok
+🌊 Para Çıkış/Giriş: 1G: %+6.15 | 5G: %+33.07
+   ㄴ ▪️ Haftalık Mevduat (%1.0) Kıyası: %+2.55 Net Fark (🟢 Yendi)
+▪️ Risk/Getiri Verimi: Sharpe: 1.43 (İyi Verim) 🔸 | Beta: 3.00 (Agresif)
+▪️ Max Düşüş (1 Ay): %-1.09 🟢 (Düşük Risk)
+▪️ Makro Uyum (1 Ay): %34.9 Korelasyon (BİST100 vs PHE) 🔴 (Zayıf/Zıt Uyum)
+▪️ Fiyat Isınması: Z-Skor 1.19 | 🟢 Normal/Soğuk
+▪️ Aksiyon Planı: ️ Kademeli alım için uygun bölge.
+
+
+🔹 <b>Seçim:</b> GMI (15.03.2026 Verisi) ⚡ Stopaj Hesaplanmış Getiri | 🎯 Dayanak: Serbest (Serbest) Onaylı Taktik Seçim (Serbest)
+🔱 MTF Heikin Puanı: (Hesaplanamadı)
+🖥 Sermaye Akışı (Flow): %-0.1 | 🟡 Nötr
+🥇 Getiri Sırası (Genel): Veri Yok
+🥇 Getiri Sırası (Kendi Türü): Veri Yok
+📈 Getiri Oranları: Veri Yok
+🌊 Para Çıkış/Giriş: 1G: %-1.26 | 5G: %-2.31
+   ㄴ ▪️ Haftalık Mevduat (%1.0) Kıyası: %+3.03 Net Fark (🟢 Yendi)
+▪️ Risk/Getiri Verimi: Sharpe: 2.55 (Güçlü Verim) 🟢 | Beta: 2.05 (Agresif)
+▪️ Max Düşüş (1 Ay): %-15.21 🔴 (Yüksek Risk)
+▪️ Makro Uyum (1 Ay): %-5.4 Korelasyon (BİST100 vs GMI) 🔴 (Zayıf/Zıt Uyum)
+▪️ 💸 Vergi Notu: Bu fonun kârından ort. %17.5 stopaj kesintisi hesaba katılmıştır.
+▪️ Fiyat Isınması: Z-Skor 1.96 | 🟡 Isınıyor
+▪️ Aksiyon Planı: ️ ⚠️ (Zayıf Giriş: Kademeli Al)
+
+
+🔹 <b>Seçim:</b> FPG (15.03.2026 Verisi) ⚡ Stopaj Hesaplanmış Getiri | 🎯 Dayanak: Serbest (Serbest) Onaylı Taktik Seçim (Serbest)
+🔱 MTF Heikin Puanı: (Hesaplanamadı)
+🖥 Sermaye Akışı (Flow): %-0.0 | 🟡 Nötr
+🥇 Getiri Sırası (Genel): Veri Yok
+🥇 Getiri Sırası (Kendi Türü): Veri Yok
+📈 Getiri Oranları: Veri Yok
+🌊 Para Çıkış/Giriş: 1G: %-0.10 | 5G: %-1.22
+   ㄴ ▪️ Haftalık Mevduat (%1.0) Kıyası: %+2.21 Net Fark (🟢 Yendi)
+▪️ Risk/Getiri Verimi: Sharpe: 2.08 (Güçlü Verim) 🟢 | Beta: 1.99 (Agresif)
+▪️ Max Düşüş (1 Ay): %-17.03 🔴 (Yüksek Risk)
+▪️ Makro Uyum (1 Ay): %-7.8 Korelasyon (BİST100 vs FPG) 🔴 (Zayıf/Zıt Uyum)
+▪️ 💸 Vergi Notu: Bu fonun kârından ort. %17.5 stopaj kesintisi hesaba katılmıştır.
+▪️ Fiyat Isınması: Z-Skor 1.82 | 🟡 Isınıyor
+▪️ Aksiyon Planı: ️ ⚠️ (Zayıf Giriş: Kademeli Al)
+
+⚖️ <b>MODEL PORTFÖY ÖNERİSİ (3'LÜ SEPET)</b>
+⚠️ <b>VIX Scaler Aktif:</b> Riskli varlıklar %30 azaltıldı (Nakit/Altın ağırlığı artırıldı).
+
+📡 <b>Market Sentiment:</b> VIX 27.19  | Radar: 🔵 Sakin | 🟡 Nötr / Kâr Satışı (%30 Nakit)
+1. <b>PHE</b> (%13.5)
+2. <b>GMI</b> (%31.5)
+3. <b>FPG</b> (%25.0)
+4. 🛡️ <b>NAKİT / ZARARSIZ (PPF/ALTIN)</b> (%30.0)
+
+<i>Bu sepet; Lider Fon (Momentum) + Fırsat Adayları (Organik Büyüme) + Akümülasyon (Dipten Dönüş) şeklinde çeşitlendirilerek %100'e tamamlanmıştır.</i>
+
+🔥 <b>YAKIN TAKİP (Sıcak Para) & MODEL PORTFÖY AKIŞI</b>
+<i>Son 1 Haftada En Çok Para Girişi Olanlar (PPF Hariç)</i>
+▪️ <b>PIP</b> (Serbest) ➡️ 1H: +15.6 Milyar ₺ (1G: +17.2 Milyar ₺)
+▪️ <b>YIK</b> (Serbest) ➡️ 1H: +9.0 Milyar ₺ (1G: +4.2 Milyar ₺)
+▪️ <b>TLY</b> (Serbest) ➡️ 1H: +6.8 Milyar ₺ (1G: +1.9 Milyar ₺)
+▪️ <b>PSE</b> (Serbest) ➡️ 1H: +4.7 Milyar ₺ (1G: +419.6 Milyon ₺)
+▪️ SEPET <b>PHE</b> (Hisse Senedi) ➡️ 1H: +4.0 Milyar ₺ (1G: +929.2 Milyon ₺)
+▪️ SEPET <b>FPG</b> (Serbest) ➡️ 1H: -16.8 Milyon ₺ (1G: -1.4 Milyon ₺)
+▪️ SEPET <b>GMI</b> (Serbest) ➡️ 1H: -21.2 Milyon ₺ (1G: -11.5 Milyon ₺)
+
+───────────────
+📖 <b>NOT:</b> Terimlerin anlamları (Kelly, Sharpe, Sığ Tahta vb.) ve hesaplama eşikleri mesajın altında gönderilen <b>"Fintables_Sistem_Rehberi.txt"</b> belgesinde detaylıca anlatılmıştır.
+
+<code>📎 Analiz Kimliği: #2026-03-15-0143</code>
+

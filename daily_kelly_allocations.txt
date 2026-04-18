@@ -1,0 +1,232 @@
+🚀 TEFAS GERÇEK GÜNLÜK KELLY AĞIRLIKLARI RAPORU
+
+Simülasyon Takvimi: 2026-02-11 -> 2026-03-13
+
+
+--- 🗓 TARİH: 2026-02-11 ---
+   [Çarpan           10.0] -> Ağırlıklar: MT6(%20.0), BSE(%9.7), FR1(%20.1), BHH(%9.7), HUS(%20.2), PKZ(%20.3) | Günlük Kâr: %5.29
+   [Çarpan           30.0] -> Ağırlıklar: MT6(%20.0), BSE(%9.7), FR1(%20.1), BHH(%9.7), HUS(%20.2), PKZ(%20.3) | Günlük Kâr: %5.29
+   [Çarpan           50.0] -> Ağırlıklar: MT6(%20.0), BSE(%9.7), FR1(%20.1), BHH(%9.7), HUS(%20.2), PKZ(%20.3) | Günlük Kâr: %5.29
+   [Çarpan           75.0] -> Ağırlıklar: MT6(%20.0), BSE(%9.7), FR1(%20.1), BHH(%9.7), HUS(%20.2), PKZ(%20.3) | Günlük Kâr: %5.29
+   [Çarpan          100.0] -> Ağırlıklar: MT6(%20.0), BSE(%9.7), FR1(%20.1), BHH(%9.7), HUS(%20.2), PKZ(%20.3) | Günlük Kâr: %5.29
+   [Çarpan          150.0] -> Ağırlıklar: MT6(%20.0), BSE(%9.7), FR1(%20.1), BHH(%9.7), HUS(%20.2), PKZ(%20.3) | Günlük Kâr: %5.29
+   [Çarpan            inf] -> Ağırlıklar: TLV(%16.5), BRR(%16.6), KSY(%16.7), OPZ(%16.6), VMV(%16.8), HVK(%16.7) | Günlük Kâr: %0.10
+   [Çarpan   150.0_True_B] -> Ağırlıklar: MT6(%16.8), BSE(%16.7), FR1(%16.7), BHH(%16.0), HUS(%17.1), PKZ(%16.8) | Günlük Kâr: %6.44
+
+--- 🗓 TARİH: 2026-02-12 ---
+   [Çarpan           10.0] -> Ağırlıklar: BSE(%8.8), MT6(%18.1), PKZ(%18.5), GMC(%18.2), MJG(%18.2), YZG(%18.2) | Günlük Kâr: %-0.61
+   [Çarpan           30.0] -> Ağırlıklar: BSE(%8.8), MT6(%18.1), PKZ(%18.5), GMC(%18.2), MJG(%18.2), YZG(%18.2) | Günlük Kâr: %-0.61
+   [Çarpan           50.0] -> Ağırlıklar: BSE(%8.8), MT6(%18.1), PKZ(%18.5), GMC(%18.2), MJG(%18.2), YZG(%18.2) | Günlük Kâr: %-0.61
+   [Çarpan           75.0] -> Ağırlıklar: BSE(%8.8), MT6(%18.1), PKZ(%18.5), GMC(%18.2), MJG(%18.2), YZG(%18.2) | Günlük Kâr: %-0.61
+   [Çarpan          100.0] -> Ağırlıklar: BSE(%8.8), MT6(%18.1), PKZ(%18.5), GMC(%18.2), MJG(%18.2), YZG(%18.2) | Günlük Kâr: %-0.61
+   [Çarpan          150.0] -> Ağırlıklar: BSE(%8.8), MT6(%18.1), PKZ(%18.5), GMC(%18.2), MJG(%18.2), YZG(%18.2) | Günlük Kâr: %-0.61
+   [Çarpan            inf] -> Ağırlıklar: ITR(%16.6), LRT(%17.1), BRR(%16.5), KSY(%16.9), OPZ(%16.6), BBF(%16.4) | Günlük Kâr: %0.25
+   [Çarpan   150.0_True_B] -> Ağırlıklar: BSE(%16.7), MT6(%16.9), PKZ(%16.9), GMC(%16.5), MJG(%16.4), YZG(%16.6) | Günlük Kâr: %1.22
+
+--- 🗓 TARİH: 2026-02-13 ---
+   [Çarpan           10.0] -> Ağırlıklar: BSE(%13.1), MP4(%9.3), MT6(%19.2), BI5(%19.6), OHI(%19.4), PKZ(%19.5) | Günlük Kâr: %4.59
+   [Çarpan           30.0] -> Ağırlıklar: BSE(%13.1), MP4(%9.3), MT6(%19.2), BI5(%19.6), OHI(%19.4), PKZ(%19.5) | Günlük Kâr: %4.59
+   [Çarpan           50.0] -> Ağırlıklar: BSE(%13.1), MP4(%9.3), MT6(%19.2), BI5(%19.6), OHI(%19.4), PKZ(%19.5) | Günlük Kâr: %4.59
+   [Çarpan           75.0] -> Ağırlıklar: BSE(%13.1), MP4(%9.3), MT6(%19.2), BI5(%19.6), OHI(%19.4), PKZ(%19.5) | Günlük Kâr: %4.59
+   [Çarpan          100.0] -> Ağırlıklar: BSE(%13.1), MP4(%9.3), MT6(%19.2), BI5(%19.6), OHI(%19.4), PKZ(%19.5) | Günlük Kâr: %4.59
+   [Çarpan          150.0] -> Ağırlıklar: BSE(%13.1), MP4(%9.3), MT6(%19.2), BI5(%19.6), OHI(%19.4), PKZ(%19.5) | Günlük Kâr: %4.59
+   [Çarpan            inf] -> Ağırlıklar: ITL(%16.7), LRT(%17.1), OPZ(%16.5), VMV(%16.5), TPE(%16.7), DEF(%16.5) | Günlük Kâr: %0.23
+   [Çarpan   150.0_True_B] -> Ağırlıklar: BSE(%16.7), MP4(%16.2), MT6(%16.8), BI5(%16.8), OHI(%16.7), PKZ(%16.8) | Günlük Kâr: %4.28
+
+--- 🗓 TARİH: 2026-02-16 ---
+   [Çarpan           10.0] -> Ağırlıklar: PBY(%17.3), BSE(%18.4), OHI(%18.7), PYD(%18.5), DEI(%8.9), IEZ(%18.2) | Günlük Kâr: %0.70
+   [Çarpan           30.0] -> Ağırlıklar: PBY(%17.3), BSE(%18.4), OHI(%18.7), PYD(%18.5), DEI(%8.9), IEZ(%18.2) | Günlük Kâr: %0.70
+   [Çarpan           50.0] -> Ağırlıklar: PBY(%17.3), BSE(%18.4), OHI(%18.7), PYD(%18.5), DEI(%8.9), IEZ(%18.2) | Günlük Kâr: %0.70
+   [Çarpan           75.0] -> Ağırlıklar: PBY(%17.3), BSE(%18.4), OHI(%18.7), PYD(%18.5), DEI(%8.9), IEZ(%18.2) | Günlük Kâr: %0.70
+   [Çarpan          100.0] -> Ağırlıklar: PBY(%17.3), BSE(%18.4), OHI(%18.7), PYD(%18.5), DEI(%8.9), IEZ(%18.2) | Günlük Kâr: %0.70
+   [Çarpan          150.0] -> Ağırlıklar: PBY(%17.3), BSE(%18.4), OHI(%18.7), PYD(%18.5), DEI(%8.9), IEZ(%18.2) | Günlük Kâr: %0.70
+   [Çarpan            inf] -> Ağırlıklar: ITL(%16.7), KSY(%16.8), AHU(%16.7), BVB(%16.5), TPE(%16.5), HVK(%16.8) | Günlük Kâr: %0.08
+   [Çarpan   150.0_True_B] -> Ağırlıklar: PBY(%17.1), BSE(%18.6), OHI(%18.6), PYD(%18.3), DEI(%9.0), IEZ(%18.3) | Günlük Kâr: %0.68
+
+--- 🗓 TARİH: 2026-02-17 ---
+   [Çarpan           10.0] -> Ağırlıklar: PBY(%19.9), OHI(%20.2), DEI(%9.7), PMH(%9.7), PHN(%20.3), TRN(%20.2) | Günlük Kâr: %-4.95
+   [Çarpan           30.0] -> Ağırlıklar: PBY(%19.9), OHI(%20.2), DEI(%9.7), PMH(%9.7), PHN(%20.3), TRN(%20.2) | Günlük Kâr: %-4.95
+   [Çarpan           50.0] -> Ağırlıklar: PBY(%19.9), OHI(%20.2), DEI(%9.7), PMH(%9.7), PHN(%20.3), TRN(%20.2) | Günlük Kâr: %-4.95
+   [Çarpan           75.0] -> Ağırlıklar: PBY(%19.9), OHI(%20.2), DEI(%9.7), PMH(%9.7), PHN(%20.3), TRN(%20.2) | Günlük Kâr: %-4.95
+   [Çarpan          100.0] -> Ağırlıklar: PBY(%19.9), OHI(%20.2), DEI(%9.7), PMH(%9.7), PHN(%20.3), TRN(%20.2) | Günlük Kâr: %-4.95
+   [Çarpan          150.0] -> Ağırlıklar: PBY(%19.9), OHI(%20.2), DEI(%9.7), PMH(%9.7), PHN(%20.3), TRN(%20.2) | Günlük Kâr: %-4.95
+   [Çarpan            inf] -> Ağırlıklar: BSM(%17.0), ITL(%16.7), BBF(%16.5), KSY(%16.7), HPT(%16.5), GYK(%16.6) | Günlük Kâr: %0.10
+   [Çarpan   150.0_True_B] -> Ağırlıklar: PBY(%17.6), OHI(%18.9), DEI(%9.2), PMH(%17.5), PHN(%18.2), TRN(%18.7) | Günlük Kâr: %-6.24
+
+--- 🗓 TARİH: 2026-02-18 ---
+   [Çarpan           10.0] -> Ağırlıklar: UZY(%18.2), PBY(%18.2), PMH(%8.8), OHI(%18.3), BSE(%18.3), PYI(%18.4) | Günlük Kâr: %-5.19
+   [Çarpan           30.0] -> Ağırlıklar: UZY(%18.2), PBY(%18.2), PMH(%8.8), OHI(%18.3), BSE(%18.3), PYI(%18.4) | Günlük Kâr: %-5.19
+   [Çarpan           50.0] -> Ağırlıklar: UZY(%18.2), PBY(%18.2), PMH(%8.8), OHI(%18.3), BSE(%18.3), PYI(%18.4) | Günlük Kâr: %-5.19
+   [Çarpan           75.0] -> Ağırlıklar: UZY(%18.2), PBY(%18.2), PMH(%8.8), OHI(%18.3), BSE(%18.3), PYI(%18.4) | Günlük Kâr: %-5.19
+   [Çarpan          100.0] -> Ağırlıklar: UZY(%18.2), PBY(%18.2), PMH(%8.8), OHI(%18.3), BSE(%18.3), PYI(%18.4) | Günlük Kâr: %-5.19
+   [Çarpan          150.0] -> Ağırlıklar: UZY(%18.2), PBY(%18.2), PMH(%8.8), OHI(%18.3), BSE(%18.3), PYI(%18.4) | Günlük Kâr: %-5.19
+   [Çarpan            inf] -> Ağırlıklar: BSM(%16.6), ITL(%16.8), BRR(%16.5), BBF(%16.6), HPT(%16.6), GYK(%16.9) | Günlük Kâr: %0.02
+   [Çarpan   150.0_True_B] -> Ağırlıklar: UZY(%16.7), PBY(%16.0), PMH(%16.0), OHI(%17.0), BSE(%17.1), PYI(%17.1) | Günlük Kâr: %-6.66
+
+--- 🗓 TARİH: 2026-02-19 ---
+   [Çarpan           10.0] -> Ağırlıklar: UZY(%18.3), PBY(%18.4), PCS(%8.8), BLA(%18.2), THV(%18.2), TGV(%18.2) | Günlük Kâr: %-3.64
+   [Çarpan           30.0] -> Ağırlıklar: UZY(%18.3), PBY(%18.4), PCS(%8.8), BLA(%18.2), THV(%18.2), TGV(%18.2) | Günlük Kâr: %-3.64
+   [Çarpan           50.0] -> Ağırlıklar: UZY(%18.3), PBY(%18.4), PCS(%8.8), BLA(%18.2), THV(%18.2), TGV(%18.2) | Günlük Kâr: %-3.64
+   [Çarpan           75.0] -> Ağırlıklar: UZY(%18.3), PBY(%18.4), PCS(%8.8), BLA(%18.2), THV(%18.2), TGV(%18.2) | Günlük Kâr: %-3.64
+   [Çarpan          100.0] -> Ağırlıklar: UZY(%18.3), PBY(%18.4), PCS(%8.8), BLA(%18.2), THV(%18.2), TGV(%18.2) | Günlük Kâr: %-3.64
+   [Çarpan          150.0] -> Ağırlıklar: UZY(%18.3), PBY(%18.4), PCS(%8.8), BLA(%18.2), THV(%18.2), TGV(%18.2) | Günlük Kâr: %-3.64
+   [Çarpan            inf] -> Ağırlıklar: DFI(%16.7), KEO(%16.7), BIS(%16.6), HPT(%16.6), TGT(%16.7), TSI(%16.6) | Günlük Kâr: %0.26
+   [Çarpan   150.0_True_B] -> Ağırlıklar: UZY(%17.0), PBY(%16.4), PCS(%16.6), BLA(%16.8), THV(%16.6), TGV(%16.6) | Günlük Kâr: %-1.62
+
+--- 🗓 TARİH: 2026-02-20 ---
+   [Çarpan           10.0] -> Ağırlıklar: UZY(%17.0), PBY(%17.1), PCS(%15.5), PYI(%17.2), BLA(%16.5), THV(%16.5) | Günlük Kâr: %-3.50
+   [Çarpan           30.0] -> Ağırlıklar: UZY(%17.0), PBY(%17.1), PCS(%15.5), PYI(%17.2), BLA(%16.5), THV(%16.5) | Günlük Kâr: %-3.50
+   [Çarpan           50.0] -> Ağırlıklar: UZY(%17.0), PBY(%17.1), PCS(%15.5), PYI(%17.2), BLA(%16.5), THV(%16.5) | Günlük Kâr: %-3.50
+   [Çarpan           75.0] -> Ağırlıklar: UZY(%17.0), PBY(%17.1), PCS(%15.5), PYI(%17.2), BLA(%16.5), THV(%16.5) | Günlük Kâr: %-3.50
+   [Çarpan          100.0] -> Ağırlıklar: UZY(%17.0), PBY(%17.1), PCS(%15.5), PYI(%17.2), BLA(%16.5), THV(%16.5) | Günlük Kâr: %-3.50
+   [Çarpan          150.0] -> Ağırlıklar: UZY(%17.0), PBY(%17.1), PCS(%15.5), PYI(%17.2), BLA(%16.5), THV(%16.5) | Günlük Kâr: %-3.50
+   [Çarpan            inf] -> Ağırlıklar: FNE(%16.9), DFI(%17.0), DPI(%16.7), AGC(%16.4), TZP(%16.5), ZTF(%16.5) | Günlük Kâr: %0.90
+   [Çarpan   150.0_True_B] -> Ağırlıklar: UZY(%17.0), PBY(%16.3), PCS(%16.5), PYI(%17.3), BLA(%16.6), THV(%16.4) | Günlük Kâr: %-3.50
+
+--- 🗓 TARİH: 2026-02-23 ---
+   [Çarpan           10.0] -> Ağırlıklar: UZY(%16.7), PCS(%15.8), PYI(%16.9), RSZ(%16.9), MGD(%16.7), PGE(%16.9) | Günlük Kâr: %0.56
+   [Çarpan           30.0] -> Ağırlıklar: UZY(%16.7), PCS(%15.8), PYI(%16.9), RSZ(%16.9), MGD(%16.7), PGE(%16.9) | Günlük Kâr: %0.56
+   [Çarpan           50.0] -> Ağırlıklar: UZY(%16.7), PCS(%15.8), PYI(%16.9), RSZ(%16.9), MGD(%16.7), PGE(%16.9) | Günlük Kâr: %0.56
+   [Çarpan           75.0] -> Ağırlıklar: UZY(%16.7), PCS(%15.8), PYI(%16.9), RSZ(%16.9), MGD(%16.7), PGE(%16.9) | Günlük Kâr: %0.56
+   [Çarpan          100.0] -> Ağırlıklar: UZY(%16.7), PCS(%15.8), PYI(%16.9), RSZ(%16.9), MGD(%16.7), PGE(%16.9) | Günlük Kâr: %0.56
+   [Çarpan          150.0] -> Ağırlıklar: UZY(%16.7), PCS(%15.8), PYI(%16.9), RSZ(%16.9), MGD(%16.7), PGE(%16.9) | Günlük Kâr: %0.56
+   [Çarpan            inf] -> Ağırlıklar: DFI(%17.4), DVS(%16.5), KSK(%16.5), DPI(%16.6), DTP(%16.4), NHV(%16.6) | Günlük Kâr: %0.11
+   [Çarpan   150.0_True_B] -> Ağırlıklar: UZY(%16.7), PCS(%16.1), PYI(%16.9), RSZ(%16.9), MGD(%16.6), PGE(%16.9) | Günlük Kâr: %0.55
+
+--- 🗓 TARİH: 2026-02-24 ---
+   [Çarpan           10.0] -> Ağırlıklar: SKZ(%17.6), GMC(%16.5), FMG(%16.6), GUK(%16.5), GTZ(%16.4), YZG(%16.4) | Günlük Kâr: %3.86
+   [Çarpan           30.0] -> Ağırlıklar: SKZ(%17.6), GMC(%16.5), FMG(%16.6), GUK(%16.5), GTZ(%16.4), YZG(%16.4) | Günlük Kâr: %3.86
+   [Çarpan           50.0] -> Ağırlıklar: SKZ(%17.6), GMC(%16.5), FMG(%16.6), GUK(%16.5), GTZ(%16.4), YZG(%16.4) | Günlük Kâr: %3.86
+   [Çarpan           75.0] -> Ağırlıklar: SKZ(%17.6), GMC(%16.5), FMG(%16.6), GUK(%16.5), GTZ(%16.4), YZG(%16.4) | Günlük Kâr: %3.86
+   [Çarpan          100.0] -> Ağırlıklar: SKZ(%17.6), GMC(%16.5), FMG(%16.6), GUK(%16.5), GTZ(%16.4), YZG(%16.4) | Günlük Kâr: %3.86
+   [Çarpan          150.0] -> Ağırlıklar: SKZ(%17.6), GMC(%16.5), FMG(%16.6), GUK(%16.5), GTZ(%16.4), YZG(%16.4) | Günlük Kâr: %3.86
+   [Çarpan            inf] -> Ağırlıklar: DFI(%16.8), TFU(%16.6), KSK(%16.5), ZFH(%16.5), DPI(%16.5), IRV(%17.2) | Günlük Kâr: %0.01
+   [Çarpan   150.0_True_B] -> Ağırlıklar: SKZ(%17.0), GMC(%16.5), FMG(%16.6), GUK(%16.6), GTZ(%16.6), YZG(%16.6) | Günlük Kâr: %3.85
+
+--- 🗓 TARİH: 2026-02-25 ---
+   [Çarpan           10.0] -> Ağırlıklar: SKZ(%18.6), PCS(%18.0), PDC(%8.9), PKZ(%18.6), CBD(%18.1), GMI(%17.6) | Günlük Kâr: %3.63
+   [Çarpan           30.0] -> Ağırlıklar: SKZ(%18.6), PCS(%18.0), PDC(%8.9), PKZ(%18.6), CBD(%18.1), GMI(%17.6) | Günlük Kâr: %3.63
+   [Çarpan           50.0] -> Ağırlıklar: SKZ(%18.6), PCS(%18.0), PDC(%8.9), PKZ(%18.6), CBD(%18.1), GMI(%17.6) | Günlük Kâr: %3.63
+   [Çarpan           75.0] -> Ağırlıklar: SKZ(%18.6), PCS(%18.0), PDC(%8.9), PKZ(%18.6), CBD(%18.1), GMI(%17.6) | Günlük Kâr: %3.63
+   [Çarpan          100.0] -> Ağırlıklar: SKZ(%18.6), PCS(%18.0), PDC(%8.9), PKZ(%18.6), CBD(%18.1), GMI(%17.6) | Günlük Kâr: %3.63
+   [Çarpan          150.0] -> Ağırlıklar: SKZ(%18.6), PCS(%18.0), PDC(%8.9), PKZ(%18.6), CBD(%18.1), GMI(%17.6) | Günlük Kâr: %3.63
+   [Çarpan            inf] -> Ağırlıklar: BSM(%16.8), TFU(%16.6), KSK(%16.6), SFA(%17.0), ZFH(%16.5), TNI(%16.5) | Günlük Kâr: %0.15
+   [Çarpan   150.0_True_B] -> Ağırlıklar: SKZ(%17.3), PCS(%16.5), PDC(%16.0), PKZ(%17.3), CBD(%16.5), GMI(%16.5) | Günlük Kâr: %3.65
+
+--- 🗓 TARİH: 2026-02-26 ---
+   [Çarpan           10.0] -> Ağırlıklar: SKZ(%16.9), EHS(%16.8), PKZ(%16.8), CBD(%16.6), DHI(%16.6), GMI(%16.3) | Günlük Kâr: %4.47
+   [Çarpan           30.0] -> Ağırlıklar: SKZ(%16.9), EHS(%16.8), PKZ(%16.8), CBD(%16.6), DHI(%16.6), GMI(%16.3) | Günlük Kâr: %4.47
+   [Çarpan           50.0] -> Ağırlıklar: SKZ(%16.9), EHS(%16.8), PKZ(%16.8), CBD(%16.6), DHI(%16.6), GMI(%16.3) | Günlük Kâr: %4.47
+   [Çarpan           75.0] -> Ağırlıklar: SKZ(%16.9), EHS(%16.8), PKZ(%16.8), CBD(%16.6), DHI(%16.6), GMI(%16.3) | Günlük Kâr: %4.47
+   [Çarpan          100.0] -> Ağırlıklar: SKZ(%16.9), EHS(%16.8), PKZ(%16.8), CBD(%16.6), DHI(%16.6), GMI(%16.3) | Günlük Kâr: %4.47
+   [Çarpan          150.0] -> Ağırlıklar: SKZ(%16.9), EHS(%16.8), PKZ(%16.8), CBD(%16.6), DHI(%16.6), GMI(%16.3) | Günlük Kâr: %4.47
+   [Çarpan            inf] -> Ağırlıklar: BSM(%17.2), TFU(%16.6), LRT(%16.6), ZFH(%16.5), IDF(%16.6), TCF(%16.5) | Günlük Kâr: %0.18
+   [Çarpan   150.0_True_B] -> Ağırlıklar: SKZ(%17.1), EHS(%17.0), PKZ(%17.0), CBD(%16.4), DHI(%16.4), GMI(%16.1) | Günlük Kâr: %4.45
+
+--- 🗓 TARİH: 2026-02-27 ---
+   [Çarpan           10.0] -> Ağırlıklar: SKZ(%18.3), PKZ(%18.3), TRN(%8.8), EHS(%18.2), POF(%18.2), MT8(%18.2) | Günlük Kâr: %-7.90
+   [Çarpan           30.0] -> Ağırlıklar: SKZ(%18.3), PKZ(%18.3), TRN(%8.8), EHS(%18.2), POF(%18.2), MT8(%18.2) | Günlük Kâr: %-7.90
+   [Çarpan           50.0] -> Ağırlıklar: SKZ(%18.3), PKZ(%18.3), TRN(%8.8), EHS(%18.2), POF(%18.2), MT8(%18.2) | Günlük Kâr: %-7.90
+   [Çarpan           75.0] -> Ağırlıklar: SKZ(%18.3), PKZ(%18.3), TRN(%8.8), EHS(%18.2), POF(%18.2), MT8(%18.2) | Günlük Kâr: %-7.90
+   [Çarpan          100.0] -> Ağırlıklar: SKZ(%18.3), PKZ(%18.3), TRN(%8.8), EHS(%18.2), POF(%18.2), MT8(%18.2) | Günlük Kâr: %-7.90
+   [Çarpan          150.0] -> Ağırlıklar: SKZ(%18.3), PKZ(%18.3), TRN(%8.8), EHS(%18.2), POF(%18.2), MT8(%18.2) | Günlük Kâr: %-7.90
+   [Çarpan            inf] -> Ağırlıklar: BSM(%16.7), IDF(%16.6), KSY(%16.8), TNI(%16.6), NIS(%16.7), IBG(%16.5) | Günlük Kâr: %0.07
+   [Çarpan   150.0_True_B] -> Ağırlıklar: SKZ(%17.0), PKZ(%16.9), TRN(%16.6), EHS(%16.8), POF(%16.4), MT8(%16.4) | Günlük Kâr: %-7.30
+
+--- 🗓 TARİH: 2026-03-02 ---
+   [Çarpan           10.0] -> Ağırlıklar: PKZ(%20.2), EHS(%20.2), LTS(%20.3), POI(%9.7), FS3(%9.7), ZR3(%19.8) | Günlük Kâr: %2.49
+   [Çarpan           30.0] -> Ağırlıklar: PKZ(%20.2), EHS(%20.2), LTS(%20.3), POI(%9.7), FS3(%9.7), ZR3(%19.8) | Günlük Kâr: %2.49
+   [Çarpan           50.0] -> Ağırlıklar: PKZ(%20.2), EHS(%20.2), LTS(%20.3), POI(%9.7), FS3(%9.7), ZR3(%19.8) | Günlük Kâr: %2.49
+   [Çarpan           75.0] -> Ağırlıklar: PKZ(%20.2), EHS(%20.2), LTS(%20.3), POI(%9.7), FS3(%9.7), ZR3(%19.8) | Günlük Kâr: %2.49
+   [Çarpan          100.0] -> Ağırlıklar: PKZ(%20.2), EHS(%20.2), LTS(%20.3), POI(%9.7), FS3(%9.7), ZR3(%19.8) | Günlük Kâr: %2.49
+   [Çarpan          150.0] -> Ağırlıklar: PKZ(%20.2), EHS(%20.2), LTS(%20.3), POI(%9.7), FS3(%9.7), ZR3(%19.8) | Günlük Kâr: %2.49
+   [Çarpan            inf] -> Ağırlıklar: IV8(%16.7), TFU(%16.6), KSY(%16.7), KTN(%16.5), OUB(%17.2), SPN(%16.3) | Günlük Kâr: %0.41
+   [Çarpan   150.0_True_B] -> Ağırlıklar: PKZ(%16.9), EHS(%16.8), LTS(%16.5), POI(%16.3), FS3(%16.5), ZR3(%16.9) | Günlük Kâr: %2.32
+
+--- 🗓 TARİH: 2026-03-03 ---
+   [Çarpan           10.0] -> Ağırlıklar: DHP(%9.7), PDG(%20.3), ZR3(%19.9), FS2(%9.7), MGD(%20.3), BIK(%20.1) | Günlük Kâr: %3.91
+   [Çarpan           30.0] -> Ağırlıklar: DHP(%9.7), PDG(%20.3), ZR3(%19.9), FS2(%9.7), MGD(%20.3), BIK(%20.1) | Günlük Kâr: %3.91
+   [Çarpan           50.0] -> Ağırlıklar: DHP(%9.7), PDG(%20.3), ZR3(%19.9), FS2(%9.7), MGD(%20.3), BIK(%20.1) | Günlük Kâr: %3.91
+   [Çarpan           75.0] -> Ağırlıklar: DHP(%9.7), PDG(%20.3), ZR3(%19.9), FS2(%9.7), MGD(%20.3), BIK(%20.1) | Günlük Kâr: %3.91
+   [Çarpan          100.0] -> Ağırlıklar: DHP(%9.7), PDG(%20.3), ZR3(%19.9), FS2(%9.7), MGD(%20.3), BIK(%20.1) | Günlük Kâr: %3.91
+   [Çarpan          150.0] -> Ağırlıklar: DHP(%9.8), PDG(%20.5), ZR3(%20.1), FS2(%9.8), MGD(%19.5), BIK(%20.3) | Günlük Kâr: %3.98
+   [Çarpan            inf] -> Ağırlıklar: SMP(%16.7), IV8(%16.6), IFV(%16.5), TFU(%16.7), RSF(%16.7), NMG(%16.7) | Günlük Kâr: %0.07
+   [Çarpan   150.0_True_B] -> Ağırlıklar: DHP(%16.8), PDG(%17.5), ZR3(%17.4), FS2(%14.3), MGD(%16.5), BIK(%17.4) | Günlük Kâr: %3.48
+
+--- 🗓 TARİH: 2026-03-04 ---
+   [Çarpan           10.0] -> Ağırlıklar: PBH(%9.9), PCS(%20.4), BIA(%19.7), PKH(%19.6), HTZ(%20.6), FS2(%9.9) | Günlük Kâr: %-5.05
+   [Çarpan           30.0] -> Ağırlıklar: PBH(%9.9), PCS(%20.4), BIA(%19.7), PKH(%19.6), HTZ(%20.6), FS2(%9.9) | Günlük Kâr: %-5.05
+   [Çarpan           50.0] -> Ağırlıklar: PBH(%9.9), PCS(%20.4), BIA(%19.7), PKH(%19.6), HTZ(%20.6), FS2(%9.9) | Günlük Kâr: %-5.05
+   [Çarpan           75.0] -> Ağırlıklar: PBH(%9.9), PCS(%20.4), BIA(%19.7), PKH(%19.6), HTZ(%20.6), FS2(%9.9) | Günlük Kâr: %-5.05
+   [Çarpan          100.0] -> Ağırlıklar: PBH(%9.9), PCS(%20.4), BIA(%19.7), PKH(%19.6), HTZ(%20.6), FS2(%9.9) | Günlük Kâr: %-5.05
+   [Çarpan          150.0] -> Ağırlıklar: PBH(%9.9), PCS(%20.4), BIA(%19.7), PKH(%19.6), HTZ(%20.6), FS2(%9.9) | Günlük Kâr: %-5.05
+   [Çarpan            inf] -> Ağırlıklar: NVT(%16.5), DFI(%17.3), SMP(%16.7), IAT(%16.4), IV8(%16.5), BKO(%16.6) | Günlük Kâr: %0.15
+   [Çarpan   150.0_True_B] -> Ağırlıklar: PBH(%16.3), PCS(%17.0), BIA(%17.0), PKH(%17.6), HTZ(%17.1), FS2(%15.0) | Günlük Kâr: %-5.25
+
+--- 🗓 TARİH: 2026-03-05 ---
+   [Çarpan           10.0] -> Ağırlıklar: FS2(%8.9), PDG(%18.7), HTZ(%18.6), PKH(%17.7), RE8(%17.6), GCD(%18.5) | Günlük Kâr: %-4.02
+   [Çarpan           30.0] -> Ağırlıklar: FS2(%8.9), PDG(%18.7), HTZ(%18.6), PKH(%17.7), RE8(%17.6), GCD(%18.5) | Günlük Kâr: %-4.02
+   [Çarpan           50.0] -> Ağırlıklar: FS2(%8.9), PDG(%18.7), HTZ(%18.6), PKH(%17.7), RE8(%17.6), GCD(%18.5) | Günlük Kâr: %-4.02
+   [Çarpan           75.0] -> Ağırlıklar: FS2(%8.9), PDG(%18.7), HTZ(%18.6), PKH(%17.7), RE8(%17.6), GCD(%18.5) | Günlük Kâr: %-4.02
+   [Çarpan          100.0] -> Ağırlıklar: FS2(%8.9), PDG(%18.7), HTZ(%18.6), PKH(%17.7), RE8(%17.6), GCD(%18.5) | Günlük Kâr: %-4.02
+   [Çarpan          150.0] -> Ağırlıklar: FS2(%8.9), PDG(%18.7), HTZ(%18.6), PKH(%17.7), RE8(%17.6), GCD(%18.5) | Günlük Kâr: %-4.02
+   [Çarpan            inf] -> Ağırlıklar: SMP(%16.8), OPD(%16.5), TCI(%16.8), IAT(%16.5), IV8(%16.7), HDJ(%16.7) | Günlük Kâr: %0.29
+   [Çarpan   150.0_True_B] -> Ağırlıklar: FS2(%14.7), PDG(%17.4), HTZ(%16.6), PKH(%17.1), RE8(%17.1), GCD(%17.1) | Günlük Kâr: %-3.78
+
+--- 🗓 TARİH: 2026-03-06 ---
+   [Çarpan           10.0] -> Ağırlıklar: BSE(%18.3), PDC(%8.8), PCS(%18.1), BBO(%18.3), DNK(%18.0), PDG(%18.6) | Günlük Kâr: %3.59
+   [Çarpan           30.0] -> Ağırlıklar: BSE(%18.3), PDC(%8.8), PCS(%18.1), BBO(%18.3), DNK(%18.0), PDG(%18.6) | Günlük Kâr: %3.59
+   [Çarpan           50.0] -> Ağırlıklar: BSE(%18.3), PDC(%8.8), PCS(%18.1), BBO(%18.3), DNK(%18.0), PDG(%18.6) | Günlük Kâr: %3.59
+   [Çarpan           75.0] -> Ağırlıklar: BSE(%18.3), PDC(%8.8), PCS(%18.1), BBO(%18.3), DNK(%18.0), PDG(%18.6) | Günlük Kâr: %3.59
+   [Çarpan          100.0] -> Ağırlıklar: BSE(%18.3), PDC(%8.8), PCS(%18.1), BBO(%18.3), DNK(%18.0), PDG(%18.6) | Günlük Kâr: %3.59
+   [Çarpan          150.0] -> Ağırlıklar: BSE(%18.3), PDC(%8.8), PCS(%18.1), BBO(%18.3), DNK(%18.0), PDG(%18.6) | Günlük Kâr: %3.59
+   [Çarpan            inf] -> Ağırlıklar: SMP(%16.8), ZP3(%16.7), HDJ(%16.5), RSF(%16.9), NMG(%16.7), TGZ(%16.4) | Günlük Kâr: %0.13
+   [Çarpan   150.0_True_B] -> Ağırlıklar: BSE(%17.1), PDC(%16.0), PCS(%16.3), BBO(%16.9), DNK(%16.6), PDG(%17.1) | Günlük Kâr: %4.07
+
+--- 🗓 TARİH: 2026-03-09 ---
+   [Çarpan           10.0] -> Ağırlıklar: PKZ(%18.5), BBO(%18.4), IHY(%18.2), DNK(%17.9), BSE(%18.2), FS2(%8.8) | Günlük Kâr: %1.16
+   [Çarpan           30.0] -> Ağırlıklar: PKZ(%18.5), BBO(%18.4), IHY(%18.2), DNK(%17.9), BSE(%18.2), FS2(%8.8) | Günlük Kâr: %1.16
+   [Çarpan           50.0] -> Ağırlıklar: PKZ(%18.5), BBO(%18.4), IHY(%18.2), DNK(%17.9), BSE(%18.2), FS2(%8.8) | Günlük Kâr: %1.16
+   [Çarpan           75.0] -> Ağırlıklar: PKZ(%18.5), BBO(%18.4), IHY(%18.2), DNK(%17.9), BSE(%18.2), FS2(%8.8) | Günlük Kâr: %1.16
+   [Çarpan          100.0] -> Ağırlıklar: PKZ(%18.5), BBO(%18.4), IHY(%18.2), DNK(%17.9), BSE(%18.2), FS2(%8.8) | Günlük Kâr: %1.16
+   [Çarpan          150.0] -> Ağırlıklar: PKZ(%18.5), BBO(%18.4), IHY(%18.2), DNK(%17.9), BSE(%18.2), FS2(%8.8) | Günlük Kâr: %1.16
+   [Çarpan            inf] -> Ağırlıklar: NJY(%16.7), OPD(%16.7), TFE(%16.6), P1A(%16.6), LKT(%16.6), ITL(%17.0) | Günlük Kâr: %0.14
+   [Çarpan   150.0_True_B] -> Ağırlıklar: PKZ(%17.2), BBO(%17.2), IHY(%17.0), DNK(%16.8), BSE(%17.3), FS2(%14.5) | Günlük Kâr: %1.23
+
+--- 🗓 TARİH: 2026-03-10 ---
+   [Çarpan           10.0] -> Ağırlıklar: PKZ(%18.4), BBO(%18.4), BSE(%18.1), IHY(%18.1), DNK(%18.1), FSM(%8.8) | Günlük Kâr: %-2.42
+   [Çarpan           30.0] -> Ağırlıklar: PKZ(%18.4), BBO(%18.4), BSE(%18.1), IHY(%18.1), DNK(%18.1), FSM(%8.8) | Günlük Kâr: %-2.42
+   [Çarpan           50.0] -> Ağırlıklar: PKZ(%18.4), BBO(%18.4), BSE(%18.1), IHY(%18.1), DNK(%18.1), FSM(%8.8) | Günlük Kâr: %-2.42
+   [Çarpan           75.0] -> Ağırlıklar: PKZ(%18.4), BBO(%18.4), BSE(%18.1), IHY(%18.1), DNK(%18.1), FSM(%8.8) | Günlük Kâr: %-2.42
+   [Çarpan          100.0] -> Ağırlıklar: PKZ(%18.4), BBO(%18.4), BSE(%18.1), IHY(%18.1), DNK(%18.1), FSM(%8.8) | Günlük Kâr: %-2.42
+   [Çarpan          150.0] -> Ağırlıklar: PKZ(%18.4), BBO(%18.4), BSE(%18.1), IHY(%18.1), DNK(%18.1), FSM(%8.8) | Günlük Kâr: %-2.42
+   [Çarpan            inf] -> Ağırlıklar: TFE(%16.6), LKT(%16.5), ITL(%16.8), SMP(%16.7), LRT(%16.9), KVR(%16.5) | Günlük Kâr: %0.09
+   [Çarpan   150.0_True_B] -> Ağırlıklar: PKZ(%16.9), BBO(%16.8), BSE(%16.8), IHY(%16.5), DNK(%16.4), FSM(%16.6) | Günlük Kâr: %-2.39
+
+--- 🗓 TARİH: 2026-03-11 ---
+   [Çarpan           10.0] -> Ağırlıklar: FSM(%10.9), SNY(%10.9), PKZ(%22.7), MT7(%22.6), GLM(%10.9), BSN(%22.1) | Günlük Kâr: %-0.22
+   [Çarpan           30.0] -> Ağırlıklar: FSM(%10.9), SNY(%10.9), PKZ(%22.7), MT7(%22.6), GLM(%10.9), BSN(%22.1) | Günlük Kâr: %-0.22
+   [Çarpan           50.0] -> Ağırlıklar: FSM(%10.9), SNY(%10.9), PKZ(%22.7), MT7(%22.6), GLM(%10.9), BSN(%22.1) | Günlük Kâr: %-0.22
+   [Çarpan           75.0] -> Ağırlıklar: FSM(%10.9), SNY(%10.9), PKZ(%22.7), MT7(%22.6), GLM(%10.9), BSN(%22.1) | Günlük Kâr: %-0.22
+   [Çarpan          100.0] -> Ağırlıklar: FSM(%10.9), SNY(%10.9), PKZ(%22.7), MT7(%22.6), GLM(%10.9), BSN(%22.1) | Günlük Kâr: %-0.22
+   [Çarpan          150.0] -> Ağırlıklar: FSM(%10.9), SNY(%10.9), PKZ(%22.7), MT7(%22.6), GLM(%10.9), BSN(%22.1) | Günlük Kâr: %-0.22
+   [Çarpan            inf] -> Ağırlıklar: LKT(%16.4), ITL(%16.9), SMP(%16.5), LRT(%16.9), NBO(%16.7), IMH(%16.6) | Günlük Kâr: %0.14
+   [Çarpan   150.0_True_B] -> Ağırlıklar: FSM(%16.6), SNY(%16.5), PKZ(%16.9), MT7(%16.8), GLM(%16.6), BSN(%16.7) | Günlük Kâr: %-1.16
+
+--- 🗓 TARİH: 2026-03-12 ---
+   [Çarpan           10.0] -> Ağırlıklar: PBH(%19.5), DHV(%20.1), HKM(%9.8), HGJ(%20.4), THH(%9.8), YLZ(%20.5) | Günlük Kâr: %0.00
+   [Çarpan           30.0] -> Ağırlıklar: PBH(%19.5), DHV(%20.1), HKM(%9.8), HGJ(%20.4), THH(%9.8), YLZ(%20.5) | Günlük Kâr: %0.00
+   [Çarpan           50.0] -> Ağırlıklar: PBH(%19.5), DHV(%20.1), HKM(%9.8), HGJ(%20.4), THH(%9.8), YLZ(%20.5) | Günlük Kâr: %0.00
+   [Çarpan           75.0] -> Ağırlıklar: PBH(%19.5), DHV(%20.1), HKM(%9.8), HGJ(%20.4), THH(%9.8), YLZ(%20.5) | Günlük Kâr: %0.00
+   [Çarpan          100.0] -> Ağırlıklar: PBH(%19.5), DHV(%20.1), HKM(%9.8), HGJ(%20.4), THH(%9.8), YLZ(%20.5) | Günlük Kâr: %0.00
+   [Çarpan          150.0] -> Ağırlıklar: PBH(%19.5), DHV(%20.1), HKM(%9.8), HGJ(%20.4), THH(%9.8), YLZ(%20.5) | Günlük Kâr: %0.00
+   [Çarpan            inf] -> Ağırlıklar: OLE(%16.7), TRJ(%16.7), LKT(%16.6), IKV(%16.6), PYB(%16.6), ITL(%16.8) | Günlük Kâr: %0.00
+   [Çarpan   150.0_True_B] -> Ağırlıklar: PBH(%16.4), DHV(%16.7), HKM(%16.9), HGJ(%16.9), THH(%16.0), YLZ(%17.0) | Günlük Kâr: %0.00
+Bölen: 10.0            | % -4.77         | 95,233 TL
+Bölen: 30.0            | % -4.77         | 95,233 TL
+Bölen: 50.0            | % -4.77         | 95,233 TL
+Bölen: 75.0            | % -4.77         | 95,233 TL
+Bölen: 100.0           | % -4.77         | 95,233 TL
+Bölen: 150.0           | % -4.70         | 95,296 TL
+Bölen: inf             | % 3.93          | 103,932 TL
+Bölen: 150.0_True_B    | % -3.37         | 96,632 TL

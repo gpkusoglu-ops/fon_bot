@@ -1,0 +1,169 @@
+//@version=5
+indicator("TV Ratings Dashboard (Osilatör Çoğunluğu + HTF HA)", overlay=true)
+
+// ============================================
+// 0. OPTİMİZASYON GİRDİLERİ (INPUTS)
+// ============================================
+grp_osc = "Osilatör Aşırı Alım/Satım Eşikleri"
+rsi_os   = input.int(30, title="RSI Aşırı Satım (Alt)", group=grp_osc)
+rsi_ob   = input.int(70, title="RSI Aşırı Alım (Üst)", group=grp_osc)
+stoch_os = input.int(20, title="Stoch Aşırı Satım (Alt)", group=grp_osc)
+stoch_ob = input.int(80, title="Stoch Aşırı Alım (Üst)", group=grp_osc)
+cci_os   = input.int(-100, title="CCI Aşırı Satım (Alt)", group=grp_osc)
+cci_ob   = input.int(100, title="CCI Aşırı Alım (Üst)", group=grp_osc)
+adx_lvl  = input.int(25, title="ADX Trend Sınırı", group=grp_osc)
+wr_os    = input.int(-80, title="Will %R Aşırı Satım (Alt)", group=grp_osc)
+wr_ob    = input.int(-20, title="Will %R Aşırı Alım (Üst)", group=grp_osc)
+
+grp_len = "Osilatör Periyotları (Uzunluk)"
+rsi_len  = input.int(14, title="RSI Periyodu", group=grp_len)
+stoch_len= input.int(14, title="Stoch %K Periyodu", group=grp_len)
+stoch_d_len = input.int(3, title="Stoch %D Periyodu", group=grp_len)
+cci_len  = input.int(20, title="CCI Periyodu", group=grp_len)
+adx_len  = input.int(14, title="ADX Periyodu", group=grp_len)
+ao_short = input.int(5, title="AO Kısa Periyot", group=grp_len)
+ao_long  = input.int(34, title="AO Uzun Periyot", group=grp_len)
+mom_len  = input.int(10, title="Momentum Periyodu", group=grp_len)
+macd_fast= input.int(12, title="MACD Hızlı (Fast) Periyot", group=grp_len)
+macd_slow= input.int(26, title="MACD Yavaş (Slow) Periyot", group=grp_len)
+macd_sig = input.int(9, title="MACD Sinyal Periyodu", group=grp_len)
+wr_len   = input.int(14, title="Williams %R Periyodu", group=grp_len)
+bbp_len  = input.int(13, title="Bull Bear Power EMA Periyodu", group=grp_len)
+
+// ============================================
+// 1. OSCILLATOR HESAPLAMALARI
+// ============================================
+rsi = ta.rsi(close, rsi_len)
+stoch_k = ta.stoch(close, high, low, stoch_len)
+stoch_d = ta.sma(stoch_k, stoch_d_len)
+cci = ta.cci(close, cci_len)
+[diplus, diminus, adx] = ta.dmi(adx_len, adx_len)
+ao = ta.sma(hl2, ao_short) - ta.sma(hl2, ao_long)
+mom = close - close[mom_len]
+[macdLine, signalLine, _] = ta.macd(close, macd_fast, macd_slow, macd_sig)
+wr = ta.wpr(wr_len)
+ema_bbp = ta.ema(close, bbp_len)
+bbp = (high - ema_bbp) + (low - ema_bbp)
+
+rsi_b = rsi < rsi_os and rsi > rsi[1]
+rsi_s = rsi > rsi_ob and rsi < rsi[1]
+stoch_b = stoch_k < stoch_os and stoch_k > stoch_d
+stoch_s = stoch_k > stoch_ob and stoch_k < stoch_d
+cci_b = cci < cci_os
+cci_s = cci > cci_ob
+adx_b = adx > adx_lvl and diplus > diminus
+adx_s = adx > adx_lvl and diminus > diplus
+ao_b = ao > 0
+ao_s = ao < 0
+mom_b = mom > 0
+mom_s = mom < 0
+macd_b = macdLine > signalLine
+macd_s = macdLine < signalLine
+wr_b = wr < wr_os
+wr_s = wr > wr_ob
+bbp_b = bbp > 0
+bbp_s = bbp < 0
+
+osc_buy = (rsi_b?1:0) + (stoch_b?1:0) + (cci_b?1:0) + (adx_b?1:0) + (ao_b?1:0) + (mom_b?1:0) + (macd_b?1:0) + (wr_b?1:0) + (bbp_b?1:0)
+osc_sell = (rsi_s?1:0) + (stoch_s?1:0) + (cci_s?1:0) + (adx_s?1:0) + (ao_s?1:0) + (mom_s?1:0) + (macd_s?1:0) + (wr_s?1:0) + (bbp_s?1:0)
+
+// ============================================
+// 2. AGGREGATE DERECE (Hangi taraf üstünse o)
+// ============================================
+rating = 0.0
+// KURAL: Kimin oyu çoksa o kazanır, eşitlerse Nötr.
+if osc_buy > osc_sell
+    rating := 1.0
+else if osc_sell > osc_buy
+    rating := -1.0
+else
+    rating := 0.0
+
+// ============================================
+// 3. HTF HEIKIN ASHI ONAYI
+// ============================================
+get_htf() =>
+    m = timeframe.multiplier
+    if timeframe.isintraday
+        if m == 1
+            "5"
+        else if m == 5
+            "15"
+        else if m == 15
+            "30"
+        else if m == 30
+            "45"
+        else if m == 45
+            "60"
+        else if m == 60
+            "120"
+        else if m == 120
+            "240"
+        else if m == 240
+            "1D"
+        else
+            if m < 5
+                "5"
+            else if m < 15
+                "15"
+            else if m < 30
+                "30"
+            else if m < 45
+                "45"
+            else if m < 60
+                "60"
+            else if m < 120
+                "120"
+            else if m < 240
+                "240"
+            else
+                "1D"
+    else
+        "1W"
+
+htf = get_htf()
+[htf_o, htf_c] = request.security(ticker.heikinashi(syminfo.tickerid), htf, [open, close])
+htf_ha_color = htf_c > htf_o ? 1 : htf_c < htf_o ? -1 : 0
+
+if rating > 0 and htf_ha_color != 1
+    rating := 0.0 
+if rating < 0 and htf_ha_color != -1
+    rating := 0.0 
+
+// ============================================
+// 4. EKRAN RENGİ
+// ============================================
+bg_color = rating == 1.0 ? color.new(color.green, 90) : rating == -1.0 ? color.new(color.red, 90) : na
+bgcolor(bg_color, title="Sinyal Arka Planı")
+
+// ============================================
+// 5. DASHBOARD (TABLE)
+// ============================================
+var table dash = table.new(position.top_right, 3, 11, bgcolor=color.new(color.black, 40), border_width=1, border_color=color.gray)
+
+get_sig(b, s) => b ? "BUY" : s ? "SELL" : "NEUTRAL"
+get_col(b, s) => b ? color.green : s ? color.red : color.gray
+
+if barstate.islast
+    // Headers
+    table.cell(dash, 0, 0, "Osilatör", text_color=color.white, bgcolor=color.new(color.blue, 50), text_size=size.small)
+    table.cell(dash, 1, 0, "Değer", text_color=color.white, bgcolor=color.new(color.blue, 50), text_size=size.small)
+    table.cell(dash, 2, 0, "Sinyal", text_color=color.white, bgcolor=color.new(color.blue, 50), text_size=size.small)
+    
+    // --- OSİLATÖRLER ---
+    osc_names = array.from("RSI", "Stoch %K", "CCI", "ADX", "AW Osc", "Momentum", "MACD", "Will %R", "Bull Bear")
+    osc_vals = array.from(rsi, stoch_k, cci, adx, ao, mom, macdLine, wr, bbp)
+    osc_b = array.from(rsi_b, stoch_b, cci_b, adx_b, ao_b, mom_b, macd_b, wr_b, bbp_b)
+    osc_s = array.from(rsi_s, stoch_s, cci_s, adx_s, ao_s, mom_s, macd_s, wr_s, bbp_s)
+    
+    for i = 0 to 8
+        table.cell(dash, 0, i + 1, array.get(osc_names, i), text_color=color.white, text_size=size.small)
+        table.cell(dash, 1, i + 1, str.tostring(array.get(osc_vals, i), "#.##"), text_color=color.white, text_size=size.small)
+        table.cell(dash, 2, i + 1, get_sig(array.get(osc_b, i), array.get(osc_s, i)), text_color=color.white, bgcolor=get_col(array.get(osc_b, i), array.get(osc_s, i)), text_size=size.small)
+        
+    // SUMMARY
+    table.merge_cells(dash, 0, 10, 1, 10)
+    table.cell(dash, 0, 10, "GENEL DURUM:", text_color=color.white, bgcolor=color.new(color.orange, 50), text_size=size.small)
+    overall_str = rating == 1.0 ? "BUY" : rating == -1.0 ? "SELL" : "NEUTRAL"
+    overall_col = rating == 1.0 ? color.green : rating == -1.0 ? color.red : color.gray
+    table.cell(dash, 2, 10, overall_str, text_color=color.white, bgcolor=overall_col, text_size=size.small)

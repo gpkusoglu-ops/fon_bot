@@ -1,0 +1,40 @@
+=== Emtia Sepeti / Maden (38 Adet ETF) ===
+────────────────────────────────────────
+▪️ BCD    | Getiri: %2.72   | abrdn bloomberg all commodity longer dated strategy k-1 free etf
+▪️ BCI    | Getiri: %7.69   | abrdn bloomberg all commodity strategy k-1 free etf
+▪️ BEGS   | Getiri: %-15.20 | rareview 2x bull cryptocurrency & precious metals etf
+▪️ CCNR   | Getiri: %-1.93  | alps/corecommodity natural resources etf
+▪️ CERY   | Getiri: %5.80   | state street spdr bloomberg enhanced roll yield commodity strategy no k-1 etf
+▪️ CMCI   | Getiri: %7.24   | vaneck cmci commodity strategy etf
+▪️ CMDT   | Getiri: %5.25   | pimco commodity strategy active exchange-traded fund
+▪️ CMDY   | Getiri: %6.03   | ishares bloomberg roll select commodity strategy etf
+▪️ COM    | Getiri: %3.67   | direxion auspice broad commodity strategy etf
+▪️ COMB   | Getiri: %7.72   | graniteshares bloomberg commodity broad strategy no k-1 etf
+▪️ COMT   | Getiri: %14.31  | ishares gsci commodity dynamic roll strategy etf
+▪️ DBB    | Getiri: %-2.09  | invesco db base metals fund
+▪️ DBC    | Getiri: %10.62  | invesco db commodity index tracking fund
+▪️ DBP    | Getiri: %-12.44 | invesco db precious metals fund
+▪️ DCMT   | Getiri: %12.63  | doubleline commodity strategy etf
+▪️ EMET   | Getiri: %-13.94 | vaneck copper and green metals etf
+▪️ EVMT   | Getiri: %0.56   | invesco electric vehicle metals commodity strategy no k-1 etf
+▪️ FMTL   | Getiri: %-11.18 | first trust indxx critical metals etf
+▪️ FTGC   | Getiri: %9.68   | first trust global tactical commodity strategy fund
+▪️ GCC    | Getiri: %1.15   | wisdomtree enhancedcontinuous commodity index fund
+▪️ GLTR   | Getiri: %-13.77 | abrdn physical precious metals basket shares etf
+▪️ GSG    | Getiri: %17.63  | ishares gsci commodity-indexed trust fund
+▪️ HGER   | Getiri: %4.82   | harbor commodity all-weather strategy etf
+▪️ ICOP   | Getiri: %-13.85 | ishares copper and metals mining etf
+▪️ ION    | Getiri: %-11.68 | proshares s&p global core battery metals etf
+▪️ METL   | Getiri: %-14.63 | sprott active metals & miners etf
+▪️ NBCM   | Getiri: %6.94   | neuberger commodity strategy etf
+▪️ PDBC   | Getiri: %10.68  | invesco optimum yield diversified commodity strategy no k-1 etf
+▪️ PICK   | Getiri: %-10.38 | ishares msci global select metals & mining producers fund
+▪️ PIT    | Getiri: %12.70  | vaneck commodity strategy etf
+▪️ REMX   | Getiri: %-14.02 | vaneck rare earth and strategic metals etf
+▪️ SCLS   | Getiri: %12.44  | stoneport advisors commodity long short etf
+▪️ SDCI   | Getiri: %8.47   | uscf summerhaven dynamic commodity strategy no k-1 fund
+▪️ TMET   | Getiri: %-5.81  | ishares transition-enabling metals etf
+▪️ USCI   | Getiri: %8.27   | united states commodity index fund etv
+▪️ XME    | Getiri: %-9.16  | state street spdr s&p metals & mining etf
+▪️ ZSB    | Getiri: %-2.33  | uscf sustainable battery metals strategy fund
+▪️ ZSC    | Getiri: %1.19   | uscf sustainable commodity strategy fund

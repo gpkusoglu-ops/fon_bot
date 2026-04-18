@@ -1,0 +1,45 @@
+//@version=5
+indicator("Varant Sniper: Heikin Ashi & Çifte Kalkan (Dual-Filter)", overlay=true)
+
+// --- Girdiler ---
+emaLength = input.int(10, title="EMA Periyodu")
+useIndexFilter = input.bool(true, title="Çifte Kalkan Koruması Aktif mi?")
+// Kullanıcı listesine göre varsayılanı BIST 30 yapıyoruz ancak Banka, Sanayi vs girilebilir.
+indexSymbol = input.symbol("BIST:XU030", title="Bağlı Olduğu Endeks (Örn: BIST:XU030, BIST:XBANK, BIST:XU050)")
+
+// --- EMA Hesaplaması (Dayanak Varlık İçin) ---
+emaHatti = ta.ema(close, emaLength)
+plot(emaHatti, color=color.blue, linewidth=2, title="EMA 10")
+
+// --- 1. Dayanak Varlık (Mevcut Hisse) Heikin Ashi ---
+haTicker = ticker.heikinashi(syminfo.tickerid)
+haClose  = request.security(haTicker, timeframe.period, close)
+haOpen   = request.security(haTicker, timeframe.period, open)
+
+// Kural: Hissenin HA mumu yeşil olmalı (Kapanış > Açılış)
+isAssetGreen = haClose > haOpen
+// Kural: Hissenin Fiyatı EMA 10'un üzerinde olmalı
+isAssetAboveEma = close > emaHatti
+
+// --- 2. Çifte Kalkan: Endeks / Sektör Onayı (Bull Trap Koruması) ---
+indexHaTicker = ticker.heikinashi(indexSymbol)
+indexHaClose  = request.security(indexHaTicker, timeframe.period, close)
+indexHaOpen   = request.security(indexHaTicker, timeframe.period, open)
+
+// Kural: Bağlı olduğu endeksin HA mumu da yeşil olmalı
+isIndexGreen = indexHaClose > indexHaOpen
+
+// --- Sinyal Üretimi ---
+// Eğer endeks koruması (Çifte Kalkan) açıksa hem hisse hem endeks YEŞİL OLMALI!
+buySignal = isAssetGreen and isAssetAboveEma and (not useIndexFilter or isIndexGreen)
+sellSignal = not isAssetGreen or close < emaHatti // Trendin bozulduğu an çık
+
+// --- Görselleştirme ---
+bgcolor(buySignal ? color.new(color.green, 90) : na, title="Yükseliş Trendi Çifte Onay Bölgesi")
+
+plotshape(series=buySignal and not buySignal[1], title="Trend Başlangıcı", location=location.belowbar, color=color.green, style=shape.labelup, text="TREND\nONAYI", textcolor=color.white, size=size.small)
+plotshape(series=sellSignal and not sellSignal[1], title="Trend Bitişi", location=location.abovebar, color=color.red, style=shape.labeldown, text="TREND\nBİTTİ", textcolor=color.white, size=size.small)
+
+// --- Alarmlar ---
+alertcondition(buySignal and not buySignal[1], title="Varant Bot: Yükseliş Onayı (AL)", message="🚨 Varant Sniper Alarmı: {{ticker}} Heikin Ashi YEŞİL ve fiyat EMA 10 üzerinde! Çifte Kalkan onayı alındı. Call (Alım) fırsatı!")
+alertcondition(sellSignal and not sellSignal[1], title="Varant Bot: Düşüş/Trend Bitişi (SAT)", message="⚠️ Varant Sniper Alarmı: {{ticker}} trendi bozuldu veya EMA altına sarktı. Çıkış düşünülebilir.")

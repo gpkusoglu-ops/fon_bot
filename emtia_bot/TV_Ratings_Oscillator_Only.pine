@@ -1,0 +1,103 @@
+//@version=5
+strategy("TV Ratings: Sadece Osilatör Stratejisi", overlay=true, initial_capital=1000, default_qty_type=strategy.percent_of_equity, default_qty_value=100)
+
+// ============================================
+// 1. OSCILLATOR HESAPLAMALARI
+// ============================================
+rsi = ta.rsi(close, 14)
+stoch_k = ta.stoch(close, high, low, 14)
+stoch_d = ta.sma(stoch_k, 3)
+cci = ta.cci(close, 20)
+[diplus, diminus, adx] = ta.dmi(14, 14)
+ao = ta.sma(hl2, 5) - ta.sma(hl2, 34)
+mom = close - close[10]
+[macdLine, signalLine, _] = ta.macd(close, 12, 26, 9)
+wr = ta.wpr(14)
+ema13 = ta.ema(close, 13)
+bbp = (high - ema13) + (low - ema13)
+
+rsi_b = rsi < 30 and rsi > rsi[1]
+rsi_s = rsi > 70 and rsi < rsi[1]
+stoch_b = stoch_k < 20 and stoch_k > stoch_d
+stoch_s = stoch_k > 80 and stoch_k < stoch_d
+cci_b = cci < -100
+cci_s = cci > 100
+adx_b = adx > 25 and diplus > diminus
+adx_s = adx > 25 and diminus > diplus
+ao_b = ao > 0
+ao_s = ao < 0
+mom_b = mom > 0
+mom_s = mom < 0
+macd_b = macdLine > signalLine
+macd_s = macdLine < signalLine
+wr_b = wr < -80
+wr_s = wr > -20
+bbp_b = bbp > 0
+bbp_s = bbp < 0
+
+osc_buy = (rsi_b?1:0) + (stoch_b?1:0) + (cci_b?1:0) + (adx_b?1:0) + (ao_b?1:0) + (mom_b?1:0) + (macd_b?1:0) + (wr_b?1:0) + (bbp_b?1:0)
+osc_sell = (rsi_s?1:0) + (stoch_s?1:0) + (cci_s?1:0) + (adx_s?1:0) + (ao_s?1:0) + (mom_s?1:0) + (macd_s?1:0) + (wr_s?1:0) + (bbp_s?1:0)
+
+// ============================================
+// 2. AGGREGATE DERECE (YALNIZCA OSİLATÖR)
+// ============================================
+osc_buy_ratio = osc_buy / 9.0
+osc_sell_ratio = osc_sell / 9.0
+
+rating = 0.0
+// KURAL: Sadece Osilatörlerin Çoğunluğuna Bakar
+if osc_buy_ratio > 0.7
+    rating := 1.0 // STRONG BUY
+else if osc_buy_ratio > 0.5
+    rating := 0.5 // BUY
+else if osc_sell_ratio > 0.7
+    rating := -1.0 // STRONG SELL
+else if osc_sell_ratio > 0.5
+    rating := -0.5 // SELL
+else
+    rating := 0.0 // NEUTRAL
+
+// ============================================
+// 3. STRATEJİ EMRİ ve ÇİZİMLER
+// ============================================
+if rating >= 0.5
+    strategy.entry("Long", strategy.long)
+if rating <= -0.5
+    strategy.entry("Short", strategy.short)
+if rating == 0
+    strategy.close_all(comment="Nötr (Kapat)")
+
+bg_color = rating == 1.0 ? color.new(color.green, 80) : rating == 0.5 ? color.new(color.green, 90) : rating == -1.0 ? color.new(color.red, 80) : rating == -0.5 ? color.new(color.red, 90) : na
+bgcolor(bg_color, title="Sinyal Arka Planı")
+
+// ============================================
+// 4. DASHBOARD (TABLE)
+// ============================================
+var table dash = table.new(position.top_right, 3, 11, bgcolor=color.new(color.black, 40), border_width=1, border_color=color.gray)
+
+get_sig(b, s) => b ? "BUY" : s ? "SELL" : "NEUTRAL"
+get_col(b, s) => b ? color.green : s ? color.red : color.gray
+
+if barstate.islast
+    // Headers
+    table.cell(dash, 0, 0, "Osilatör", text_color=color.white, bgcolor=color.new(color.blue, 50), text_size=size.small)
+    table.cell(dash, 1, 0, "Değer", text_color=color.white, bgcolor=color.new(color.blue, 50), text_size=size.small)
+    table.cell(dash, 2, 0, "Sinyal", text_color=color.white, bgcolor=color.new(color.blue, 50), text_size=size.small)
+    
+    // --- OSİLATÖRLER ---
+    osc_names = array.from("RSI (14)", "Stoch %K", "CCI (20)", "ADX (14)", "AW Osc", "Momentum", "MACD", "Will %R", "Bull Bear")
+    osc_vals = array.from(rsi, stoch_k, cci, adx, ao, mom, macdLine, wr, bbp)
+    osc_b = array.from(rsi_b, stoch_b, cci_b, adx_b, ao_b, mom_b, macd_b, wr_b, bbp_b)
+    osc_s = array.from(rsi_s, stoch_s, cci_s, adx_s, ao_s, mom_s, macd_s, wr_s, bbp_s)
+    
+    for i = 0 to 8
+        table.cell(dash, 0, i + 1, array.get(osc_names, i), text_color=color.white, text_size=size.small)
+        table.cell(dash, 1, i + 1, str.tostring(array.get(osc_vals, i), "#.##"), text_color=color.white, text_size=size.small)
+        table.cell(dash, 2, i + 1, get_sig(array.get(osc_b, i), array.get(osc_s, i)), text_color=color.white, bgcolor=get_col(array.get(osc_b, i), array.get(osc_s, i)), text_size=size.small)
+        
+    // SUMMARY
+    table.merge_cells(dash, 0, 10, 1, 10)
+    table.cell(dash, 0, 10, "OSİLATÖR KARARI:", text_color=color.white, bgcolor=color.new(color.orange, 50), text_size=size.small)
+    overall_str = rating == 1.0 ? "STRONG BUY" : rating == 0.5 ? "BUY" : rating == -1.0 ? "STRONG SELL" : rating == -0.5 ? "SELL" : "NEUTRAL"
+    overall_col = rating > 0 ? color.green : rating < 0 ? color.red : color.gray
+    table.cell(dash, 2, 10, overall_str, text_color=color.white, bgcolor=overall_col, text_size=size.small)

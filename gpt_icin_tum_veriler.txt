@@ -1,0 +1,625 @@
+======================================================================
+GPT İÇİN TÜM VERİLER – FON TARAMA (YORUMLATMAK İÇİN BUNU GPT'YE YAPIŞTIR)
+======================================================================
+
+Bu dosya oluşturulma tarihi: 28.02.2026 03:15
+
+BU METİNDE NELER VAR – TÜM ÇIKTILAR DÂHİL (Excel/Doc/Txt ne varsa hepsi bu metinde veya referansı var)
+--------------------------------------------------
+• fon_tarama_sonuc.xlsx / .csv → Tam fon listesi orada; GPT yapıştırma sınırı nedeniyle §5'te bu metinde tablo yok.
+• momentum_aday_listesi_top10.xlsx → Bu metinde: En üstte SPEC (1) Top 10 Momentum Aday + (3) Karar Özeti Metinleri.
+• gizli_momentum_listesi.xlsx → Bu metinde: GİZLİ MOMENTUM ADAYLARI (Smart Money girişi yüksek; getiri henüz lider değil – yeni trend adayları).
+• TERCİH TABLOSU → Bu metinde: İlk 15 fon tek satır (Kod, Şemsiye, 1_ay/3_ay/1_yıl %, FlowRatio, sharpe_sentetik, beta_momentum_etiket, yorgun_dev, flowratio_etiket) – GPT/Gemini tercih için.
+• semsiye_performans_ozeti.xlsx → Bu metinde: SPEC (2) Şemsiye Performans Özeti.
+• final_aday_listesi.xlsx → Bu metinde: KARAR MOTORU İÇİN ÖZET – Final Aday (5-8 fon) bölümü.
+• momentum_portfoy_70_30.xlsx → Bu metinde: §3g Momentum Skorlama – 'Bu hafta 70/30 portföy' satırları.
+• saf_momentum_secim.xlsx → Bu metinde: §3e Saf Momentum Modeli (max 3 fon).
+• parami_nereye_tasiyayim.txt → Bu metinde: Aşağıda 'Paramı nereye taşıyayım – özet (ilk 5)' bölümü (aynı içerik).
+• fon_tarama_raporu.docx → Bu metinde: Metodoloji, özet istatistikler, tür bazlı liderler, ilk 20 yerine ilk 50 tablo; amaç/kapsam metni §2 ile aynı mantık.
+• tur_bazi_liderler.xlsx → Bu metinde: §7 Tür bazlı liderler (her timeframe, her şemsiye).
+• onceden_hafta_snapshot.json → Sadece bir sonraki çalıştırma için delta hesaplarında kullanılır; bu metinde haftalık delta değerleri ilgili fon satırlarında.
+• cikti_aciklamasi.docx → Çıktı dosyalarının ne olduğunu anlatan açıklama; bu metin zaten tüm veriyi içerdiği için GPT'ye sadece bu dosyayı yapıştırmanız yeterli.
+• gpt_icin_tum_veriler.docx → Bu metnin Word hali; GPT'ye yapıştırmak yerine doğrudan bu doc dosyasını da atabilirsiniz.
+
+Cursor = veri mühendisi (karar özeti hazırlar). Sen = strateji / yorum / karar motoru.
+Bu dosya ham tablo değil, karar motoru için ön-işlenmiş karar datası içerir.
+
+## KÜRESEL MAKRO & KORELASYON ANALİZİ (Detaylı Rapor)
+--------------------------------------------------
+  (Makro veri dosyası henüz oluşturulmadı.)
+
+## OPERASYONEL NOT (Takas & Valör)
+--------------------------------------------------
+⚠️ ÖNEMLİ: Saat 13:30 sonrası verilen fon alış/satış emirleri bir sonraki iş günü işleme alınır.
+Bu durum, özellikle Perşembe günü nakit ihtiyacı olan yatırımcılar için Çarşamba 13:30 sonrasına kalan emirlerin nakit girişini Cuma gününe sarkıtmasına neden olabilir.
+
+## PARAMI NEREYE TAŞIYAYIM? – ÖZET (parami_nereye_tasiyayim.txt ile aynı içerik)
+--------------------------------------------------
+Paramı Nereye Taşıyayım? – Haftalık Öneri
+==================================================
+
+Mevcut portföyünüz (mevcut_portfoy.json):
+  PHE 0 TL  PBR 0 TL
+  Toplam: 0 TL
+
+Kenarda duran yatırım paranızı hangi fona taşıyabileceğinize dair haftalık öneri. Bu analiz her hafta güncellenir. Son 1 ay getirisine göre sıralanmış fonlar içinde ilk tercihler:
+
+  1. PHE (Kod: PHE)
+     1 hafta: %0.04  |  1 ay: %28.76  |  3 ay: %63.79  |  6 ay: %80.43  |  1 yıl: %111.29  |  Tür: Hisse Senedi  |  AUM: 10.76 milyar TL
+     |  Growth: Portföy (%): %68.43
+     Büyüme etiket: güçlü büyüme
+
+  2. THF (Kod: THF)
+     1 hafta: %0.04  |  1 ay: %11.04  |  3 ay: %28.82  |  6 ay: %48.07  |  1 yıl: %182.00  |  Tür: Hisse Senedi  |  AUM: 963.5 milyon TL
+     |  Growth: Portföy (%): %0.12
+     Büyüme etiket: normal
+
+  3. PBR (Kod: PBR)
+     1 hafta: %0.02  |  1 ay: %21.89  |  3 ay: %43.16  |  6 ay: %61.80  |  1 yıl: %92.23  |  Tür: Değişken  |  AUM: 2.33 milyar TL
+     |  Growth: Portföy (%): %38.33
+     Büyüme etiket: güçlü büyüme
+
+  4. ICH (Kod: ICH)
+     1 hafta: %0.03  |  1 ay: %11.84  |  3 ay: %18.81  |  6 ay: %32.18  |  1 yıl: %83.13  |  Tür: Değişken  |  AUM: 355.8 milyon TL
+     |  Growth: Portföy (%): %0.34
+     Büyüme etiket: normal
+
+  5. KHA (Kod: KHA)
+     1 hafta: %0.03  |  1 ay: %11.52  |  3 ay: %27.71  |  6 ay: %42.13  |  1 yıl: %97.59  |  Tür: Hisse Senedi  |  AUM: 1.05 milyar TL
+     |  Growth: Portföy (%): %0.25
+     Büyüme etiket: normal
+
+→ PHE zaten portföyünüzde. Ek alım yapabilir veya çeşitlendirme için 2–5 numaralı fonlara bakın.
+
+Bu liste geçmiş getiriye dayalıdır; yatırım tavsiyesi değildir. Analiz her hafta yenilenir.
+
+## MOMENTUM KARAR MOTORU – SPEC ÇIKTI (1) Top 10 Momentum Aday Tablosu
+--------------------------------------------------
+  1. PHE | 1ay_rank 2.0 | 1ay %28.76 | Alfa 1ay: – | FlowRatio %91.67 | AUM: 10.76 milyar TL | İvme skoru 0 | Smart money: büyük_para | PHE
+  2. THF | 1ay_rank 22.0 | 1ay %11.04 | Alfa 1ay: – | FlowRatio %0.26 | AUM: 963.5 milyon TL | İvme skoru 0 | Smart money: büyük_para | THF
+  3. PBR | 1ay_rank 3.0 | 1ay %21.89 | Alfa 1ay: – | FlowRatio %93.60 | AUM: 2.33 milyar TL | İvme skoru 0 | Smart money: büyük_para | PBR
+  4. ICH | 1ay_rank 18.0 | 1ay %11.84 | Alfa 1ay: – | FlowRatio %16.62 | AUM: 355.8 milyon TL | İvme skoru 0 | Smart money: küçük_yatirimci | ICH
+  5. KHA | 1ay_rank 19.0 | 1ay %11.52 | Alfa 1ay: – | FlowRatio %10.57 | AUM: 1.05 milyar TL | İvme skoru 0 | Smart money: büyük_para | KHA
+  6. IYB | 1ay_rank 41.0 | 1ay %8.38 | Alfa 1ay: – | FlowRatio %0.52 | AUM: 118.2 milyon TL | İvme skoru 0 | Smart money: küçük_yatirimci | IYB
+  7. HJB | 1ay_rank 23.0 | 1ay %10.93 | Alfa 1ay: – | FlowRatio %34.36 | AUM: 104.6 milyon TL | İvme skoru 0 | Smart money: büyük_para | HJB
+  8. MD1 | 1ay_rank 33.0 | 1ay %8.99 | Alfa 1ay: – | FlowRatio %37.90 | AUM: 112.8 milyon TL | İvme skoru 0 | Smart money: küçük_yatirimci | MD1
+  9. YDP | 1ay_rank 68.0 | 1ay %6.94 | Alfa 1ay: – | FlowRatio %15.20 | AUM: 365.0 milyon TL | İvme skoru 0 | Smart money: büyük_para | YDP
+  10. EML | 1ay_rank 74.0 | 1ay %6.79 | Alfa 1ay: – | FlowRatio %28.28 | AUM: 45.9 milyon TL | İvme skoru 0 | Smart money: küçük_yatirimci | EML
+
+## MOMENTUM KARAR MOTORU – SPEC ÇIKTI (2) Şemsiye Performans Özeti
+--------------------------------------------------
+  Hisse Senedi | Ort. 1 Ay: 7.85% | Ort. 1 Hafta: 0.33% | Ort. FlowRatio: 28.56%
+  Değişken | Ort. 1 Ay: 6.9% | Ort. 1 Hafta: 1.18% | Ort. FlowRatio: 21.73%
+
+## MOMENTUM KARAR MOTORU – SPEC ÇIKTI (3) Karar Özeti Metinleri (Top 10 Aday)
+--------------------------------------------------
+  [1] PHE: 1H:1, 2H:1, 3H:1, 1A:1. sırada. 3 ay %63.79. FlowRatio %91.67. Smart money: büyük_para. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +24.91 pp. | Fon Toplam Değeri (AUM): 10.76 milyar TL
+  [2] THF: 1H:2, 2H:2, 3H:4, 1A:5. sırada. 3 ay %28.82. FlowRatio %0.26. Smart money: büyük_para. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +7.19 pp. | Fon Toplam Değeri (AUM): 963.5 milyon TL
+  [3] PBR: 1H:6, 2H:4, 3H:2, 1A:2. sırada. 3 ay %43.16. FlowRatio %93.60. Smart money: büyük_para. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +19.43 pp. | Fon Toplam Değeri (AUM): 2.33 milyar TL
+  [4] ICH: 1H:4, 2H:5, 3H:3, 1A:3. sırada. 3 ay %18.81. FlowRatio %16.62. Smart money: küçük_yatirimci. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +9.38 pp. | Fon Toplam Değeri (AUM): 355.8 milyon TL
+  [5] KHA: 1H:5, 2H:7, 3H:8, 1A:4. sırada. 3 ay %27.71. FlowRatio %10.57. Smart money: büyük_para. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +7.67 pp. | Fon Toplam Değeri (AUM): 1.05 milyar TL
+  [6] IYB: 1H:8, 2H:3, 3H:9, 1A:9. sırada. 3 ay %17.82. FlowRatio %0.52. Smart money: küçük_yatirimci. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +5.92 pp. | Fon Toplam Değeri (AUM): 118.2 milyon TL
+  [7] HJB: 1H:11, 2H:10, 3H:6, 1A:6. sırada. 3 ay %28.07. FlowRatio %34.36. Smart money: büyük_para. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +8.47 pp. | Fon Toplam Değeri (AUM): 104.6 milyon TL
+  [8] MD1: 1H:19, 2H:6, 3H:5, 1A:7. sırada. 3 ay %28.94. FlowRatio %37.90. Smart money: küçük_yatirimci. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +6.53 pp. | Fon Toplam Değeri (AUM): 112.8 milyon TL
+  [9] YDP: 1H:18, 2H:9, 3H:17, 1A:12. sırada. 3 ay %25.76. FlowRatio %15.20. Smart money: büyük_para. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +4.48 pp. | Fon Toplam Değeri (AUM): 365.0 milyon TL
+  [10] EML: 1H:23, 2H:23, 3H:10, 1A:15. sırada. 3 ay %21.78. FlowRatio %28.28. Smart money: küçük_yatirimci. İvme skoru: 0. Low base riski: Hayır. Alfa 1ay: +4.33 pp. | Fon Toplam Değeri (AUM): 45.9 milyon TL
+
+## GİZLİ MOMENTUM ADAYLARI (Smart Money girişi yüksek; getiri henüz lider değil – yeni başlayan trend)
+--------------------------------------------------
+  (Bu hafta FlowRatio>0.5, rank_1ay 11–50, net giriş>0 koşulunu sağlayan Gizli Momentum adayı yok.)
+
+## SARI ALARM – MOMENTUM BOZULUYOR (Çıkış stratejisi adayları)
+--------------------------------------------------
+  (Momentum decay verisi yok.)
+
+## AŞIRI ISINMIŞ (Z-Skor > 2 – kar al / pozisyon azaltma adayları)
+--------------------------------------------------
+  (Z-Skor verisi yok.)
+
+## DEFANSİF MOD (Makro risk – BIST100 1 ay getirisi)
+--------------------------------------------------
+  BIST100 1 aylık getiri: %15.71.
+  ÖNERİ: Normal mod – momentum/agresif ağırlık sürdürülebilir.
+
+## TERCİH TABLOSU – İlk 15 fon (getiri + risk metrikleri – GPT tercih için)
+--------------------------------------------------
+  Kod | Şemsiye | 1_ay% | 3_ay% | 1_yıl% | FlowRatio% | sharpe_sentetik | beta_momentum_etiket | yorgun_dev | flowratio_etiket
+  PHE | Hisse Senedi | %28.76 | %63.79 | %111.29 | %91.67 | 1.12 | Yüksek Beta/Momentum Lideri | hayır | normal
+  THF | Hisse Senedi | %11.04 | %28.82 | %182.00 | %0.26 | 1.33 | normal | evet | Spekülatif/Zayıf
+  PBR | Değişken | %21.89 | %43.16 | %92.23 | %93.60 | 1.07 | – | hayır | normal
+  ICH | Değişken | %11.84 | %18.81 | %83.13 | %16.62 | 1.17 | – | hayır | Spekülatif/Zayıf
+  KHA | Hisse Senedi | %11.52 | %27.71 | %97.59 | %10.57 | 1.16 | normal | hayır | Spekülatif/Zayıf
+  IYB | Değişken | %8.38 | %17.82 | %66.00 | %0.52 | 1.09 | – | hayır | Spekülatif/Zayıf
+  HJB | Değişken | %10.93 | %28.07 | %74.26 | %34.36 | 1.04 | – | hayır | Spekülatif/Zayıf
+  MD1 | Değişken | %8.99 | %28.94 | %78.67 | %37.90 | 1.00 | – | hayır | Spekülatif/Zayıf
+  MD2 | Değişken | %6.04 | %21.46 | %72.23 | %26.64 | 0.97 | – | evet | Spekülatif/Zayıf
+  YDP | Değişken | %6.94 | %25.76 | %57.34 | %15.20 | 1.00 | – | hayır | Spekülatif/Zayıf
+  HIZ | Değişken | %5.13 | %16.42 | %55.74 | %-18.53 | 1.81 | – | evet | Spekülatif/Zayıf
+  IDY | Değişken | %5.41 | %17.40 | %70.94 | %19.35 | 1.03 | – | evet | Spekülatif/Zayıf
+  EML | Değişken | %6.79 | %21.78 | %119.97 | %28.28 | 0.95 | – | evet | Spekülatif/Zayıf
+  BVD | Değişken | %6.80 | %21.82 | %120.22 | %65.61 | 1.04 | – | evet | Spekülatif/Zayıf
+  ITC | Hisse Senedi | %8.56 | %27.94 | %167.94 | %77.74 | 0.85 | normal | evet | Spekülatif/Zayıf
+
+Bu veriler, kenarda duran yatırım paranızı nereye taşıyabileceğinize dair haftalık analiz için kullanılır.
+Bu analiz haftalık olarak güncellenir; veriler her hafta yenilenir.
+Oluşturulma: 28.02.2026 03:15
+Veri kaynağı: Fintables_Analiz_Raporu_2026-02-28.xlsx
+
+## GPT'DEN İSTEDİKLERİM – BUNLARI SOR
+--------------------------------------------------
+PROFİL – STRATEJİ TANIMI (buna göre öner):
+• Haftalık momentum stratejisi. Ana sıralama: 1 ay getirisi (tek karar metriği).
+• Kalite kontrol: 3 ay + 6 ay getirisi pozitif (veya çok hafif negatif) olanlar tercih; ön filtrede kullanılır.
+• Momentum teyidi: Haftalık getiri > 0 olması tercih edilir (veri gelince uygulanacak). Sıralama önceliği: 1 ay > 3 ay > 6 ay.
+• Model için ideal kurgu: Ana sıralama = 1 ay. Kalite kontrol = 3 ay + 6 ay. Momentum teyidi = Haftalık > 0 tercih.
+• Risk toleransım yüksektir. Paraya en az 1 yıl ihtiyacım yok. Yüksek oynaklık benim için sorun değildir.
+• Cashflow yorumlama: 'Aşırı giriş' etiketi benim için risk değil, momentum göstergesidir. 'Güçlü büyüme' etiketi pozitif kabul edilir.
+• Tercih kriterleri: 1 ay liderliği; ilk 5 içinde yer alma; güçlü cashflow; güçlü growth; 1 ve 3 ayda üst sıralarda kalma.
+• Yapma: Para piyasası fonu kullanma. Borçlanma ağırlıklı defansif dağılım önerme. Denge odaklı portföy oluşturma (momentum/agresif odaklı öner).
+
+Veri kısıtı: Sadece aşağıda paylaştığım veriye dayan. Kullanılacak alanlar: 1 hafta, 1 ay, 3 ay, 6 ay, 1 yıl getirileri; Net Giriş (1 ay) ve Net Giriş (1 hafta) cashflow; Alfa; likidite_etiket; yorgun_dev; flowratio_etiket; zombi_fon; yonetim_sirketi; cashflow, growth, risk etiketleri; oynaklik_proxy, sharpe_sentetik, beta_momentum_etiket, gizli_momentum. Sharpe oranı (Getiri/Standart Sapma) ve Beta (BIST100’e duyarlılık; piyasa yükselirken daha fazla yükselen gerçek momentum ayrıştırmak için) günlük/seri veri geldiğinde eklenecek. Bu verilerin dışına çıkma.
+
+Risk metrikleri (Cursor tarafında hesaplanan / etiket):
+• Sentetik Sharpe: oynaklik_proxy = |1_ay − 1_hafta|; sharpe_sentetik = 1_ay/(oynaklik+0.01). İstikrarlı yükselen = yüksek puan; sallantılı = düşük.
+• Beta etiketi: Hisse fonları 1_ay getirisi BIST100 1_ay ile kıyaslanır; endeksten fazla ivmelenenlere 'Yüksek Beta/Momentum Lideri' etiketi verilir.
+
+Ana soru: Tüm bu verilere dayanarak portföyümü kaç fona, hangi ağırlıklarla (% olarak) dağıtayım? Somut öneri ver: (1) kaç fon, (2) her fonun portföydeki yüzdesi (ağırlık).
+
+Kısıtlar: Para piyasası fonu kullanma. En fazla 3 fon öner (maks 3’lü fon). Borçlanma ağırlıklı veya denge odaklı portföy önerme; momentum/agresif odaklı öner.
+
+Korelasyon / çeşitlendirme: Önerdiğin fonlar aynı varlık grubuna çok bağımlıysa risk puanını artır ve farklı varlık sınıfından (Değişken, Serbest veya Kıymetli Maden) bir Dengeleyici Fon öner.
+
+1. FON TÜRÜ DAĞILIMI
+   • Toplam portföyümü hangi fon türlerine (Şemsiye) ne oranla dağıtayım? (Hisse Senedi, Değişken, Serbest, Kıymetli Madenler, Katılım, Karma, Fon Sepeti – para piyasası ve borçlanma ağırlıklı defansif kullanmayacağız)
+   • Tür bazlı öneriyi kısa gerekçe ile ver (momentum/getiri odaklı; hisse/altın/serbest ağırlığı neden).
+
+2. SOMUT FON ÖNERİSİ VE AĞIRLIKLAR
+   • Hangi fonları (Kod + kısa ad) seçeyim ve her birine portföyümün yüzde kaçını (ağırlık) vereyim? Her fon için: portföyde % (ağırlık), 1 ay / 3 ay / 1 yıl getirisi (raporda var), kısa gerekçe.
+   • En fazla 3 fon (maks 3’lü). Kaç fona bölmem mantıklı? Somut sayı ver (1, 2 veya 3).
+
+3. ÖZET TABLO (AĞIRLIKLAR)
+   • Önerilen dağılımı özet tablo ile ver: Fon adı/Kod | Tür (Şemsiye) | Ağırlık (portföyde %) | 1 ay % | 1 yıl % (verilerden al). Ağırlıklar toplamı %100 olmalı.
+
+4. UYARILAR / ALTERNATİFLER
+   • Bu öneriyle ilgili riskleri ve dikkat etmem gerekenleri kısaca yaz. İstersen 'daha agresif' veya 'biraz daha muhafazakâr' bir alternatif dağılım da önerebilirsin.
+
+5. DETAY EKRAN GÖRÜNTÜSÜ (DETAY SS) İSTEDİĞİN FONLAR
+   • Bu verilere göre benden detay ekran görüntüsü (detay ss) istediğin fonları belirle ve listele. Sadece gerçekten ek veri/ekran görüntüsüyle kararını netleştirmak istediğin fonları seç.
+   • Her fon için: Kod (ve kısa ad) + neden detay ss istediğin (kısa gerekçe). Örnek: 'PHE – portföy dağılımı ve son 1 ay grafiği'; 'TRO – altın fiyatı ile korelasyon kontrolü'.
+   • Hiç fon seçmene gerek yoksa 'Detay ss gerekmiyor' yaz.
+
+(Tüm cevaplar yukarıdaki PROFİL – STRATEJİ TANIMI ve veri kısıtına uygun: momentum stratejisi, 1 ay > 3 ay > 6 ay önceliği, aşırı giriş/güçlü büyüme pozitif; para piyasası/borçlanma defansif/denge odaklı kullanma. SARI ALARM / Aşırı Isınmış listesindeki fonlarda çıkış veya azaltma değerlendir; Defansif Mod önerisi varsa hisse ağırlığını düşür.)
+
+## 1. ÖZET İSTATİSTİKLER
+--------------------------------------------------
+Yüklenen fon sayısı: 977
+Filtre sonrası kalan fon sayısı: 52
+Elenen fon sayısı: 925
+
+## DEAD MOMENTUM / YORGUN DEV (1_yıl > 1_ay*10 – Final/Momentum Aday listesine alınmaz)
+--------------------------------------------------
+  • THF | THF | 1 ay: %11.04 | 1 yıl: %182.00 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • MD2 | MD2 | 1 ay: %6.04 | 1 yıl: %72.23 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • HIZ | HIZ | 1 ay: %5.13 | 1 yıl: %55.74 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • IDY | IDY | 1 ay: %5.41 | 1 yıl: %70.94 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • EML | EML | 1 ay: %6.79 | 1 yıl: %119.97 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • BVD | BVD | 1 ay: %6.80 | 1 yıl: %120.22 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • ITC | ITC | 1 ay: %8.56 | 1 yıl: %167.94 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • SLG | SLG | 1 ay: %5.92 | 1 yıl: %141.11 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • TE3 | TE3 | 1 ay: %4.48 | 1 yıl: %65.20 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • RKC | RKC | 1 ay: %4.89 | 1 yıl: %93.92 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • OMG | OMG | 1 ay: %5.93 | 1 yıl: %62.30 | (1 ay ivmesi 1 yıla göre makas açılmış)
+  • CPT | CPT | 1 ay: %5.82 | 1 yıl: %96.03 | (1 ay ivmesi 1 yıla göre makas açılmış)
+
+## DÜŞÜK LİKİDİTE RİSKİ (AUM 100 Milyon TL altı)
+--------------------------------------------------
+  • IYB | IYB | AUM: 118.2 milyon TL
+  • HJB | HJB | AUM: 104.6 milyon TL
+  • MD1 | MD1 | AUM: 112.8 milyon TL
+  • MD2 | MD2 | AUM: 221.7 milyon TL
+  • HIZ | HIZ | AUM: 120.9 milyon TL
+  • EML | EML | AUM: 45.9 milyon TL
+  • BVD | BVD | AUM: 180.8 milyon TL
+  • ITC | ITC | AUM: 30.0 milyon TL
+
+## SPEKÜLATİF/ZAYIF (FlowRatio %80 altı – Final listeye alınmaz)
+--------------------------------------------------
+  • THF | THF | FlowRatio: %0.3
+  • ICH | ICH | FlowRatio: %16.6
+  • KHA | KHA | FlowRatio: %10.6
+  • IYB | IYB | FlowRatio: %0.5
+  • HJB | HJB | FlowRatio: %34.4
+  • MD1 | MD1 | FlowRatio: %37.9
+  • MD2 | MD2 | FlowRatio: %26.6
+  • YDP | YDP | FlowRatio: %15.2
+  • HIZ | HIZ | FlowRatio: %-18.5
+  • IDY | IDY | FlowRatio: %19.4
+  • EML | EML | FlowRatio: %28.3
+  • BVD | BVD | FlowRatio: %65.6
+  • ITC | ITC | FlowRatio: %77.7
+  • SLG | SLG | FlowRatio: %72.6
+  • TE3 | TE3 | FlowRatio: %1.4
+  • RKC | RKC | FlowRatio: %-5.1
+  • OMG | OMG | FlowRatio: %14.9
+  • CPT | CPT | FlowRatio: %33.4
+
+## KARAR MOTORU İÇİN ÖZET (Cursor = veri; sen = strateji/karar)
+--------------------------------------------------
+FINAL ADAY LİSTESİ (5-8 fon) – Portföy kurulumunda bu listeyi kullan.
+
+[1] PHE | PHE (Hisse Senedi)
+    1 hafta: %4.13 | 1ay: %28.76 | 3ay: %63.79 | 6ay: %80.43 | 1yıl: %111.29 | Net Giriş: 9,863,011,529 | FlowRatio: %91.67 | Z-Skor: – | Sharpe: 1.12 | Beta: – | Portföy%: %68.43 | Yatırımcı%: %18.59
+    yonetim_sirketi: PHE | Alfa 1ay: – | zombi_fon: – | yorgun_dev: – | likidite_etiket: – | flowratio_etiket: – | cashflow_etiket: aşırı giriş | growth_etiket: güçlü büyüme | momentum_ivme_ok: evet | sektor_momentum_etiket: – | low_base: normal
+    Neden ilk 10'a girdi? 
+
+[2] THF | THF (Hisse Senedi)
+    1 hafta: %3.76 | 1ay: %11.04 | 3ay: %28.82 | 6ay: %48.07 | 1yıl: %182.00 | Net Giriş: 2,534,085 | FlowRatio: %0.26 | Z-Skor: – | Sharpe: 1.33 | Beta: – | Portföy%: %0.12 | Yatırımcı%: %0.08
+    yonetim_sirketi: THF | Alfa 1ay: – | zombi_fon: – | yorgun_dev: Dead Momentum | likidite_etiket: – | flowratio_etiket: Spekülatif/Zayıf | cashflow_etiket: normal | growth_etiket: normal | momentum_ivme_ok: evet | sektor_momentum_etiket: – | low_base: normal
+    Neden ilk 10'a girdi? 
+
+[3] PBR | PBR (Değişken)
+    1 hafta: %2.45 | 1ay: %21.89 | 3ay: %43.16 | 6ay: %61.80 | 1yıl: %92.23 | Net Giriş: 2,177,911,045 | FlowRatio: %93.60 | Z-Skor: – | Sharpe: 1.07 | Beta: – | Portföy%: %38.33 | Yatırımcı%: %10.74
+    yonetim_sirketi: PBR | Alfa 1ay: – | zombi_fon: – | yorgun_dev: – | likidite_etiket: – | flowratio_etiket: – | cashflow_etiket: aşırı giriş | growth_etiket: güçlü büyüme | momentum_ivme_ok: evet | sektor_momentum_etiket: – | low_base: normal
+    Neden ilk 10'a girdi? 
+
+[4] ICH | ICH (Değişken)
+    1 hafta: %2.73 | 1ay: %11.84 | 3ay: %18.81 | 6ay: %32.18 | 1yıl: %83.13 | Net Giriş: 59,115,086 | FlowRatio: %16.62 | Z-Skor: – | Sharpe: 1.17 | Beta: – | Portföy%: %0.34 | Yatırımcı%: %0.42
+    yonetim_sirketi: ICH | Alfa 1ay: – | zombi_fon: – | yorgun_dev: – | likidite_etiket: – | flowratio_etiket: Spekülatif/Zayıf | cashflow_etiket: normal | growth_etiket: normal | momentum_ivme_ok: evet | sektor_momentum_etiket: – | low_base: normal
+    Neden ilk 10'a girdi? 
+
+[5] KHA | KHA (Hisse Senedi)
+    1 hafta: %2.63 | 1ay: %11.52 | 3ay: %27.71 | 6ay: %42.13 | 1yıl: %97.59 | Net Giriş: 110,860,012 | FlowRatio: %10.57 | Z-Skor: – | Sharpe: 1.16 | Beta: – | Portföy%: %0.25 | Yatırımcı%: %0.21
+    yonetim_sirketi: KHA | Alfa 1ay: – | zombi_fon: – | yorgun_dev: – | likidite_etiket: – | flowratio_etiket: Spekülatif/Zayıf | cashflow_etiket: normal | growth_etiket: normal | momentum_ivme_ok: evet | sektor_momentum_etiket: – | low_base: normal
+    Neden ilk 10'a girdi? 
+
+[6] IYB | IYB (Değişken)
+    1 hafta: %1.70 | 1ay: %8.38 | 3ay: %17.82 | 6ay: %27.35 | 1yıl: %66.00 | Net Giriş: 618,305 | FlowRatio: %0.52 | Z-Skor: – | Sharpe: 1.09 | Beta: – | Portföy%: %0.08 | Yatırımcı%: %0.53
+    yonetim_sirketi: IYB | Alfa 1ay: – | zombi_fon: – | yorgun_dev: – | likidite_etiket: Düşük Likidite riski | flowratio_etiket: Spekülatif/Zayıf | cashflow_etiket: normal | growth_etiket: normal | momentum_ivme_ok: evet | sektor_momentum_etiket: – | low_base: Fon Toplam Değeri alt %20
+    Neden ilk 10'a girdi? 
+
+[7] HJB | HJB (Değişken)
+    1 hafta: %1.44 | 1ay: %10.93 | 3ay: %28.07 | 6ay: %33.64 | 1yıl: %74.26 | Net Giriş: 35,937,888 | FlowRatio: %34.36 | Z-Skor: – | Sharpe: 1.04 | Beta: – | Portföy%: %0.76 | Yatırımcı%: %0.17
+    yonetim_sirketi: HJB | Alfa 1ay: – | zombi_fon: – | yorgun_dev: – | likidite_etiket: Düşük Likidite riski | flowratio_etiket: Spekülatif/Zayıf | cashflow_etiket: normal | growth_etiket: güçlü büyüme | momentum_ivme_ok: evet | sektor_momentum_etiket: – | low_base: Fon Toplam Değeri alt %20
+    Neden ilk 10'a girdi? 
+
+[8] MD1 | MD1 (Değişken)
+    1 hafta: %0.99 | 1ay: %8.99 | 3ay: %28.94 | 6ay: %42.37 | 1yıl: %78.67 | Net Giriş: 42,749,428 | FlowRatio: %37.90 | Z-Skor: – | Sharpe: 1.00 | Beta: – | Portföy%: %0.73 | Yatırımcı%: %0.80
+    yonetim_sirketi: MD1 | Alfa 1ay: – | zombi_fon: – | yorgun_dev: – | likidite_etiket: Düşük Likidite riski | flowratio_etiket: Spekülatif/Zayıf | cashflow_etiket: normal | growth_etiket: güçlü büyüme | momentum_ivme_ok: hayır | sektor_momentum_etiket: – | low_base: Fon Toplam Değeri alt %20
+    Neden ilk 10'a girdi? 
+
+MOMENTUM TOP 10 LİSTESİ (Trendi güçlenenler) – Alternatif veya ekleme olarak değerlendir.
+
+  • PHE | PHE (Hisse Senedi) | 1 hafta: %4.13 | 1 ay: %28.76 | FlowRatio: %91.67 | İvme: 0
+  • THF | THF (Hisse Senedi) | 1 hafta: %3.76 | 1 ay: %11.04 | FlowRatio: %0.26 | İvme: 0
+  • PBR | PBR (Değişken) | 1 hafta: %2.45 | 1 ay: %21.89 | FlowRatio: %93.60 | İvme: 0
+  • ICH | ICH (Değişken) | 1 hafta: %2.73 | 1 ay: %11.84 | FlowRatio: %16.62 | İvme: 0
+  • KHA | KHA (Hisse Senedi) | 1 hafta: %2.63 | 1 ay: %11.52 | FlowRatio: %10.57 | İvme: 0
+  • IYB | IYB (Değişken) | 1 hafta: %1.70 | 1 ay: %8.38 | FlowRatio: %0.52 | İvme: 0
+  • HJB | HJB (Değişken) | 1 hafta: %1.44 | 1 ay: %10.93 | FlowRatio: %34.36 | İvme: 0
+  • MD1 | MD1 (Değişken) | 1 hafta: %0.99 | 1 ay: %8.99 | FlowRatio: %37.90 | İvme: 0
+  • YDP | YDP (Değişken) | 1 hafta: %1.02 | 1 ay: %6.94 | FlowRatio: %15.20 | İvme: 0
+  • EML | EML (Değişken) | 1 hafta: %0.64 | 1 ay: %6.79 | FlowRatio: %28.28 | İvme: 0
+
+SEKTÖR ROTASYONU ÖZETİ:
+  Bu hafta en yüksek ort. 1 ay sektör: Hisse Senedi
+  Geçen hafta sektör lideri: –
+  Sektör liderliği değişti mi? (geçen hafta verisi yoksa bir sonraki çalıştırmada görünecek)
+
+## 2. METODOLOJİ ÖZETİ
+--------------------------------------------------
+• Cashflow varsa önce cashflow filtreleri (para çıkışı / yatırımcı azalışı); evren = cashflow'da kalan Kod'lar.
+• Boşluk doldurma; tutarlılık filtresi; hisse fonları ilgili endeks ile kıyaslanır; gümüş fonu gümüş, altın fonu altın benchmark ile; genel kıymetli maden her iki benchmark ile kıyaslanır.
+• Sıralama: Son 1 hafta, 2 hafta, 3 hafta ve 1 ay (4-Nokta Momentum) sıralamalarının toplamına göre yapılır; en istikrarlı adaylar en tepeye çıkar.
+• Bu analiz her hafta güncellenir; veriler haftalık yenilenir.
+• Getiriler raporda tek biçimde gösterilir: yüzde (%29.46). Cashflow: evren daraltma hâlâ uygulanır; geçen fonlara ek olarak risk etiketi (aşırı giriş / normal) eklenir.
+• Growth (portföy büyümesi) dosyası varsa Kod ile birleştirilir; Portföy (%), Dolaşımdaki Pay (%) ve büyüme etiketi (güçlü büyüme / küçülen portföy / normal) rapora eklenir.
+• Usta işi: Zombi Fon işaretlenir. Dead Momentum (yorgun_dev): 1_yıl > 1_ay*10 → final listeye alınmaz. AUM ağırlık: AUM < 300M puan×0.8, AUM > 1B puan×1.2. FlowRatio <%80 = Spekülatif/Zayıf (final listeye alınmaz; PHE %91 altın standart). Varlık çakışma: ilk 3'te 2 fon aynı yönetim şirketindense 3. fon farklı şirketle değiştirilir. Sharpe oranı: Getiri/Standart Sapma (birim risk başına getiri); Beta: fonun BIST100’e duyarlılığı, piyasa yükselirken daha fazla yükselen gerçek momentum fonlarını ayrıştırmak için. Günlük/seri getiri verisi geldiğinde hesaplanacak.
+
+## 2b. FİLTRELER NEYE GÖRE YAPILDI? – TÜM KIYASLAMALAR VE BENCHMARK DEĞERLERİ
+--------------------------------------------------
+Filtre sırası (uygulama sırasıyla):
+
+1. CASHFLOW FİLTRESİ (evren daraltma):
+   • Neye göre: Net Giriş/Çıkış < 0 olan fonlar elenir (para çıkışı). Yatırımcı Sayısı (%) < 0 olan fonlar elenir (yatırımcı azalışı).
+   • Sonuç: Sadece cashflow tablosunda kalan Kod'lar getiri (yield) evrenine alınır; diğer fonlar hiç işlenmez.
+
+2. BOŞLUK DOLDURMA:
+   • Neye göre: Eksik getiri hücreleri, mevcut getirilerden aylık bileşik getiri türetilip ilgili periyoda vurularak doldurulur (aynı hücre için birden fazla türetme varsa ortalama alınır).
+
+3. TUTARLILIK FİLTRESİ:
+   • Neye göre: Bileşik getiri tutarlılığı. Örn. (1+R_1ay)^3 ile 1+R_3ay uyumlu olmalı; tolerans (varsayılan %50) dışındaysa satır tutarsız sayılır ve elenir.
+
+4. HİSSE FONU FİLTRESİ (kıyaslama):
+   • Neye göre: Fon adı veya Şemsiye'de 'hisse' / 'hisse senedi' / 'bist' / 'endeks' geçenler hisse fonu sayılır.
+   • Kıyaslama: Hisse fonu hangi endekse eşlendiyse (adında/şemsiyede 30, 50, 100, tüm, xu30, xu50, xu100, xutum, bist 30/50/100/tüm geçiyorsa) o endeksin getirisiyle kıyaslanır. Eşleşme yoksa faiz ile kıyaslanır.
+   • Eleme: Herhangi bir timeframe'de (1 ay, 3 ay, 6 ay, 1 yıl) ilgili benchmark getirisinin altında kalan hisse fonu elenir.
+
+5. KIYMETLİ MADEN FİLTRESİ (kıyaslama):
+   • Neye göre: Fon adında/şemsiyede altın/gümüş/gold/silver veya 'kıymetli maden' geçenler kıymetli maden fonu sayılır.
+   • Kıyaslama: Gümüş fonu (sadece gümüş geçen) → gümüş benchmark. Altın fonu (sadece altın geçen) → altın benchmark. Genel kıymetli maden (hem altın hem gümüş veya sadece 'kıymetli maden' geçen) → her iki benchmark ile; bir timeframe'de hem altın hem gümüş getirisinin altında kalan fon elenir.
+   • Eleme: İlgili benchmark(lar)ın altında kalan maden fonu elenir.
+
+6. ENDEKS VERMEYEN FON FİLTRESİ (kıyaslama):
+   • Neye göre: Ne hisse ne kıymetli maden sayılan fonlar (Serbest, Değişken, Karma, Para Piyasası, Borçlanma, Fon Sepeti, Katılım vb.).
+   • Kıyaslama: Faiz (mevduat/faiz) ile. Herhangi bir timeframe'de faizin altında kalan fon elenir.
+
+7. KATEGORİ ORTALAMASI FİLTRESİ:
+   • Neye göre: Fonlar 1 Ay, 3 Ay, 6 Ay ve 1 Yıllık periyotların TAMAMINDA kendi kategorilerinin (Şemsiye) ortalamasının üzerinde olmalıdır.
+
+8. GÖRECELİ İVME FİLTRESİ (Upside Capture):
+   • Neye göre: Piyasa yükseliş trendindeyken (Boğa), fonlar BIST100 getirisinin en az %75'ini yakalamış olmalıdır. Bu filtre ralli döneminde geride kalan hantal fonları eler.
+
+9. SIRALAMA (4-Puan Momentum Sistemi):
+   • Neye göre: 1 Hafta, 2 Hafta, 3 Hafta ve 1 Ay sıralamalarının toplamı (Karma Sıralama). En düşük puan (yani her periyotta zirvede olan) 1. sırada yer alır.
+
+Aşağıda kullanılan benchmark değerleri (1 ay, 3 ay, 6 ay, 1 yıl getiri %). Bu değerlerin altında kalan fonlar ilgili adımda elendi:
+
+Benchmark meta: source = fetch_benchmarks.py (Yahoo Finance) / manuel (TÜİK, config); as_of_date = 2026-02-13
+
+Faiz (mevduat/faiz) – Endeks vermeyen fonlar ve endeks vermeyen hisse ile kıyaslanır:
+  1 ay: %3.50 | 3 ay: %11.00 | 6 ay: %21.00 | 1 yıl: %41.00
+
+BIST 30 (XU030) – Hisse fonu adında/şemsiyede 30/xu30/bist 30 geçenler:
+  1 ay: %17.23 | 3 ay: %6.00 | 6 ay: %12.00 | 1 yıl: %25.00
+
+BIST 50 (XU050) – Hisse fonu adında/şemsiyede 50/xu50/bist 50 geçenler:
+  1 ay: %16.00 | 3 ay: %5.80 | 6 ay: %11.50 | 1 yıl: %24.50
+
+BIST 100 (XU100) – Hisse fonu adında/şemsiyede 100/xu100/bist 100 geçenler:
+  1 ay: %15.71 | 3 ay: %5.80 | 6 ay: %11.50 | 1 yıl: %24.00
+
+BIST Tüm (XUTUM) – Hisse fonu adında/şemsiyede tüm/xutum/bist tüm geçenler:
+  1 ay: %16.00 | 3 ay: %5.50 | 6 ay: %11.00 | 1 yıl: %23.00
+  (Not: XUTUM 1 ay diğer endekslerle aynı dönemde benzer seviyede olmalı; çok düşükse fetch_benchmarks ile güncelleyin.)
+
+Kıymetli maden – Altın (fon adında/şemsiyede altın/gold geçenler):
+  1 ay: %3.00 | 3 ay: %8.00 | 6 ay: %15.00 | 1 yıl: %40.00
+
+Kıymetli maden – Gümüş (fon adında/şemsiyede gümüş/silver geçenler):
+  1 ay: %2.00 | 3 ay: %6.00 | 6 ay: %12.00 | 1 yıl: %30.00
+
+Genel kıymetli maden (hem altın hem gümüş veya sadece 'kıymetli maden' geçenler): her iki benchmark ile kıyaslanır; bir timeframe'de hem altın hem gümüşün altında kalan fon elenir.
+
+## 3. PARAMI NEREYE TAŞIYAYIM? – HAFTALIK ÖNERİ (KENARDA DURAN YATIRIM PARASI)
+--------------------------------------------------
+Aşağıdaki liste son 1 ay getirisine göre ilk 15 fondur (GPT yapıştırma sınırı; tam 30 fon listesi Excel/Word'de). GPT sadece buna takılmamalı; 
+3 ay, 6 ay, 1 yıl listeleri (bölüm 3a) ve sektör bazlı en iyi 5 karşılaştırması (bölüm 3b) da yorumda kullanılmalı.
+
+Paramı Nereye Taşıyayım? – Haftalık Öneri
+==================================================
+
+Mevcut portföyünüz (mevcut_portfoy.json):
+  PHE 0 TL  PBR 0 TL
+  Toplam: 0 TL
+
+Kenarda duran yatırım paranızı hangi fona taşıyabileceğinize dair haftalık öneri. Bu analiz her hafta güncellenir. Son 1 ay getirisine göre sıralanmış fonlar içinde ilk tercihler:
+
+  1. PHE (Kod: PHE)
+     1 hafta: %0.04  |  1 ay: %28.76  |  3 ay: %63.79  |  6 ay: %80.43  |  1 yıl: %111.29  |  Tür: Hisse Senedi  |  AUM: 10.76 milyar TL
+     |  Growth: Portföy (%): %68.43
+     Büyüme etiket: güçlü büyüme
+
+  2. THF (Kod: THF)
+     1 hafta: %0.04  |  1 ay: %11.04  |  3 ay: %28.82  |  6 ay: %48.07  |  1 yıl: %182.00  |  Tür: Hisse Senedi  |  AUM: 963.5 milyon TL
+     |  Growth: Portföy (%): %0.12
+     Büyüme etiket: normal
+
+  3. PBR (Kod: PBR)
+     1 hafta: %0.02  |  1 ay: %21.89  |  3 ay: %43.16  |  6 ay: %61.80  |  1 yıl: %92.23  |  Tür: Değişken  |  AUM: 2.33 milyar TL
+     |  Growth: Portföy (%): %38.33
+     Büyüme etiket: güçlü büyüme
+
+  4. ICH (Kod: ICH)
+     1 hafta: %0.03  |  1 ay: %11.84  |  3 ay: %18.81  |  6 ay: %32.18  |  1 yıl: %83.13  |  Tür: Değişken  |  AUM: 355.8 milyon TL
+     |  Growth: Portföy (%): %0.34
+     Büyüme etiket: normal
+
+  5. KHA (Kod: KHA)
+     1 hafta: %0.03  |  1 ay: %11.52  |  3 ay: %27.71  |  6 ay: %42.13  |  1 yıl: %97.59  |  Tür: Hisse Senedi  |  AUM: 1.05 milyar TL
+     |  Growth: Portföy (%): %0.25
+     Büyüme etiket: normal
+
+  6. IYB (Kod: IYB)
+     1 hafta: %0.02  |  1 ay: %8.38  |  3 ay: %17.82  |  6 ay: %27.35  |  1 yıl: %66.00  |  Tür: Değişken  |  AUM: 118.2 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %0.08
+     Büyüme etiket: normal
+
+  7. HJB (Kod: HJB)
+     1 hafta: %0.01  |  1 ay: %10.93  |  3 ay: %28.07  |  6 ay: %33.64  |  1 yıl: %74.26  |  Tür: Değişken  |  AUM: 104.6 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %0.76
+     Büyüme etiket: güçlü büyüme
+
+  8. MD1 (Kod: MD1)
+     1 hafta: %0.01  |  1 ay: %8.99  |  3 ay: %28.94  |  6 ay: %42.37  |  1 yıl: %78.67  |  Tür: Değişken  |  AUM: 112.8 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %0.73
+     Büyüme etiket: güçlü büyüme
+
+  9. MD2 (Kod: MD2)
+     1 hafta: %0.01  |  1 ay: %6.04  |  3 ay: %21.46  |  6 ay: %36.66  |  1 yıl: %72.23  |  Tür: Değişken  |  AUM: 221.7 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %0.41
+     Büyüme etiket: normal
+
+  10. YDP (Kod: YDP)
+     1 hafta: %0.01  |  1 ay: %6.94  |  3 ay: %25.76  |  6 ay: %27.65  |  1 yıl: %57.34  |  Tür: Değişken  |  AUM: 365.0 milyon TL
+     |  Growth: Portföy (%): %0.25
+     Büyüme etiket: normal
+
+  11. HIZ (Kod: HIZ)
+     1 hafta: %0.03  |  1 ay: %5.13  |  3 ay: %16.42  |  6 ay: %31.05  |  1 yıl: %55.74  |  Tür: Değişken  |  AUM: 120.9 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %-0.12
+     Büyüme etiket: küçülen portföy
+
+  12. IDY (Kod: IDY)
+     1 hafta: %0.01  |  1 ay: %5.41  |  3 ay: %17.40  |  6 ay: %30.38  |  1 yıl: %70.94  |  Tür: Değişken  |  AUM: 676.7 milyon TL
+     |  Growth: Portföy (%): %0.30
+     Büyüme etiket: normal
+
+  13. EML (Kod: EML)
+     1 hafta: %0.01  |  1 ay: %6.79  |  3 ay: %21.78  |  6 ay: %48.31  |  1 yıl: %119.97  |  Tür: Değişken  |  AUM: 45.9 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %0.46
+     Büyüme etiket: normal
+
+  14. BVD (Kod: BVD)
+     1 hafta: %0.01  |  1 ay: %6.80  |  3 ay: %21.82  |  6 ay: %48.40  |  1 yıl: %120.22  |  Tür: Değişken  |  AUM: 180.8 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %1.87
+     Büyüme etiket: güçlü büyüme
+
+  15. ITC (Kod: ITC)
+     1 hafta: %-0.00  |  1 ay: %8.56  |  3 ay: %27.94  |  6 ay: %63.69  |  1 yıl: %167.94  |  Tür: Hisse Senedi  |  AUM: 30.0 milyon TL  |  ⚠️ [Sığ Tahta]
+     |  Growth: Portföy (%): %3.44
+     Büyüme etiket: güçlü büyüme
+
+→ PHE zaten portföyünüzde. Ek alım yapabilir veya çeşitlendirme için 2–15 numaralı fonlara bakın.
+
+Bu liste geçmiş getiriye dayalıdır; yatırım tavsiyesi değildir. Analiz her hafta yenilenir.
+
+## 3a. ALTERNATİF LİSTELER – FARKLI KRİTERLERE GÖRE İLK 5 (GPT YORUMU İÇİN)
+--------------------------------------------------
+Sadece 1 aya göre değil; 3 ay, 6 ay, 1 yıl getirisine göre de ilk 5 ve her türden (şemsiye) 1 ay lideri aşağıda.
+
+** 3 Aya göre ilk 5 **
+  1. PHE (Kod: PHE) → 3_ay: %63.79  |  Diğer: 1_hafta: %4.13 | 2_hafta: %9.40 | 3_hafta: %16.87 | 1_ay: %28.76 | 6_ay: %80.43 | 1_yil: %111.29  |  Cashflow: Net Giriş / Çıkış: 9 863 011 529.00  |  Fon Toplam Değeri: 10 758 672 355.00  |  Yatırımcı Sayısı (%): %18.59  |  Growth: Portföy (%): %68.43  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  2. PBR (Kod: PBR) → 3_ay: %43.16  |  Diğer: 1_hafta: %2.45 | 2_hafta: %6.31 | 3_hafta: %14.16 | 1_ay: %21.89 | 6_ay: %61.80 | 1_yil: %92.23  |  Cashflow: Net Giriş / Çıkış: 2 177 911 045.00  |  Fon Toplam Değeri: 2 326 767 721.00  |  Yatırımcı Sayısı (%): %10.74  |  Growth: Portföy (%): %38.33  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  3. CPT (Kod: CPT) → 3_ay: %34.09  |  Diğer: 1_hafta: %1.07 | 2_hafta: %0.86 | 3_hafta: %5.45 | 1_ay: %5.82 | 6_ay: %59.47 | 1_yil: %96.03  |  Cashflow: Net Giriş / Çıkış: 150 856 099.00  |  Fon Toplam Değeri: 452 345 188.00  |  Yatırımcı Sayısı (%): %0.30  |  Growth: Portföy (%): %0.57  |  Risk etiket: normal  |  Büyüme etiket: normal
+  4. SLG (Kod: SLG) → 3_ay: %29.68  |  Diğer: 1_hafta: %1.09 | 2_hafta: %1.95 | 3_hafta: %2.50 | 1_ay: %5.92 | 6_ay: %54.69 | 1_yil: %141.11  |  Cashflow: Net Giriş / Çıkış: 411 358 209.00  |  Fon Toplam Değeri: 566 642 902.00  |  Yatırımcı Sayısı (%): %0.85  |  Growth: Portföy (%): %2.23  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  5. MD1 (Kod: MD1) → 3_ay: %28.94  |  Diğer: 1_hafta: %0.99 | 2_hafta: %5.57 | 3_hafta: %8.77 | 1_ay: %8.99 | 6_ay: %42.37 | 1_yil: %78.67  |  Cashflow: Net Giriş / Çıkış: 42 749 428.00  |  Fon Toplam Değeri: 112 788 711.00  |  Yatırımcı Sayısı (%): %0.80  |  Growth: Portföy (%): %0.73  |  Risk etiket: normal  |  Büyüme etiket: güçlü büyüme
+
+** 6 Aya göre ilk 5 **
+  1. PHE (Kod: PHE) → 6_ay: %80.43  |  Diğer: 1_hafta: %4.13 | 2_hafta: %9.40 | 3_hafta: %16.87 | 1_ay: %28.76 | 3_ay: %63.79 | 1_yil: %111.29  |  Cashflow: Net Giriş / Çıkış: 9 863 011 529.00  |  Fon Toplam Değeri: 10 758 672 355.00  |  Yatırımcı Sayısı (%): %18.59  |  Growth: Portföy (%): %68.43  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  2. ITC (Kod: ITC) → 6_ay: %63.69  |  Diğer: 1_hafta: %-0.46 | 2_hafta: %2.07 | 3_hafta: %3.61 | 1_ay: %8.56 | 3_ay: %27.94 | 1_yil: %167.94  |  Cashflow: Net Giriş / Çıkış: 23 337 293.00  |  Fon Toplam Değeri: 30 020 067.00  |  Yatırımcı Sayısı (%): %3.72  |  Growth: Portföy (%): %3.44  |  Risk etiket: normal  |  Büyüme etiket: güçlü büyüme
+  3. PBR (Kod: PBR) → 6_ay: %61.80  |  Diğer: 1_hafta: %2.45 | 2_hafta: %6.31 | 3_hafta: %14.16 | 1_ay: %21.89 | 3_ay: %43.16 | 1_yil: %92.23  |  Cashflow: Net Giriş / Çıkış: 2 177 911 045.00  |  Fon Toplam Değeri: 2 326 767 721.00  |  Yatırımcı Sayısı (%): %10.74  |  Growth: Portföy (%): %38.33  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  4. CPT (Kod: CPT) → 6_ay: %59.47  |  Diğer: 1_hafta: %1.07 | 2_hafta: %0.86 | 3_hafta: %5.45 | 1_ay: %5.82 | 3_ay: %34.09 | 1_yil: %96.03  |  Cashflow: Net Giriş / Çıkış: 150 856 099.00  |  Fon Toplam Değeri: 452 345 188.00  |  Yatırımcı Sayısı (%): %0.30  |  Growth: Portföy (%): %0.57  |  Risk etiket: normal  |  Büyüme etiket: normal
+  5. SLG (Kod: SLG) → 6_ay: %54.69  |  Diğer: 1_hafta: %1.09 | 2_hafta: %1.95 | 3_hafta: %2.50 | 1_ay: %5.92 | 3_ay: %29.68 | 1_yil: %141.11  |  Cashflow: Net Giriş / Çıkış: 411 358 209.00  |  Fon Toplam Değeri: 566 642 902.00  |  Yatırımcı Sayısı (%): %0.85  |  Growth: Portföy (%): %2.23  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+
+** 1 Yıla göre ilk 5 **
+  1. THF (Kod: THF) → 1_yil: %182.00  |  Diğer: 1_hafta: %3.76 | 2_hafta: %8.44 | 3_hafta: %10.47 | 1_ay: %11.04 | 3_ay: %28.82 | 6_ay: %48.07  |  Cashflow: Net Giriş / Çıkış: 2 534 085.00  |  Fon Toplam Değeri: 963 489 638.00  |  Yatırımcı Sayısı (%): %0.08  |  Growth: Portföy (%): %0.12  |  Risk etiket: normal  |  Büyüme etiket: normal
+  2. ITC (Kod: ITC) → 1_yil: %167.94  |  Diğer: 1_hafta: %-0.46 | 2_hafta: %2.07 | 3_hafta: %3.61 | 1_ay: %8.56 | 3_ay: %27.94 | 6_ay: %63.69  |  Cashflow: Net Giriş / Çıkış: 23 337 293.00  |  Fon Toplam Değeri: 30 020 067.00  |  Yatırımcı Sayısı (%): %3.72  |  Growth: Portföy (%): %3.44  |  Risk etiket: normal  |  Büyüme etiket: güçlü büyüme
+  3. SLG (Kod: SLG) → 1_yil: %141.11  |  Diğer: 1_hafta: %1.09 | 2_hafta: %1.95 | 3_hafta: %2.50 | 1_ay: %5.92 | 3_ay: %29.68 | 6_ay: %54.69  |  Cashflow: Net Giriş / Çıkış: 411 358 209.00  |  Fon Toplam Değeri: 566 642 902.00  |  Yatırımcı Sayısı (%): %0.85  |  Growth: Portföy (%): %2.23  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  4. BVD (Kod: BVD) → 1_yil: %120.22  |  Diğer: 1_hafta: %1.26 | 2_hafta: %1.53 | 3_hafta: %2.86 | 1_ay: %6.80 | 3_ay: %21.82 | 6_ay: %48.40  |  Cashflow: Net Giriş / Çıkış: 118 623 997.00  |  Fon Toplam Değeri: 180 792 609.00  |  Yatırımcı Sayısı (%): %1.92  |  Growth: Portföy (%): %1.87  |  Risk etiket: normal  |  Büyüme etiket: güçlü büyüme
+  5. EML (Kod: EML) → 1_yil: %119.97  |  Diğer: 1_hafta: %0.64 | 2_hafta: %1.81 | 3_hafta: %5.61 | 1_ay: %6.79 | 3_ay: %21.78 | 6_ay: %48.31  |  Cashflow: Net Giriş / Çıkış: 12 968 176.00  |  Fon Toplam Değeri: 45 862 451.00  |  Yatırımcı Sayısı (%): %0.79  |  Growth: Portföy (%): %0.46  |  Risk etiket: normal  |  Büyüme etiket: normal
+
+** Tür çeşitliliği – Her şemsiyede 1 ay getirisi en yüksek fon (tür başına 1) **
+  • Değişken: PBR (Kod: PBR) → 1 ay: %21.89  |  Cashflow: Net Giriş / Çıkış: 2 177 911 045.00  |  Fon Toplam Değeri: 2 326 767 721.00  |  Yatırımcı Sayısı (%): %10.74  |  Growth: Portföy (%): %38.33  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  • Hisse Senedi: PHE (Kod: PHE) → 1 ay: %28.76  |  Cashflow: Net Giriş / Çıkış: 9 863 011 529.00  |  Fon Toplam Değeri: 10 758 672 355.00  |  Yatırımcı Sayısı (%): %18.59  |  Growth: Portföy (%): %68.43  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+
+
+## 3b. SEKTÖR BAZLI EN İYİ 5 – SEKTÖRLER ARASI KARŞILAŞTIRMA (GPT YORUMU İÇİN)
+--------------------------------------------------
+Her sektörün (şemsiye) 1 aya göre en iyi 5 fonu. Böylece bir sektörün en iyileri diğer sektörlerin en iyileriyle karşılaştırılabilir.
+
+** Hisse Senedi – 1 aya göre ilk 5 **
+  1. PHE (Kod: PHE) → 1 ay: %28.76  |  3 ay: %63.79  |  6 ay: %80.43  |  1 yıl: %111.29  |  Cashflow: Net Giriş / Çıkış: 9 863 011 529.00  |  Fon Toplam Değeri: 10 758 672 355.00  |  Yatırımcı Sayısı (%): %18.59  |  Growth: Portföy (%): %68.43  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  2. KHA (Kod: KHA) → 1 ay: %11.52  |  3 ay: %27.71  |  6 ay: %42.13  |  1 yıl: %97.59  |  Cashflow: Net Giriş / Çıkış: 110 860 012.00  |  Fon Toplam Değeri: 1 048 557 489.00  |  Yatırımcı Sayısı (%): %0.21  |  Growth: Portföy (%): %0.25  |  Risk etiket: normal  |  Büyüme etiket: normal
+  3. THF (Kod: THF) → 1 ay: %11.04  |  3 ay: %28.82  |  6 ay: %48.07  |  1 yıl: %182.00  |  Cashflow: Net Giriş / Çıkış: 2 534 085.00  |  Fon Toplam Değeri: 963 489 638.00  |  Yatırımcı Sayısı (%): %0.08  |  Growth: Portföy (%): %0.12  |  Risk etiket: normal  |  Büyüme etiket: normal
+  4. ITC (Kod: ITC) → 1 ay: %8.56  |  3 ay: %27.94  |  6 ay: %63.69  |  1 yıl: %167.94  |  Cashflow: Net Giriş / Çıkış: 23 337 293.00  |  Fon Toplam Değeri: 30 020 067.00  |  Yatırımcı Sayısı (%): %3.72  |  Growth: Portföy (%): %3.44  |  Risk etiket: normal  |  Büyüme etiket: güçlü büyüme
+  5. OMG (Kod: OMG) → 1 ay: %5.93  |  3 ay: %25.80  |  6 ay: %28.41  |  1 yıl: %62.30  |  Cashflow: Net Giriş / Çıkış: 216 085 763.00  |  Fon Toplam Değeri: 1 447 613 799.00  |  Yatırımcı Sayısı (%): %0.41  |  Growth: Portföy (%): %0.22  |  Risk etiket: aşırı giriş  |  Büyüme etiket: normal
+
+** Değişken – 1 aya göre ilk 5 **
+  1. PBR (Kod: PBR) → 1 ay: %21.89  |  3 ay: %43.16  |  6 ay: %61.80  |  1 yıl: %92.23  |  Cashflow: Net Giriş / Çıkış: 2 177 911 045.00  |  Fon Toplam Değeri: 2 326 767 721.00  |  Yatırımcı Sayısı (%): %10.74  |  Growth: Portföy (%): %38.33  |  Risk etiket: aşırı giriş  |  Büyüme etiket: güçlü büyüme
+  2. ICH (Kod: ICH) → 1 ay: %11.84  |  3 ay: %18.81  |  6 ay: %32.18  |  1 yıl: %83.13  |  Cashflow: Net Giriş / Çıkış: 59 115 086.00  |  Fon Toplam Değeri: 355 776 143.00  |  Yatırımcı Sayısı (%): %0.42  |  Growth: Portföy (%): %0.34  |  Risk etiket: normal  |  Büyüme etiket: normal
+  3. HJB (Kod: HJB) → 1 ay: %10.93  |  3 ay: %28.07  |  6 ay: %33.64  |  1 yıl: %74.26  |  Cashflow: Net Giriş / Çıkış: 35 937 888.00  |  Fon Toplam Değeri: 104 585 219.00  |  Yatırımcı Sayısı (%): %0.17  |  Growth: Portföy (%): %0.76  |  Risk etiket: normal  |  Büyüme etiket: güçlü büyüme
+  4. MD1 (Kod: MD1) → 1 ay: %8.99  |  3 ay: %28.94  |  6 ay: %42.37  |  1 yıl: %78.67  |  Cashflow: Net Giriş / Çıkış: 42 749 428.00  |  Fon Toplam Değeri: 112 788 711.00  |  Yatırımcı Sayısı (%): %0.80  |  Growth: Portföy (%): %0.73  |  Risk etiket: normal  |  Büyüme etiket: güçlü büyüme
+  5. IYB (Kod: IYB) → 1 ay: %8.38  |  3 ay: %17.82  |  6 ay: %27.35  |  1 yıl: %66.00  |  Cashflow: Net Giriş / Çıkış: 618 305.00  |  Fon Toplam Değeri: 118 151 852.00  |  Yatırımcı Sayısı (%): %0.53  |  Growth: Portföy (%): %0.08  |  Risk etiket: normal  |  Büyüme etiket: normal
+
+
+## 3c. İSTİKRARLI ADAYLAR (1 AY, 3 AY VE 6 AYDA HEPSİNDE İLK 30’DA OLAN FONLAR)
+--------------------------------------------------
+Sadece 1 aya göre değil; 1 ay, 3 ay ve 6 ay getirisinde hep ilk 30’da yer alan fonlar (kesişim listesi).
+
+  (Çoklu dönem sıra sütunları yok.)
+
+## 3d. CORE–SATELLITE ÖRNEK SEPETLER (KENARDA DURAN PARA – RİSK PROFİLİNE GÖRE ŞABLON)
+--------------------------------------------------
+Çekirdek (Core): düşük oynaklık (para piyasası / kısa vadeli borçlanma). Uydu (Satellite): getiri kovalayan (hisse, serbest, altın).
+Oranlar örnek; yatırım tavsiyesi değildir.
+
+Bu haftanın verisine göre örnek Kod’lar:
+  Çekirdek (para piyasası / borçlanma): –
+  Uydu (hisse / serbest / kıymetli maden): –
+
+  • Düşük risk: ~%70–80 çekirdek + ~%20–30 uydu (likidite + düşük stres).
+  • Orta risk: ~%50 çekirdek + ~%50 uydu.
+  • Yüksek risk: ~%20–30 çekirdek + ~%70–80 uydu (getiri odaklı).
+
+
+## 3e. SAF MOMENTUM MODELİ (bu hafta – max 3 fon)
+--------------------------------------------------
+Kural: 1 aylık ilk 10’dan; momentum ivmesi (1ay>3ay/3, 3ay>6ay/2) + (güçlü büyüme veya aşırı giriş) olanlar; en fazla 3 fon. Her hafta yeniden değerlendir.
+
+  1. PHE | PHE... | 1 ay: %28.76 | ivme | growth: güçlü büyüme | cashflow: aşırı giriş
+  2. PBR | PBR... | 1 ay: %21.89 | ivme | growth: güçlü büyüme | cashflow: aşırı giriş
+  3. HJB | HJB... | 1 ay: %10.93 | ivme | growth: güçlü büyüme | cashflow: normal
+
+## 3f. MOMENTUM FİLTRELERİ (VERİDE HESAPLANAN)
+--------------------------------------------------
+• momentum_ivme_ok: 1 ay > (3 ay/3) ve 3 ay > (6 ay/2) → fon hızlanıyor (ivmeleniyor).
+• smart_money_oran: Net Giriş / Fon Toplam Değeri; yüksek = agresif para girişi (küçük fonda büyük giriş).
+• para_tipi_etiket: Portföy (%) − Yatırımcı (%) farkı; büyük_para (portföy >> yatırımcı), küçük_yatirinci_akini (tersi), normal.
+• sektor_momentum_etiket: Şemsiye bazlı ortalama 1 ay; lider_sektor = 1 ay getirisi en yüksek 3 sektörden biri.
+
+## 3g. MOMENTUM SKORLAMA SİSTEMİ (1–10)
+--------------------------------------------------
+1. EVREN: Filtre sonrası tüm fonlar.
+2. ANA SIRALAMA: 1 Ay getirisine göre azalan.
+3. ÖN FİLTRE (kalite kontrol dahil): 1 Ay > 0; 3 Ay ve 6 Ay > 0 (veya çok hafif negatif); Net Giriş > 0; Growth ≠ küçülen portföy.
+   Momentum teyidi: Haftalık getiri > 0 tercih edilir (veri gelince eklenecek).
+4. MOMENTUM İVME: +1 skor if 1Ay > (3Ay/3); +1 skor if (3Ay/3) >= (6Ay/6) (orta vade stabil).
+5. SMART MONEY: FlowRatio = NetGiriş/FonToplamDeğeri; if > 0.15 → +1.
+6. PORTFÖY vs YATIRIMCI: if Portföy(%) > Yatırımcı(%) → +1.
+7. SEKTÖR ROTASYON: En yüksek ort. 1Ay’a sahip sektöre +1.
+8. TOPLAM SKOR: Skor >= 3 olanlar aday.
+9. PORTFÖY OLUŞTURMA: En yüksek skorlu 2 fon → %70 lider, %30 ikinci.
+10. HAFTALIK ÇIKIŞ: 1 Ay sıralaması 15 dışına düşerse çık; Net giriş negatife dönerse çık; Skor < 2 olursa çık.
+
+(Skor sütunları yok – momentum_portfoy_70_30.xlsx’e bak.)
+
+## 4. SEKTÖR KIYASLAMASI (1 AY GETİRİSİNE GÖRE)
+--------------------------------------------------
+Şemsiye | Fon sayısı | Ort. toplam puan | Ort. 1 ay getiri (%)
+------------------------------------------------------------
+Hisse Senedi | 6 | 67.1 | 11.96
+Değişken | 14 | 68.5 | 8.17
+
+## 5. TÜM FONLAR (Tam tablo bu metinde yok – GPT yapıştırma sınırı)
+--------------------------------------------------
+Tüm fon listesi (sıra, Kod, Şemsiye, 1 ay %, 3 ay %, 6 ay %, 1 yıl %, Alfa, FlowRatio, zombi_fon, yorgun_dev vb.): fon_tarama_sonuc.xlsx ve fon_tarama_sonuc.csv dosyasında. Bu metinde sadece özet, karar motoru ve SPEC çıktıları yer alır.
+
+## 6. İLK 30 FONUN SEKTÖR DAĞILIMI (Şemsiye, Adet, Yüzde %)
+--------------------------------------------------
+Değişken | 14 | %46.7
+Hisse Senedi | 6 | %20.0
+
+## 7. TÜR BAZLI LİDERLER (Her timeframe için türde en yüksek getiri)
+--------------------------------------------------
+[1 Ay] Genel lider: PHE → %28.76
+  • Değişken: PBR → %21.89 (genel liderin %76'i)
+  • Hisse Senedi: PHE → %28.76 (genel liderin %100'i)
+
+[3 Ay] Genel lider: PHE → %63.79
+  • Değişken: PBR → %43.16 (genel liderin %68'i)
+  • Hisse Senedi: PHE → %63.79 (genel liderin %100'i)
+
+[6 Ay] Genel lider: PHE → %80.43
+  • Değişken: PBR → %61.80 (genel liderin %77'i)
+  • Hisse Senedi: PHE → %80.43 (genel liderin %100'i)
+
+[1 Yıl] Genel lider: THF → %182.00
+  • Değişken: BVD → %120.22 (genel liderin %66'i)
+  • Hisse Senedi: THF → %182.00 (genel liderin %100'i)
+
+
+## ÜÇ SİSTEM SEÇENEĞİ (Hangisini istiyorsan ona göre öner)
+--------------------------------------------------
+• Saf agresif model: 1 ay liderliği + ivme + güçlü büyüme/aşırı giriş; max 2–3 fon; para piyasası/borçlanma yok.
+• Kurumsal disiplinli model: Çoklu dönem skoru (1+3+6 ay sıra ort.) + tutarlılık; istikrarlı adaylar (1+3+6 top 30 kesişimi); daha az oynak.
+• Smart money takip modeli: smart_money_oran yüksek + para_tipi_etiket büyük_para + sektor_momentum_etiket lider_sektor; kurumsal para akışı takibi.
+(Şu an profil: momentum/agresif; istersen 'disiplinli' veya 'smart money' alternatifi de isteyebilirsin.)
+
+## 8. NOTLAR / UYARILAR
+--------------------------------------------------
+• Getiriler yüzde (örn. 29.46 = %29,46).
+• Kod = Fon kısaltması (borsa/piyasa koduna benzer).
+• Bu veriler geçmiş getiriye dayalıdır; yatırım tavsiyesi değildir.
+• GPT'den istenenler: Bölüm 'GPT'DEN İSTEDİKLERİM'de (fon türü dağılımı, somut fon/Kod önerisi, özet tablo, uyarılar). Momentum filtreleri (3f) ve üç sistem seçeneği yukarıda. Veriler haftalık güncellenir.
+
+======================================================================

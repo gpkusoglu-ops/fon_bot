@@ -1,0 +1,66 @@
+=== Gayrimenkul (GYO) (64 Adet ETF) ===
+────────────────────────────────────────
+▪️ AVRE   | Getiri: %-6.83  | avantis real estate etf
+▪️ BBRE   | Getiri: %-6.17  | jpmorgan betabuilders msci u.s. reit etf
+▪️ BLDG   | Getiri: %-7.63  | cambria global real estate etf
+▪️ BYRE   | Getiri: %-6.44  | principal real estate active opportunities etf
+▪️ CRED   | Getiri: %-6.37  | columbia research enhanced real estate etf
+▪️ CSRE   | Getiri: %-7.15  | cohen & steers real estate active etf
+▪️ DCRE   | Getiri: %-0.79  | doubleline commercial real estate debt etf
+▪️ DESK   | Getiri: %-7.28  | vaneck office and commercial reit etf
+▪️ DFAR   | Getiri: %-6.41  | dimensional us real estate etf
+▪️ DFGR   | Getiri: %-6.63  | dimensional global real estate etf
+▪️ DRN    | Getiri: %-18.84 | direxion daily real estate bull 3x etf
+▪️ DRV    | Getiri: %21.11  | direxion daily real estate bear 3x etf
+▪️ ERET   | Getiri: %-8.07  | ishares environmentally aware real estate etf
+▪️ FPRO   | Getiri: %-6.13  | fidelity real estate investment etf
+▪️ FREL   | Getiri: %-6.49  | fidelity msci real estate index etf
+▪️ FRI    | Getiri: %-5.75  | first trust s&p reit index fund
+▪️ GQRE   | Getiri: %-7.95  | flexshares global quality real estate index fund
+▪️ HAUS   | Getiri: %-7.65  | residential reit etf
+▪️ HAUZ   | Getiri: %-9.20  | xtrackers international real estate etf
+▪️ ICF    | Getiri: %-6.02  | ishares select u.s. reit etf
+▪️ IDGT   | Getiri: %1.39   | ishares u.s. digital infrastructure and real estate etf
+▪️ IFGL   | Getiri: %-8.98  | ishares international developed real estate etf
+▪️ INDS   | Getiri: %-10.23 | pacer industrial real estate etf
+▪️ IRET   | Getiri: %-7.04  | ireit - marketvector quality reit index etf
+▪️ IYR    | Getiri: %-6.45  | ishares u.s. real estate etf
+▪️ IYRI   | Getiri: %-5.70  | neos real estate high income etf
+▪️ JRE    | Getiri: %-5.16  | janus henderson u.s. real estate etf
+▪️ KBWY   | Getiri: %-6.45  | invesco kbw premium yield equity reit etf
+▪️ LPRE   | Getiri: %-6.98  | long pond real estate select etf
+▪️ MORT   | Getiri: %-8.70  | vaneck mortgage reit income etf
+▪️ MVRL   | Getiri: %-8.11  | etracs monthly pay 1.5x leveraged mortgage reit etn
+▪️ NETL   | Getiri: %-8.11  | colterpoint net lease real estate etf
+▪️ NURE   | Getiri: %-6.73  | nuveen short-term reit etf
+▪️ PFFR   | Getiri: %-3.26  | infracap reit preferred etf
+▪️ PPTY   | Getiri: %-5.59  | u.s. diversified real estate etf
+▪️ PSR    | Getiri: %-6.71  | invesco active u.s. real estate fund
+▪️ RDOG   | Getiri: %-7.36  | alps reit dividend dogs etf
+▪️ REAI   | Getiri: %-7.45  | intelligent real estate etf
+▪️ REET   | Getiri: %-6.63  | ishares global reit etf
+▪️ REIT   | Getiri: %-5.64  | alps active reit etf
+▪️ REK    | Getiri: %6.67   | proshares short real estate
+▪️ REM    | Getiri: %-5.21  | ishares mortgage real estate etf
+▪️ REZ    | Getiri: %-7.42  | ishares residential and multisector real estate etf
+▪️ RITA   | Getiri: %-6.44  | etfb green sri reits etf
+▪️ RNTY   | Getiri: %-6.21  | yieldmax target 12 real estate option income etf
+▪️ RSPR   | Getiri: %-6.39  | invesco s&p 500 equal weight real estate etf
+▪️ RWO    | Getiri: %-6.35  | state street spdr dow jones global real estate etf
+▪️ RWR    | Getiri: %-6.22  | state street spdr dow jones reit etf
+▪️ RWX    | Getiri: %-8.60  | state street spdr dow jones international real estate etf
+▪️ SCHH   | Getiri: %-6.33  | schwab u.s. reit etf
+▪️ SPRE   | Getiri: %-5.91  | sp funds s&p global reit sharia etf
+▪️ SRET   | Getiri: %-6.95  | global x superdividend reit etf
+▪️ SRHR   | Getiri: %-6.30  | srh reit covered call etf
+▪️ SRS    | Getiri: %13.89  | proshares ultrashort real estate
+▪️ SRVR   | Getiri: %-5.12  | pacer data & infrastructure real estate etf
+▪️ TSRS   | Getiri: %-7.34  | truth social american red state reits etf
+▪️ URE    | Getiri: %-13.09 | proshares ultra real estate
+▪️ USRT   | Getiri: %-6.01  | ishares core u.s. reit etf
+▪️ VGSR   | Getiri: %-5.87  | vert global sustainable real estate etf
+▪️ VNQ    | Getiri: %-6.29  | vanguard real estate etf
+▪️ VNQI   | Getiri: %-9.59  | vanguard global ex-u.s. real estate etf
+▪️ WTRE   | Getiri: %-7.79  | wisdomtree new economy real estate fund
+▪️ XLRE   | Getiri: %-6.08  | state street real estate select sector spdr etf
+▪️ XLRI   | Getiri: %-6.54  | state street real estate select sector spdr premium income etf
